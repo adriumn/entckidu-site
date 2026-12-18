@@ -15,6 +15,21 @@ api/                      the Azure Function behind /api/album (C#, .NET 8)
 .github/workflows/        the deploy pipeline (app in site/, API in api/)
 ```
 
+## Publishing an update
+
+The version and date at the bottom of each page are plain text, so a deploy does not change them.
+Before committing a release, run these from the repo root:
+
+```
+python3 tools/make-thumbs.py     # previews for new drawings
+python3 tools/make-albums.py     # album list + sql/002 (after adding records)
+python3 tools/make-wall.py       # background wall of covers (after adding records)
+python3 tools/bump-version.py    # next version + today's date on every page
+```
+
+Then commit and push to `main`; the deploy runs by itself. Raw pictures waiting to be
+resized go in `_to_upload/` (ignored by Git).
+
 ## The tagline under the name
 
 One small line of text under eNTckidu: `var TAGLINE = "";` in `site/index.html`.
