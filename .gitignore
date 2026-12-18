@@ -3,3 +3,6 @@ api/obj/
 .vs/
 .vscode/
 *.user
+
+# Local staging folder for files awaiting resize/optimization before upload
+_to_upload/
