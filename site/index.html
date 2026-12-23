@@ -225,10 +225,11 @@
       /* dark yellow-brown drawing paper, faint pencil sketches on top (images/paper-sketch.svg) */
       background: #d9c79c url("images/paper-sketch.svg") center / cover;   /* lighter paper (v0.4) */
       box-shadow: 0 0.8rem 2.2rem rgba(0, 0, 0, 0.45);
-      /* drawing height: all 9 on one line, a little inside the LP row */
-      --dh: calc((var(--row-w) - 4.4 * var(--gap) - 8 * var(--gap) / 2) / 9.6);
+      /* drawing height: all 9 on one line; --sum (set by the script) = their widths added up */
+      --dh: calc((var(--row-w) - 8.4 * var(--gap)) / var(--sum, 9.6));
     }
 
+    .drawings.picking { visibility: hidden; }   /* until the shapes are known */
     .drawings li {
       height: var(--dh);
       box-shadow: 0 1px 3px rgba(60, 40, 20, 0.35);   /* like sheets lying on the paper */
@@ -349,7 +350,7 @@
 <body>
   <div class="wall"></div><div class="veil"></div>
   <nav class="topbar">
-    <div class="version">v0.9.16<span>18 Dec 2026</span></div>
+    <div class="version">v0.9.17<span>23 Dec 2026</span></div>
     <div class="menu here">
       <a href="index.html" aria-haspopup="true">music</a>
       <div class="sub">
@@ -1370,17 +1371,36 @@
     addEventListener("resize", place);
   })();
   </script>
-  <ul class="drawings">
-    <li><a href="drawings.html#drawing-face.jpg" title="See it on the drawings page"><img src="images/drawings/drawing-face.jpg" alt="Drawing: portrait of a man"></a></li>
-    <li class="wide"><a href="drawings.html#drawing-bassist.jpg" title="See it on the drawings page"><img src="images/drawings/drawing-bassist.jpg" alt="Drawing: bass player in sunglasses"></a></li>
-    <li><a href="drawings.html#drawing-celelalte-cuvinte.jpg" title="See it on the drawings page"><img src="images/drawings/drawing-celelalte-cuvinte.jpg" alt="Drawing: Celelalte Cuvinte"></a></li>
-    <li><a href="drawings.html#drawing-harmonica.jpg" title="See it on the drawings page"><img src="images/drawings/drawing-harmonica.jpg" alt="Drawing: musician in profile"></a></li>
-    <li><a href="drawings.html#drawing-beard.jpg" title="See it on the drawings page"><img src="images/drawings/drawing-beard.jpg" alt="Drawing: bearded man"></a></li>
-    <li class="wide"><a href="drawings.html#drawing-pianist.jpg" title="See it on the drawings page"><img src="images/drawings/drawing-pianist.jpg" alt="Drawing: musician at the keys"></a></li>
-    <li class="wide"><a href="drawings.html#drawing-wild-hair.jpg" title="See it on the drawings page"><img src="images/drawings/drawing-wild-hair.jpg" alt="Drawing: head with wild hair"></a></li>
-    <li><a href="drawings.html#drawing-long-hair.jpg" title="See it on the drawings page"><img src="images/drawings/drawing-long-hair.jpg" alt="Drawing: long-haired face"></a></li>
-    <li><a href="drawings.html#drawing-guitar-man.jpg" title="See it on the drawings page"><img src="images/drawings/drawing-guitar-man.jpg" alt="Drawing: man with guitar"></a></li>
-  </ul>
+  <ul class="drawings picking"></ul>
+  <script src="data/drawings.js"></script>
+  <script>
+  /* A different handful of drawings on every visit, picked from data/drawings.js. */
+  (function () {
+    var HOW_MANY = 9;
+    var row = document.querySelector(".drawings");
+    var deck = DRAWINGS.slice();
+    for (var i = deck.length - 1; i > 0; i--) {   // shuffle
+      var j = Math.floor(Math.random() * (i + 1)), t = deck[i]; deck[i] = deck[j]; deck[j] = t;
+    }
+    var widths = 0, waiting = Math.min(HOW_MANY, deck.length);
+    function ready() {
+      if (--waiting) return;
+      // drawings differ in shape: shrink the height when needed, so they stay on one line
+      row.style.setProperty("--sum", Math.max(widths, 8.5));
+      row.classList.remove("picking");
+    }
+    deck.slice(0, HOW_MANY).forEach(function (d) {
+      var li = document.createElement("li"), a = document.createElement("a"), img = new Image();
+      a.href = "drawings.html#" + d[0];
+      a.title = "See it on the drawings page";
+      img.alt = "Drawing: " + d[1];
+      img.onload = function () { widths += img.naturalWidth / img.naturalHeight; ready(); };
+      img.onerror = function () { li.remove(); ready(); };
+      img.src = "images/drawings/thumbs/" + d[0];
+      a.appendChild(img); li.appendChild(a); row.appendChild(li);
+    });
+  })();
+  </script>
 
   <!-- enlarged record: opens when a record is clicked -->
   <div class="zoom" role="dialog" aria-modal="true" aria-label="Record" aria-hidden="true">

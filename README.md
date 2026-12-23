@@ -10,7 +10,8 @@ site/                     the web page (what visitors download)
   index.html
   staticwebapp.config.json  tells Azure the API is .NET 8 (isolated)
   images/records/         record photos, 480×480 JPEG, named lp-band-album.jpg
-  images/drawings/        the drawings strip
+  images/drawings/        the drawings
+  data/drawings.js        list of drawings (drawings page + the row on index)
 api/                      the Azure Function behind /api/album (C#, .NET 8)
 .github/workflows/        the deploy pipeline (app in site/, API in api/)
 ```
