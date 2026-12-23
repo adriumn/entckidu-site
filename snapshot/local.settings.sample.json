@@ -1,0 +1,10 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "SNAPSHOT_SCHEDULE": "0 0 4 * * 1",
+    "SQL_CONNECTION_STRING": "Server=tcp:entckidu-sql.database.windows.net,1433;Database=entckiduSqlDb;Authentication=Active Directory Default;Encrypt=True;",
+    "SNAPSHOT_STORAGE_CONNECTION": "UseDevelopmentStorage=true"
+  }
+}

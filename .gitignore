@@ -3,6 +3,9 @@ api/obj/
 .vs/
 .vscode/
 *.user
+snapshot/bin/
+snapshot/obj/
+snapshot/local.settings.json
 
 # Local staging folder for files awaiting resize/optimization before upload
 _to_upload/

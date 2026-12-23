@@ -1,0 +1,55 @@
+# DRAFT. Not active: a workflow only runs from .github/workflows/. When the Function App exists and the
+# secrets below are set, copy this file to .github/workflows/deploy-snapshot.yml (or use the file that
+# Function App -> Deployment Center generates for you, and delete this one).
+#
+# One-time setup for the login (OIDC, no password stored in GitHub):
+#   1. Entra ID -> App registrations -> New registration (e.g. "gh-deploy-entckidu-snapshot").
+#   2. That app -> Certificates & secrets -> Federated credentials -> GitHub Actions:
+#      organization/user adriumn, repository entckidu-site, entity type Branch, branch main.
+#   3. Function App -> Access control (IAM) -> add role "Website Contributor" for that app registration.
+#   4. GitHub repo -> Settings -> Secrets and variables -> Actions -> add secrets
+#      AZURE_CLIENT_ID, AZURE_TENANT_ID, AZURE_SUBSCRIPTION_ID (ids, not passwords).
+
+name: Deploy snapshot function
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "snapshot/**"
+      - ".github/workflows/deploy-snapshot.yml"
+  workflow_dispatch:
+
+permissions:
+  id-token: write   # needed for the OIDC login
+  contents: read
+
+env:
+  AZURE_FUNCTIONAPP_NAME: entckidu-snapshot
+  PROJECT_PATH: snapshot
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Publish
+        run: dotnet publish "${{ env.PROJECT_PATH }}" --configuration Release --output ./output
+
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Deploy to Flex Consumption
+        uses: Azure/functions-action@v1
+        with:
+          app-name: ${{ env.AZURE_FUNCTIONAPP_NAME }}
+          package: ./output
+          sku: flexconsumption
