@@ -1,6 +1,6 @@
 # snapshot: the weekly albums snapshot
 
-A timer-triggered Azure Function (.NET 8 isolated) in its own Function App on the **Flex Consumption** plan.
+A timer-triggered Azure Function (.NET 10 isolated) in its own Function App on the **Flex Consumption** plan.
 It is **not** part of the Static Web Apps deploy: it lives outside `api/`, which is the only folder that deploy builds.
 
 Every Monday at 04:00 UTC it:
@@ -35,7 +35,7 @@ the Function App name too, and the SQL user in `005` must match the Function App
        "actions":{"baseBlob":{"tierToCool":{"daysAfterModificationGreaterThan":30},"delete":{"daysAfterModificationGreaterThan":90}}},
        "filters":{"blobTypes":["blockBlob"],"prefixMatch":["backups/"]}}}]}
      ```
-2. **Function App** `entckidu-snapshot`: Flex Consumption, runtime .NET (isolated) 8, same region, 2048 MB instances,
+2. **Function App** `entckidu-snapshot`: Flex Consumption, runtime .NET (isolated) 10 LTS, same region, 2048 MB instances,
    system-assigned managed identity for its own storage, Application Insights = the existing `entckidu-insights`.
    If the wizard offers a choice, use identity-based (not key-based) access to the host storage.
 3. **Roles**: the identity needs "Storage Blob Data Contributor" on `catalog` and `backups`
