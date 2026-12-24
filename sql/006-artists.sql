@@ -1,4 +1,4 @@
--- 006: artists and which albums they are on (800 albums, 812 links).
+-- 006: artists and which albums they are on (814 albums, 826 links).
 -- Made by tools/make-albums.py. Run after 002. Safe to run again: the links are rebuilt.
 -- Run the whole file at once. dbo.Albums is not changed.
 
@@ -54,6 +54,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Alexandru Andrieș', N'Iese la pensie', N'Alexandru Andrieș', 1),
     (N'Alexandru Andrieș', N'Interioare', N'Alexandru Andrieș', 1),
     (N'Alexandru Andrieș', N'Interzis', N'Alexandru Andrieș', 1),
+    (N'Alexandru Andrieș', N'Muzică de divorț', N'Alexandru Andrieș', 1),
     (N'Alexandru Andrieș', N'Pofta vine mâncând', N'Alexandru Andrieș', 1),
     (N'Alexandru Andrieș', N'Rock''n''roll', N'Alexandru Andrieș', 1),
     (N'Alexandru Andrieș', N'Vechile mele', N'Alexandru Andrieș', 1),
@@ -87,6 +88,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Bega Blues Band', N'Concert aniversar 40 de ani', N'Bega Blues Band', 1),
     (N'Bega Blues Band', N'Miracles', N'Bega Blues Band', 1),
     (N'Beggars Opera', N'Waters of Change', N'Beggars Opera', 1),
+    (N'Birth Control', N'Gold Rock', N'Birth Control', 1),
     (N'Birth Control', N'Hoodoo Man', N'Birth Control', 1),
     (N'Björk', N'Debut', N'Björk', 1),
     (N'Björk', N'Homogenic', N'Björk', 1),
@@ -209,6 +211,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Dies Irae', N'First', N'Dies Irae', 1),
     (N'Dire Straits', N'Alchemy', N'Dire Straits', 1),
     (N'Dire Straits', N'Dire Straits', N'Dire Straits', 1),
+    (N'Dire Straits', N'Love over Gold', N'Dire Straits', 1),
     (N'Dire Straits', N'On Every Street', N'Dire Straits', 1),
     (N'Doctors of Madness', N'Late Night Movies, All Night Brainstorms', N'Doctors of Madness', 1),
     (N'Dream Theater', N'A View from the Top of the World', N'Dream Theater', 1),
@@ -226,7 +229,9 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Egg', N'The Civil Surface', N'Egg', 1),
     (N'Egg', N'The Polite Force', N'Egg', 1),
     (N'Electric Light Orchestra', N'Eldorado', N'Electric Light Orchestra', 1),
+    (N'Eloy', N'Dawn', N'Eloy', 1),
     (N'Eloy', N'Ocean', N'Eloy', 1),
+    (N'Eloy', N'Silent Cries and Mighty Echoes', N'Eloy', 1),
     (N'Eloy', N'Time to Turn', N'Eloy', 1),
     (N'Elton John', N'Captain Fantastic and the Brown Dirt Cowboy', N'Elton John', 1),
     (N'Elton John', N'Songs from the West Coast', N'Elton John', 1),
@@ -329,6 +334,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Holger Czukay', N'Rome Remains Rome / Der Osten ist Rot', N'Holger Czukay', 1),
     (N'Holger Czukay, Jah Wobble, Jaki Liebezeit', N'Full Circle', N'Holger Czukay, Jah Wobble, Jaki Liebezeit', 1),
     (N'Holger Czukay, Jah Wobble, Jaki Liebezeit', N'Full Circle', N'Holger Czukay', 2),
+    (N'Holograf', N'Holograf 2', N'Holograf', 1),
     (N'Hopper/Dean/Tippett/Gallivan', N'Cruel but Fair', N'Hopper/Dean/Tippett/Gallivan', 1),
     (N'Hölderlin', N'Hölderlins Traum', N'Hölderlin', 1),
     (N'Ian Anderson', N'Homo Erraticus', N'Ian Anderson', 1),
@@ -508,10 +514,16 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mick Ronson', N'Slaughter on 10th Avenue', N'Mick Ronson', 1),
     (N'Mike Oldfield', N'Amarok', N'Mike Oldfield', 1),
     (N'Miles Davis', N'Seven Steps to Heaven', N'Miles Davis', 1),
+    (N'Mircea Baniciu', N'Secunda 1', N'Mircea Baniciu', 1),
+    (N'Mircea Vintilă', N'Crezul meu', N'Mircea Vintilă', 1),
+    (N'Mircea Vintilă', N'Mircea Vintilă', N'Mircea Vintilă', 1),
+    (N'Mircea Vintilă', N'Peripeții noi', N'Mircea Vintilă', 1),
     (N'Moebius & Plank', N'Rastakraut Pasta', N'Moebius & Plank', 1),
     (N'Molly Hatchet', N'Molly Hatchet', N'Molly Hatchet', 1),
     (N'Mondial', N'Romanță fără ecou', N'Mondial', 1),
-    (N'Morrissey', N'You Are the Quarry', N'Morrissey', 1),
+    (N'Morrissey', N'You Are the Quarry', N'Morrissey', 1);
+
+INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mother Gong', N'Robot Woman', N'Mother Gong', 1),
     (N'Motorpsycho', N'Behind the Sun', N'Motorpsycho', 1),
     (N'Motörhead', N'Overnight Sensation', N'Motörhead', 1),
@@ -521,9 +533,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'National Health', N'National Health', N'National Health', 1),
     (N'National Health', N'Of Queues and Cures', N'National Health', 1),
     (N'National Health', N'Playtime', N'National Health', 1),
-    (N'Neil Young', N'Comes a Time', N'Neil Young', 1);
-
-INSERT INTO #Links (Credit, Title, Name, Position) VALUES
+    (N'Neil Young', N'Comes a Time', N'Neil Young', 1),
     (N'Neil Young', N'Old Ways', N'Neil Young', 1),
     (N'Nektar', N'...Sounds Like This', N'Nektar', 1),
     (N'Nektar', N'A Tab in the Ocean', N'Nektar', 1),
@@ -641,6 +651,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Quicksand', N'Home Is Where I Belong', N'Quicksand', 1),
     (N'R.E.M.', N'Up', N'R.E.M.', 1),
     (N'Rainbow', N'Rising', N'Rainbow', 1),
+    (N'Renaissance', N'In the Beginning', N'Renaissance', 1),
     (N'Renaissance', N'Scheherazade and Other Stories', N'Renaissance', 1),
     (N'Return to Forever', N'Romantic Warrior', N'Return to Forever', 1),
     (N'Rezident EX', N'Alpha', N'Rezident EX', 1),
@@ -659,6 +670,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Roxy Music', N'Avalon', N'Roxy Music', 1),
     (N'Roy Harper', N'Valentine', N'Roy Harper', 1),
     (N'Roy Harper & Jimmy Page', N'Whatever Happened to Jugula?', N'Roy Harper', 1),
+    (N'Roșu și Negru', N'Roșu și Negru', N'Roșu și Negru', 1),
     (N'Rush', N'2112', N'Rush', 1),
     (N'Rush', N'Caress of Steel', N'Rush', 1),
     (N'Rush', N'Counterparts', N'Rush', 1),
@@ -712,6 +724,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Steely Dan', N'Aja', N'Steely Dan', 1),
     (N'Steely Dan', N'Countdown to Ecstasy / Pretzel Logic', N'Steely Dan', 1),
     (N'Steely Dan', N'Pretzel Logic', N'Steely Dan', 1),
+    (N'Steely Dan', N'The Royal Scam', N'Steely Dan', 1),
     (N'Stepan Project', N'Lumina', N'Stepan Project', 1),
     (N'Stephen Stills', N'Stills', N'Stephen Stills', 1),
     (N'Steve Hackett', N'Voyage of the Acolyte', N'Steve Hackett', 1),
@@ -799,6 +812,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Univers Zero', N'Uzed', N'Univers Zero', 1),
     (N'Unknown', N'Experimental', N'Unknown', 1),
     (N'Uriah Heep', N'Live in Europe 1979', N'Uriah Heep', 1),
+    (N'Uriah Heep', N'Salisbury', N'Uriah Heep', 1),
     (N'Uriah Heep', N'The Best of Uriah Heep', N'Uriah Heep', 1),
     (N'Valeriu Sterian', N'Evenimentul zilei... și altele', N'Valeriu Sterian', 1),
     (N'Valeriu Sterian și Compania de Sunet', N'Antirăzboinică', N'Valeriu Sterian și Compania de Sunet', 1),

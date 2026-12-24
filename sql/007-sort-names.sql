@@ -1,4 +1,4 @@
--- 007: the SortName of artists (96 are not filed as written).
+-- 007: the SortName of artists (97 are not filed as written).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again. Run the whole file at once.
 
 IF COL_LENGTH(N'dbo.Artists', N'SortName') IS NULL
@@ -98,6 +98,7 @@ INSERT INTO #Sort (Name, SortName) VALUES
     (N'Roger Waters', N'Waters, Roger'),
     (N'Steve Winwood', N'Winwood, Steve'),
     (N'Stevie Wonder', N'Wonder, Stevie'),
+    (N'Mircea Vintilă', N'Vintilă, Mircea'),
     (N'Robert Wyatt', N'Wyatt, Robert'),
     (N'Neil Young', N'Young, Neil'),
     (N'Frank Zappa', N'Zappa, Frank'),
