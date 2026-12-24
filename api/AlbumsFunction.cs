@@ -9,13 +9,14 @@ namespace Entckidu.Api;
 
 /// <summary>
 /// GET /api/albums – every album in the Azure SQL table dbo.Albums, sorted by artist and album.
-/// Answers 200 with [{ id, artist, album, artists }] (artist = the text on the cover), 503 when the database can't be reached
+/// Answers 200 with [{ id, artist, album, artists, sortNames }]
+/// (artist = the text on the cover), 503 when the database can't be reached
 /// (asleep and waking, or paused for the month); the page then shows its saved copy.
 /// The connection string comes from the app setting SQL_CONNECTION_STRING (never from a file in git).
 /// </summary>
 public sealed class AlbumsFunction(ILogger<AlbumsFunction> log)
 {
-    public sealed record AlbumRow(int Id, string Artist, string Album, List<string> Artists);
+    public sealed record AlbumRow(int Id, string Artist, string Album, List<string> Artists, List<string> SortNames);
 
     private static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web);
 
@@ -64,7 +65,7 @@ public sealed class AlbumsFunction(ILogger<AlbumsFunction> log)
         await conn.OpenAsync(ct);
         // One row per album and artist. LEFT JOIN keeps an album that has no artist links yet.
         const string sql = """
-            SELECT al.Id, al.Artist, al.Album, ar.Name
+            SELECT al.Id, al.Artist, al.Album, ar.Name, ISNULL(ar.SortName, ar.Name)
             FROM dbo.Albums al
             LEFT JOIN dbo.AlbumArtists aa ON aa.AlbumId = al.Id
             LEFT JOIN dbo.Artists ar ON ar.Id = aa.ArtistId
@@ -78,8 +79,12 @@ public sealed class AlbumsFunction(ILogger<AlbumsFunction> log)
         {
             var id = reader.GetInt32(0);
             if (list.Count == 0 || list[^1].Id != id)
-                list.Add(new AlbumRow(id, reader.GetString(1), reader.GetString(2), []));
-            if (!reader.IsDBNull(3)) list[^1].Artists.Add(reader.GetString(3));
+                list.Add(new AlbumRow(id, reader.GetString(1), reader.GetString(2), [], []));
+            if (!reader.IsDBNull(3))
+            {
+                list[^1].Artists.Add(reader.GetString(3));
+                list[^1].SortNames.Add(reader.GetString(4));
+            }
         }
         return list;
     }

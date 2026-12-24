@@ -5,6 +5,10 @@ Writes:
   site/data/albums.json    - the saved copy the albums page shows when the database sleeps
   sql/006-artists.sql      - creates and fills dbo.Artists and dbo.AlbumArtists (run after 002)
 
+  sql/007-sort-names.sql   - fills dbo.Artists.SortName, for filing people by family name (run after 006)
+  site/data/covers.json    - one cover photo per album, for the artist pages
+
+tools/sort-names.json lists the names that are not filed as written.
 tools/artists.json says which cover texts stand for which artists; a text not
 listed there is one artist.
 
@@ -133,9 +137,59 @@ SELECT (SELECT COUNT(*) FROM dbo.Artists)      AS Artists,
         f.write("\n".join(lines) + "\n")
     print("%d artists, %d links -> sql/006-artists.sql" % (len({n for names in artists for n in names}), len(links)))
 
+def sort_names():
+    with open(os.path.join(ROOT, "tools", "sort-names.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+def write_sort_sql(artists):
+    q = lambda t: "N'" + t.replace("'", "''") + "'"
+    used = {n for names in artists for n in names}
+    listed = sort_names()
+    unused = sorted(set(listed) - used)
+    if unused:
+        print("warning: in sort-names.json but not an artist:", ", ".join(unused))
+    rows = [(n, s) for n, s in listed.items() if n in used]
+    lines = [
+        "-- 007: the SortName of artists (%d are not filed as written)." % len(rows),
+        "-- Made by tools/make-albums.py. Run after 006. Safe to run again. Run the whole file at once.", "",
+        "IF COL_LENGTH(N'dbo.Artists', N'SortName') IS NULL",
+        "    ALTER TABLE dbo.Artists ADD SortName NVARCHAR(200) NULL;", "",
+        "CREATE TABLE #Sort (Name NVARCHAR(200), SortName NVARCHAR(200));",
+        "INSERT INTO #Sort (Name, SortName) VALUES",
+        ",\n".join("    (%s, %s)" % (q(n), q(s)) for n, s in rows) + ";", "",
+        "-- EXEC: the new column can only be used by code that is read after it exists.",
+        """EXEC (N'
+    UPDATE a SET SortName = s.SortName
+    FROM dbo.Artists a LEFT JOIN #Sort s ON s.Name = a.Name;
+
+    SELECT COUNT(SortName) AS ArtistsWithSortName, COUNT(*) AS Artists FROM dbo.Artists;
+');""", "",
+        "DROP TABLE #Sort;"]
+    with open(os.path.join(ROOT, "sql", "007-sort-names.sql"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+    print("%d sort names -> sql/007-sort-names.sql" % len(rows))
+
+def write_covers(rows):
+    """One photo per album (the first one listed), keyed by "cover text|album"."""
+    s = open(os.path.join(ROOT, "site", "index.html"), encoding="utf-8").read()
+    a = s.index("var records = [")
+    first = {}
+    for file, caption in re.findall(r'\[\s*"([^"]+\.jpg)"\s*,\s*"([^"]*)"', s[a:s.index("];", a)]):
+        if " – " in caption:
+            artist, album = caption.split(" – ", 1)
+        else:
+            artist, album = SPECIAL.get(caption, (caption, caption))
+        first.setdefault((artist.strip().lower(), album.strip().lower()), file)
+    covers = {a + "|" + b: first[(a.lower(), b.lower())] for a, b in rows}
+    with open(os.path.join(ROOT, "site", "data", "covers.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(covers, f, ensure_ascii=False, separators=(",", ":"))
+    print("%d covers -> site/data/covers.json" % len(covers))
+
 def write_json(rows, artists):
     os.makedirs(os.path.join(ROOT, "site", "data"), exist_ok=True)
-    data = [{"artist": a, "album": b, "artists": n} for (a, b), n in zip(rows, artists)]
+    listed = sort_names()
+    data = [{"artist": a, "album": b, "artists": n, "sortNames": [listed.get(x, x) for x in n]}
+            for (a, b), n in zip(rows, artists)]
     with open(os.path.join(ROOT, "site", "data", "albums.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 
@@ -144,5 +198,7 @@ if __name__ == "__main__":
     write_sql(rows)
     artists = artists_for(rows)
     write_artists_sql(rows, artists)
+    write_sort_sql(artists)
+    write_covers(rows)
     write_json(rows, artists)
     print("%d albums -> sql/002-seed-albums.sql, site/data/albums.json" % len(rows))

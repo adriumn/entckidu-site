@@ -72,33 +72,65 @@
     .count { font-size: 1.1rem; color: #bfe0f8; }
     .count small { margin-left: 0.5rem; font-size: 0.9rem; color: rgba(239,231,212,0.55); }
 
-    /* the list: artists in columns, their albums under them */
-    .list { max-width: 1200px; margin: 0 auto; columns: 3 18rem; column-gap: 3rem; text-align: left; }
-    .artist { break-inside: avoid; margin-bottom: 1.1rem; }
-    .artist h2 {
-      font-family: "Cinzel", serif; font-weight: 600; font-size: 1.02rem; letter-spacing: 0.06em;
-      color: #efe7d4; border-bottom: 1px solid rgba(95,179,106,0.45); padding-bottom: 0.15rem; margin-bottom: 0.2rem;
-    }
-    .artist li { list-style: none; font-size: 1.08rem; line-height: 1.35; color: #d8d0bd; padding-left: 0.6rem; }
-    .artist li small { display: block; font-size: 0.8em; font-style: italic; color: rgba(216,208,189,0.6); }
-    .letter {
-      font-family: "Cinzel", serif; font-size: 1.6rem; color: #6fc47a; margin: 0.4rem 0 0.4rem;
-      break-after: avoid;
-    }
-    .wip { max-width: 1200px; margin: -1.6vh auto 3.2vh; font-style: italic; font-size: 1.02rem;
-      color: rgba(239,231,212,0.62); }
-    .empty { margin-top: 4vh; font-size: 1.2rem; color: rgba(239,231,212,0.6); }
+    /* letter bar under the menu */
+    .letters { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 6px; margin: -1vh auto 2.4vh;
+      padding-bottom: 1.4vh; border-bottom: 1px solid rgba(95,179,106,0.35); max-width: 1200px; }
+    .letters a, .letters span { width: 2.2rem; height: 2.75rem; display: flex; align-items: center; justify-content: center;
+      border-radius: 6px; font-family: "Cinzel", serif; font-weight: 600; font-size: 1.5rem; text-decoration: none; color: #b8ffc4; }
+    .letters a:hover { background: #1c2a1e; }
+    .letters a[aria-current="page"] { background: #5fb36a; color: #07140a; }
+    .letters span { color: rgba(239,231,212,0.25); }
+
+    a { color: #efe7d4; }
+    #view { max-width: 1100px; margin: 0 auto; text-align: left; }
+    h1 { font-family: "Cinzel", serif; font-weight: 600; letter-spacing: 0.06em; font-size: 2.1rem; }
+    h1 small { font-family: "EB Garamond", serif; font-weight: 400; font-size: 1.2rem; letter-spacing: 0.02em;
+      color: rgba(239,231,212,0.6); margin-left: 0.5rem; }
+    .home { text-align: center; padding-top: 8vh; }
+    .home h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+    .home p { font-size: 1.4rem; line-height: 1.8; color: #bfe0f8; }
+    .home p + p { font-style: italic; color: rgba(239,231,212,0.7); }
+
+    /* one letter: its artists in columns */
+    .names { columns: 3 17rem; column-gap: 3rem; margin-top: 1rem; }
+    .names a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3rem;
+      break-inside: avoid; border-bottom: 1px solid rgba(95,179,106,0.25); font-size: 1.4rem; text-decoration: none; }
+    .names a:hover, .found h2 a:hover { color: #8fd39a; }
+    .names a span { font-size: 1.1rem; color: rgba(239,231,212,0.55); }
+
+    /* one artist: the covers */
+    .back { display: inline-flex; align-items: center; gap: 0.5rem; min-width: 2.75rem; height: 2.75rem;
+      font-family: "Cinzel", serif; font-weight: 800; font-size: 2.1rem; color: #b8ffc4; text-decoration: none; }
+    .artist-title { border-bottom: 1px solid rgba(95,179,106,0.45); padding-bottom: 0.4rem; }
+    .covers { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 2.2rem 2.4rem; margin-top: 1.6rem; }
+    .covers img, .covers .nocover { width: 100%; aspect-ratio: 1; object-fit: contain; display: block; }
+    .covers .nocover { background: rgba(239,231,212,0.08); }
+    .covers .title { font-size: 1.4rem; padding-top: 0.6rem; line-height: 1.3; }
+    .credit { display: block; font-size: 1.05rem; font-style: italic; color: rgba(216,208,189,0.65); }
+
+    /* search results: artists with their albums */
+    .found { columns: 3 18rem; column-gap: 3rem; }
+    .found section { break-inside: avoid; margin-bottom: 1.1rem; }
+    .found h2 { font-family: "Cinzel", serif; font-weight: 600; font-size: 1.02rem; letter-spacing: 0.06em;
+      border-bottom: 1px solid rgba(95,179,106,0.45); padding-bottom: 0.15rem; margin-bottom: 0.2rem; }
+    .found h2 a { text-decoration: none; }
+    .found li { list-style: none; font-size: 1.08rem; line-height: 1.35; color: #d8d0bd; padding-left: 0.6rem; }
+
+    .wip { margin: -1.6vh auto 3.2vh; font-style: italic; font-size: 1.1rem; color: rgba(239,231,212,0.75); }
+    .empty { margin-top: 4vh; font-size: 1.2rem; text-align: center; color: rgba(239,231,212,0.6); }
+    .source { margin-top: 5vh; font-size: 0.9rem; color: rgba(239,231,212,0.5); }
 
     @media (max-width: 600px) {
       .version { display: none; }
-      .list { columns: 1; }
+      .names, .found { columns: 1; }
+      .covers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1rem; }
     }
   </style>
   <script>!function(d,w){var s=d.createElement("script");s.src=w.atob("aHR0cHM6Ly9qcy5tb25pdG9yLmF6dXJlLmNvbS9zY3JpcHRzL2IvYWkuMy5nYmwubWluLmpz");s.crossOrigin="anonymous";s.async=1;s.onload=function(){try{var n,k,a=new (n=w[w.atob("TWljcm9zb2Z0")][k=w.atob("QXBwbGljYXRpb25JbnNpZ2h0cw==")])[k]({config:{connectionString:w.atob("SW5zdHJ1bWVudGF0aW9uS2V5PTVmNThiYTI1LWQyNTEtNDc4YS05M2Y1LThkODM4ODllYmFlZDtJbmdlc3Rpb25FbmRwb2ludD1odHRwczovL3N3ZWRlbmNlbnRyYWwtMC5pbi5hcHBsaWNhdGlvbmluc2lnaHRzLmF6dXJlLmNvbS8="),disableCookiesUsage:!0}});a.loadAppInsights();a.trackPageView()}catch(x){}};d.head.appendChild(s)}(document,window);</script>
 </head>
 <body>
   <nav class="topbar">
-    <div class="version">v0.9.19<span>23 Dec 2026</span></div>
+    <div class="version">v0.9.20<span>24 Dec 2026</span></div>
     <div class="menu here">
       <a href="index.html" aria-haspopup="true">music</a>
       <div class="sub">
@@ -110,22 +142,24 @@
     <a href="#">laziness</a>
   </nav>
 
+  <nav class="letters" aria-label="Artists by letter"></nav>
   <div class="tools">
-    <input type="search" placeholder="search artist or album" aria-label="Search albums">
-    <span class="count">waking up the record shelf…</span>
+    <input type="search" placeholder="search artist or album" aria-label="Search artists or albums">
   </div>
-  <p class="wip">work in progress – the shelf is still being photographed, more albums are added as they come off it</p>
-  <div class="list"></div>
+  <p class="wip">discography in progress</p>
+  <div id="view"><p class="empty">waking up the record shelf…</p></div>
+  <p class="source"></p>
 
   <script>
   /* The albums come from the Azure SQL database through /api/albums.
      If the database is asleep (or paused for the month), the page shows the saved copy
-     data/albums.json, made by tools/make-albums.py. */
+     data/albums.json, made by tools/make-albums.py. Covers come from data/covers.json.
+     Three views in one file:  albums.html   albums.html?letter=F   albums.html?artist=Robert%20Fripp */
   (function () {
-    var list = document.querySelector(".list");
-    var count = document.querySelector(".count");
+    var view = document.getElementById("view");
+    var bar = document.querySelector(".letters");
     var search = document.querySelector(".tools input");
-    var albums = [], source = "";
+    var albums = [], artists = [], byName = {}, covers = {}, loaded = false;
 
     function getJson(url, ms) {
       var ctl = window.AbortController ? new AbortController() : null;
@@ -148,62 +182,156 @@
       if (text != null) e.textContent = text;
       return e;
     }
+    function link(query, cls, text) {
+      var a = el("a", cls, text);
+      a.href = "albums.html" + query;
+      a.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;   // let "open in new tab" work
+        e.preventDefault();
+        history.pushState(null, "", a.href);
+        search.value = "";
+        show();
+        window.scrollTo(0, 0);
+      });
+      return a;
+    }
+    function letterQuery(l) { return "?letter=" + encodeURIComponent(l); }
+    function artistQuery(n) { return "?artist=" + encodeURIComponent(n); }
+    function plural(n, word) { return n + " " + word + (n === 1 ? "" : "s"); }
+    function byTitle(x, y) { return x.album.localeCompare(y.album); }
+
+    function drawBar(current) {
+      var used = {};
+      artists.forEach(function (a) { used[a.letter] = true; });
+      bar.textContent = "";
+      "#ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("").forEach(function (l) {
+        if (loaded && !used[l]) { bar.appendChild(el("span", "", l)); return; }
+        var a = link(letterQuery(l), "", l);
+        if (l === current) a.setAttribute("aria-current", "page");
+        bar.appendChild(a);
+      });
+    }
+
+    function home() {
+      var box = el("div", "home");
+      box.appendChild(el("h1", "", "The record shelf"));
+      box.appendChild(el("p", "", plural(albums.length, "album") + " · " + plural(artists.length, "artist")));
+      box.appendChild(el("p", "", "Pick a letter above, or search."));
+      view.appendChild(box);
+    }
+
+    function letterPage(l) {
+      var list = artists.filter(function (a) { return a.letter === l; });
+      var h = el("h1", "", l);
+      h.appendChild(el("small", "", plural(list.length, "artist")));
+      view.appendChild(h);
+      var box = el("div", "names");
+      list.forEach(function (a) {
+        var row = link(artistQuery(a.name), "", a.name);
+        row.appendChild(el("span", "", a.albums.length));
+        box.appendChild(row);
+      });
+      view.appendChild(box);
+    }
+
+    function artistPage(artist) {
+      var back = link(letterQuery(artist.letter), "back");
+      back.setAttribute("aria-label", "Artists under " + artist.letter);
+      back.innerHTML = '<svg width="12" height="16" viewBox="0 0 12 16" aria-hidden="true"><path d="M12 0 L0 8 L12 16 Z" fill="currentColor"></path></svg>';
+      back.appendChild(document.createTextNode(artist.letter));
+      view.appendChild(back);
+      var h = el("h1", "artist-title", artist.name);
+      h.appendChild(el("small", "", plural(artist.albums.length, "album")));
+      view.appendChild(h);
+      var grid = el("div", "covers");
+      artist.albums.slice().sort(byTitle).forEach(function (a) {
+        var card = el("div"), file = covers[a.artist + "|" + a.album];
+        if (file) {
+          var img = el("img");
+          img.src = "images/records/" + file;
+          img.alt = "Cover of " + a.album;
+          img.loading = "lazy";
+          card.appendChild(img);
+        } else card.appendChild(el("div", "nocover"));
+        var title = el("div", "title", a.album);
+        if (a.artist !== artist.name) title.appendChild(el("span", "credit", a.artist));   // the text on the cover
+        card.appendChild(title);
+        grid.appendChild(card);
+      });
+      view.appendChild(grid);
+    }
+
+    function results(q) {
+      var box = el("div", "found");
+      artists.forEach(function (artist) {
+        var named = artist.name.toLowerCase().indexOf(q) >= 0;
+        var hits = artist.albums.filter(function (a) {
+          return named || (a.artist + " " + a.album).toLowerCase().indexOf(q) >= 0;
+        });
+        if (!hits.length) return;
+        var section = el("section"), h = el("h2"), ul = el("ul");
+        h.appendChild(link(artistQuery(artist.name), "", artist.name));
+        hits.sort(byTitle).forEach(function (a) {
+          var li = el("li", "", a.album);
+          if (a.artist !== artist.name) li.appendChild(el("span", "credit", a.artist));
+          ul.appendChild(li);
+        });
+        section.appendChild(h);
+        section.appendChild(ul);
+        box.appendChild(section);
+      });
+      view.appendChild(box.firstChild ? box : el("p", "empty", "nothing on the shelf matches that"));
+    }
 
     function show() {
+      var params = new URLSearchParams(location.search);
       var q = search.value.trim().toLowerCase();
-      var shown = albums.filter(function (a) {
-        return !q || (a.artist + " " + a.artists.join(" ") + " " + a.album).toLowerCase().indexOf(q) >= 0;
-      });
-      var byArtist = {}, artists = [];
-      shown.forEach(function (a) {
-        a.artists.forEach(function (name) {   // a shared album is listed under each artist
-          if (!byArtist[name]) { byArtist[name] = []; artists.push(name); }
-          byArtist[name].push(a);
-        });
-      });
-      artists.sort(function (x, y) { return sortKey(x).localeCompare(sortKey(y)); });
-
-      list.textContent = "";
-      var letter = "";
-      artists.forEach(function (name) {
-        var l = firstLetter(name);
-        if (l !== letter && !q) { letter = l; list.appendChild(el("div", "letter", l)); }
-        var box = el("section", "artist");
-        box.appendChild(el("h2", "", name));
-        var ul = el("ul");
-        byArtist[name].sort(function (x, y) { return x.album.localeCompare(y.album); })
-          .forEach(function (a) {
-            var li = el("li", "", a.album);
-            if (a.artist !== name) li.appendChild(el("small", "", a.artist));   // the text on the cover
-            ul.appendChild(li);
-          });
-        box.appendChild(ul);
-        list.appendChild(box);
-      });
-      if (!shown.length) list.appendChild(el("p", "empty", "nothing on the shelf matches that"));
-
-      count.textContent = (q ? shown.length + " of " : "") + albums.length + " albums so far · " + artists.length + (artists.length === 1 ? " artist" : " artists");
-      count.appendChild(el("small", "", source));
+      var letter = params.get("letter"), artist = byName[params.get("artist")];
+      drawBar(q ? "" : artist ? artist.letter : letter);
+      if (!loaded) return;
+      view.textContent = "";
+      if (q) results(q);
+      else if (params.has("artist")) {
+        if (artist) artistPage(artist);
+        else view.appendChild(el("p", "empty", "that artist is not on the shelf"));
+      }
+      else if (letter) letterPage(letter);
+      else home();
     }
 
     function load(data, from) {
-      albums = data.map(function (a) {
-        var artists = a.artists && a.artists.length ? a.artists : [a.artist];
-        return { artist: a.artist, album: a.album, artists: artists };
+      albums = data;
+      byName = Object.create(null);
+      artists = [];
+      data.forEach(function (a) {
+        var names = a.artists && a.artists.length ? a.artists : [a.artist];
+        names.forEach(function (name, i) {   // a shared album is listed under each artist
+          if (!byName[name]) {
+            var sort = (a.sortNames && a.sortNames[i]) || name;   // "Fripp, Robert" for people
+            byName[name] = { name: name, sort: sortKey(sort), letter: firstLetter(sort), albums: [] };
+            artists.push(byName[name]);
+          }
+          byName[name].albums.push(a);
+        });
       });
-      source = from;
+      artists.sort(function (x, y) { return x.sort.localeCompare(y.sort); });
+      loaded = true;
+      document.querySelector(".source").textContent = from;
       show();
     }
 
+    drawBar("");
+    getJson("data/covers.json", 20000).then(function (d) { covers = d; if (loaded) show(); }).catch(function () {});
     getJson("api/albums", 25000)
       .then(function (d) { load(d, "live from the database"); })
       .catch(function () {
         getJson("data/albums.json", 10000)
           .then(function (d) { load(d, "saved copy"); })
-          .catch(function () { count.textContent = "the shelf could not be loaded"; });
+          .catch(function () { view.textContent = ""; view.appendChild(el("p", "empty", "the shelf could not be loaded")); });
       });
 
     search.addEventListener("input", show);
+    window.addEventListener("popstate", function () { search.value = ""; show(); });
   })();
   </script>
   <script>
