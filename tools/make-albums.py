@@ -3,6 +3,10 @@
 Writes:
   sql/002-seed-albums.sql  - fills dbo.Albums in Azure SQL (safe to run again)
   site/data/albums.json    - the saved copy the albums page shows when the database sleeps
+  sql/006-artists.sql      - creates and fills dbo.Artists and dbo.AlbumArtists (run after 002)
+
+tools/artists.json says which cover texts stand for which artists; a text not
+listed there is one artist.
 
 Run after adding records:  python3 tools/make-albums.py
 """
@@ -49,14 +53,96 @@ def write_sql(rows):
     with open(os.path.join(ROOT, "sql", "002-seed-albums.sql"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
 
-def write_json(rows):
+def artists_for(rows):
+    """The artists of each album, in the order they are listed (same order as rows)."""
+    with open(os.path.join(ROOT, "tools", "artists.json"), encoding="utf-8") as f:
+        listed = json.load(f)
+    unused = sorted(set(listed) - {a for a, _ in rows})
+    if unused:
+        print("warning: in artists.json but on no album:", ", ".join(unused))
+    spelling, out = {}, []   # the database ignores capitals, so keep one spelling per name
+    for credit, _ in rows:
+        names = []
+        for name in listed.get(credit, [credit]):
+            name = spelling.setdefault(name.strip().lower(), name.strip())
+            if name not in names:
+                names.append(name)
+        out.append(names)
+    return out
+
+def write_artists_sql(rows, artists):
+    q = lambda t: "N'" + t.replace("'", "''") + "'"
+    links = [(credit, title, name, position)
+             for (credit, title), names in zip(rows, artists)
+             for position, name in enumerate(names, 1)]
+    lines = [
+        "-- 006: artists and which albums they are on (%d albums, %d links)." % (len(rows), len(links)),
+        "-- Made by tools/make-albums.py. Run after 002. Safe to run again: the links are rebuilt.",
+        "-- Run the whole file at once. dbo.Albums is not changed.", "",
+        "SET XACT_ABORT ON;   -- any error undoes everything",
+        "BEGIN TRANSACTION;", "",
+        """IF OBJECT_ID(N'dbo.Artists', N'U') IS NULL
+    CREATE TABLE dbo.Artists (
+        Id    INT IDENTITY(1,1) NOT NULL CONSTRAINT PK_Artists PRIMARY KEY,
+        Name  NVARCHAR(200)     NOT NULL CONSTRAINT UQ_Artists_Name UNIQUE
+    );
+
+IF OBJECT_ID(N'dbo.AlbumArtists', N'U') IS NULL
+    CREATE TABLE dbo.AlbumArtists (
+        AlbumId   INT NOT NULL CONSTRAINT FK_AlbumArtists_Albums  REFERENCES dbo.Albums (Id) ON DELETE CASCADE,
+        ArtistId  INT NOT NULL CONSTRAINT FK_AlbumArtists_Artists REFERENCES dbo.Artists (Id),
+        Position  INT NOT NULL,
+        CONSTRAINT PK_AlbumArtists PRIMARY KEY (AlbumId, ArtistId)
+    );
+
+CREATE TABLE #Links (Credit NVARCHAR(200), Title NVARCHAR(300), Name NVARCHAR(200), Position INT);
+"""]
+    for i in range(0, len(links), 500):
+        lines.append("INSERT INTO #Links (Credit, Title, Name, Position) VALUES")
+        lines.append(",\n".join("    (%s, %s, %s, %d)" % (q(c), q(t), q(n), p) for c, t, n, p in links[i:i + 500]) + ";\n")
+    lines.append("""INSERT INTO dbo.Artists (Name)
+SELECT DISTINCT l.Name FROM #Links l
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Artists a WHERE a.Name = l.Name);
+
+DELETE FROM dbo.AlbumArtists;
+
+INSERT INTO dbo.AlbumArtists (AlbumId, ArtistId, Position)
+SELECT al.Id, ar.Id, l.Position
+FROM #Links l
+JOIN dbo.Albums  al ON al.Artist = l.Credit AND al.Album = l.Title
+JOIN dbo.Artists ar ON ar.Name = l.Name;
+
+DELETE FROM dbo.Artists
+WHERE NOT EXISTS (SELECT 1 FROM dbo.AlbumArtists x WHERE x.ArtistId = dbo.Artists.Id);
+
+DROP TABLE #Links;
+
+IF EXISTS (SELECT 1 FROM sys.database_principals WHERE name = N'entckidu-web')
+BEGIN
+    GRANT SELECT ON OBJECT::dbo.Artists TO [entckidu-web];
+    GRANT SELECT ON OBJECT::dbo.AlbumArtists TO [entckidu-web];
+END;
+
+COMMIT;
+
+SELECT (SELECT COUNT(*) FROM dbo.Artists)      AS Artists,
+       (SELECT COUNT(*) FROM dbo.AlbumArtists) AS Links,
+       (SELECT COUNT(*) FROM dbo.Albums al
+         WHERE NOT EXISTS (SELECT 1 FROM dbo.AlbumArtists x WHERE x.AlbumId = al.Id)) AS AlbumsWithoutArtist;""")
+    with open(os.path.join(ROOT, "sql", "006-artists.sql"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+    print("%d artists, %d links -> sql/006-artists.sql" % (len({n for names in artists for n in names}), len(links)))
+
+def write_json(rows, artists):
     os.makedirs(os.path.join(ROOT, "site", "data"), exist_ok=True)
-    data = [{"artist": a, "album": b} for a, b in rows]
+    data = [{"artist": a, "album": b, "artists": n} for (a, b), n in zip(rows, artists)]
     with open(os.path.join(ROOT, "site", "data", "albums.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 
 if __name__ == "__main__":
     rows = albums()
     write_sql(rows)
-    write_json(rows)
+    artists = artists_for(rows)
+    write_artists_sql(rows, artists)
+    write_json(rows, artists)
     print("%d albums -> sql/002-seed-albums.sql, site/data/albums.json" % len(rows))

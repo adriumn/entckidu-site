@@ -80,6 +80,7 @@
       color: #efe7d4; border-bottom: 1px solid rgba(95,179,106,0.45); padding-bottom: 0.15rem; margin-bottom: 0.2rem;
     }
     .artist li { list-style: none; font-size: 1.08rem; line-height: 1.35; color: #d8d0bd; padding-left: 0.6rem; }
+    .artist li small { display: block; font-size: 0.8em; font-style: italic; color: rgba(216,208,189,0.6); }
     .letter {
       font-family: "Cinzel", serif; font-size: 1.6rem; color: #6fc47a; margin: 0.4rem 0 0.4rem;
       break-after: avoid;
@@ -151,12 +152,14 @@
     function show() {
       var q = search.value.trim().toLowerCase();
       var shown = albums.filter(function (a) {
-        return !q || (a.artist + " " + a.album).toLowerCase().indexOf(q) >= 0;
+        return !q || (a.artist + " " + a.artists.join(" ") + " " + a.album).toLowerCase().indexOf(q) >= 0;
       });
       var byArtist = {}, artists = [];
       shown.forEach(function (a) {
-        if (!byArtist[a.artist]) { byArtist[a.artist] = []; artists.push(a.artist); }
-        byArtist[a.artist].push(a.album);
+        a.artists.forEach(function (name) {   // a shared album is listed under each artist
+          if (!byArtist[name]) { byArtist[name] = []; artists.push(name); }
+          byArtist[name].push(a);
+        });
       });
       artists.sort(function (x, y) { return sortKey(x).localeCompare(sortKey(y)); });
 
@@ -168,8 +171,12 @@
         var box = el("section", "artist");
         box.appendChild(el("h2", "", name));
         var ul = el("ul");
-        byArtist[name].sort(function (x, y) { return x.localeCompare(y); })
-          .forEach(function (al) { ul.appendChild(el("li", "", al)); });
+        byArtist[name].sort(function (x, y) { return x.album.localeCompare(y.album); })
+          .forEach(function (a) {
+            var li = el("li", "", a.album);
+            if (a.artist !== name) li.appendChild(el("small", "", a.artist));   // the text on the cover
+            ul.appendChild(li);
+          });
         box.appendChild(ul);
         list.appendChild(box);
       });
@@ -180,7 +187,10 @@
     }
 
     function load(data, from) {
-      albums = data.map(function (a) { return { artist: a.artist, album: a.album }; });
+      albums = data.map(function (a) {
+        var artists = a.artists && a.artists.length ? a.artists : [a.artist];
+        return { artist: a.artist, album: a.album, artists: artists };
+      });
       source = from;
       show();
     }
