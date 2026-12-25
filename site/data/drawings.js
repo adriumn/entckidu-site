@@ -2,6 +2,8 @@
    To add one: put the picture in images/drawings/, add a line at the TOP
    of this list, then run: python3 tools/make-thumbs.py */
 var DRAWINGS = [
+  ["drawing-pale-riders.jpg", "Pale riders"],
+  ["drawing-serbian-patriarch.jpg", "Serbian patriarch"],
   ["drawing-four-on-a-bench.jpg", "Four on a bench"],
   ["drawing-bearded-face-grey-pencil.jpg", "Bearded face in grey pencil"],
   ["drawing-man-on-a-park-bench.jpg", "Man on a park bench"],

@@ -1,4 +1,4 @@
--- 006: artists and which albums they are on (814 albums, 826 links).
+-- 006: artists and which albums they are on (827 albums, 839 links).
 -- Made by tools/make-albums.py. Run after 002. Safe to run again: the links are rebuilt.
 -- Run the whole file at once. dbo.Albums is not changed.
 
@@ -73,6 +73,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Area', N'Maledetti', N'Area', 1),
     (N'Argent', N'Nexus', N'Argent', 1),
     (N'Arzachel', N'Arzachel', N'Arzachel', 1),
+    (N'Atlantis', N'Live', N'Atlantis', 1),
     (N'Atoll', N'Musiciens-Magiciens', N'Atoll', 1),
     (N'Audience', N'Audience / Friend''s Friend''s Friend', N'Audience', 1),
     (N'Audience', N'Friend''s Friend''s Friend', N'Audience', 1),
@@ -90,6 +91,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Beggars Opera', N'Waters of Change', N'Beggars Opera', 1),
     (N'Birth Control', N'Gold Rock', N'Birth Control', 1),
     (N'Birth Control', N'Hoodoo Man', N'Birth Control', 1),
+    (N'Birth Control', N'Operation', N'Birth Control', 1),
     (N'Björk', N'Debut', N'Björk', 1),
     (N'Björk', N'Homogenic', N'Björk', 1),
     (N'Black Sabbath', N'13', N'Black Sabbath', 1),
@@ -101,6 +103,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Bob Dylan', N'Desire', N'Bob Dylan', 1),
     (N'Bob Dylan', N'Modern Times', N'Bob Dylan', 1),
     (N'Bob Dylan', N'Street-Legal', N'Bob Dylan', 1),
+    (N'Boston', N'Third Stage', N'Boston', 1),
     (N'Brand X', N'Masques', N'Brand X', 1),
     (N'Brand X', N'Moroccan Roll', N'Brand X', 1),
     (N'Brand X', N'Product', N'Brand X', 1),
@@ -413,6 +416,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Joe Walsh', N'But Seriously, Folks...', N'Joe Walsh', 1),
     (N'Joe Walsh', N'There Goes the Neighborhood', N'Joe Walsh', 1),
     (N'Joe Zawinul', N'Faces & Places', N'Joe Zawinul', 1),
+    (N'John Handy', N'Where Go the Boats', N'John Handy', 1),
     (N'John Lennon', N'Imagine', N'John Lennon', 1),
     (N'John Lennon', N'Mind Games', N'John Lennon', 1),
     (N'John Lennon', N'Plastic Ono Band', N'John Lennon', 1),
@@ -488,9 +492,11 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Magna Carta', N'Seasons', N'Magna Carta', 1),
     (N'Mahavishnu Orchestra', N'Birds of Fire', N'Mahavishnu Orchestra', 1),
     (N'Mahavishnu Orchestra', N'The Inner Mounting Flame', N'Mahavishnu Orchestra', 1),
+    (N'Mahavishnu Orchestra', N'Visions of the Emerald Beyond', N'Mahavishnu Orchestra', 1),
     (N'Manowar', N'Kings of Metal', N'Manowar', 1),
     (N'Manuel Göttsching', N'E2-E4', N'Manuel Göttsching', 1),
     (N'Marc Almond', N'Mother Fist', N'Marc Almond', 1),
+    (N'Marianne Faithfull', N'Broken English', N'Marianne Faithfull', 1),
     (N'Marillion', N'Fugazi', N'Marillion', 1),
     (N'Marillion', N'Misplaced Childhood', N'Marillion', 1),
     (N'Marillion', N'Script for a Jester''s Tear', N'Marillion', 1),
@@ -515,15 +521,15 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mike Oldfield', N'Amarok', N'Mike Oldfield', 1),
     (N'Miles Davis', N'Seven Steps to Heaven', N'Miles Davis', 1),
     (N'Mircea Baniciu', N'Secunda 1', N'Mircea Baniciu', 1),
-    (N'Mircea Vintilă', N'Crezul meu', N'Mircea Vintilă', 1),
+    (N'Mircea Vintilă', N'Crezul meu', N'Mircea Vintilă', 1);
+
+INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mircea Vintilă', N'Mircea Vintilă', N'Mircea Vintilă', 1),
     (N'Mircea Vintilă', N'Peripeții noi', N'Mircea Vintilă', 1),
     (N'Moebius & Plank', N'Rastakraut Pasta', N'Moebius & Plank', 1),
     (N'Molly Hatchet', N'Molly Hatchet', N'Molly Hatchet', 1),
     (N'Mondial', N'Romanță fără ecou', N'Mondial', 1),
-    (N'Morrissey', N'You Are the Quarry', N'Morrissey', 1);
-
-INSERT INTO #Links (Credit, Title, Name, Position) VALUES
+    (N'Morrissey', N'You Are the Quarry', N'Morrissey', 1),
     (N'Mother Gong', N'Robot Woman', N'Mother Gong', 1),
     (N'Motorpsycho', N'Behind the Sun', N'Motorpsycho', 1),
     (N'Motörhead', N'Overnight Sensation', N'Motörhead', 1),
@@ -593,6 +599,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Ozzy Osbourne', N'The Ultimate Sin', N'Ozzy Osbourne', 1),
     (N'Ozzy Osbourne & Randy Rhoads', N'Tribute', N'Ozzy Osbourne', 1),
     (N'Partizan', N'Am cu ce', N'Partizan', 1),
+    (N'Passport', N'Garden of Eden', N'Passport', 1),
     (N'Patrick Moraz', N'i', N'Patrick Moraz', 1),
     (N'Patrick Moraz & Syrinx', N'Coexistence', N'Patrick Moraz', 1),
     (N'Patti Smith', N'Gone Again', N'Patti Smith', 1),
@@ -639,6 +646,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Pink Floyd', N'Wish You Were Here', N'Pink Floyd', 1),
     (N'Potemkine', N'Triton', N'Potemkine', 1),
     (N'Procol Harum', N'A Salty Dog', N'Procol Harum', 1),
+    (N'Procol Harum', N'A Whiter Shade of Pale', N'Procol Harum', 1),
+    (N'Procol Harum', N'Live: In Concert with the Edmonton Symphony Orchestra', N'Procol Harum', 1),
     (N'Progresiv TM', N'Dreptul de a visa', N'Progresiv TM', 1),
     (N'Progresiv TM', N'Puterea muzicii', N'Progresiv TM', 1),
     (N'Pró Musica', N'Pró Musica', N'Pró Musica', 1),
@@ -671,6 +680,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Roy Harper', N'Valentine', N'Roy Harper', 1),
     (N'Roy Harper & Jimmy Page', N'Whatever Happened to Jugula?', N'Roy Harper', 1),
     (N'Roșu și Negru', N'Roșu și Negru', N'Roșu și Negru', 1),
+    (N'Rupert Hine', N'Immunity', N'Rupert Hine', 1),
     (N'Rush', N'2112', N'Rush', 1),
     (N'Rush', N'Caress of Steel', N'Rush', 1),
     (N'Rush', N'Counterparts', N'Rush', 1),
@@ -691,10 +701,12 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'SBB', N'Słowem biegnę do ciebie', N'SBB', 1),
     (N'Schroeder', N'Live in Tokio', N'Schroeder', 1),
     (N'Scorpions', N'Savage Amusement', N'Scorpions', 1),
+    (N'Semnal M', N'Cîntece transilvane', N'Semnal M', 1),
     (N'Semnal M', N'Povești la gura sobei', N'Semnal M', 1),
     (N'Sfinx', N'Din nou acasă / Zmeul / Fetele albinele', N'Sfinx', 1),
     (N'Sfinx', N'Lume albă', N'Sfinx', 1),
     (N'Sfinx', N'Zalmoxe', N'Sfinx', 1),
+    (N'Shadowfax', N'Shadowdance', N'Shadowfax', 1),
     (N'Shadowfax', N'Watercourse Way', N'Shadowfax', 1),
     (N'Shakti with John McLaughlin', N'A Handful of Beauty', N'John McLaughlin', 1),
     (N'Shakti with John McLaughlin', N'Natural Elements', N'John McLaughlin', 1),
@@ -736,6 +748,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Strawbs', N'Deadlines', N'Strawbs', 1),
     (N'Strawbs', N'From the Witchwood', N'Strawbs', 1),
     (N'Strawbs', N'Hero and Heroine', N'Strawbs', 1),
+    (N'Styx', N'Pieces of Eight', N'Styx', 1),
     (N'Supersister', N'Present from Nancy', N'Supersister', 1),
     (N'Supersister', N'To the Highest Bidder', N'Supersister', 1),
     (N'Supertramp', N'...Famous Last Words...', N'Supertramp', 1),
