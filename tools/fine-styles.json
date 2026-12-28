@@ -34,7 +34,12 @@
   "Berlin School": "Ambient",
   "NWOBHM": "Heavy Metal",
   "Progressive Metal": "Heavy Metal",
-  "Stoner Metal": "Heavy Metal"
+  "Stoner Metal": "Heavy Metal",
+  "Space Prog": "Prog Rock",
+  "Neo-Prog": "Prog Rock",
+  "Eclectic Prog": "Prog Rock",
+  "American Prog": "Prog Rock",
+  "Eastern Euro Prog": "Prog Rock"
  },
  "artists": {
   "Camel": {
@@ -857,6 +862,7 @@
   },
   "Eloy": {
    "styles": [
+    "Space Prog",
     "Space Rock"
    ],
    "albums": {}
@@ -1290,6 +1296,7 @@
   },
   "Nektar": {
    "styles": [
+    "Space Prog",
     "Space Rock"
    ],
    "albums": {}
@@ -1356,6 +1363,7 @@
   },
   "Pink Floyd": {
    "styles": [
+    "Space Prog",
     "Space Rock"
    ],
    "albums": {}
@@ -1470,6 +1478,7 @@
   },
   "Sfinx": {
    "styles": [
+    "Eastern Euro Prog",
     "Ethno Rock"
    ],
    "albums": {}
@@ -1488,6 +1497,7 @@
   },
   "Smak": {
    "styles": [
+    "Eastern Euro Prog",
     "Ethno Rock"
    ],
    "albums": {}
@@ -1759,6 +1769,66 @@
   "Zodiac": {
    "styles": [
     "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Marillion": {
+   "styles": [
+    "Neo-Prog"
+   ],
+   "albums": {}
+  },
+  "Fish": {
+   "styles": [
+    "Neo-Prog"
+   ],
+   "albums": {}
+  },
+  "Gentle Giant": {
+   "styles": [
+    "Eclectic Prog"
+   ],
+   "albums": {}
+  },
+  "Van der Graaf Generator": {
+   "styles": [
+    "Eclectic Prog"
+   ],
+   "albums": {}
+  },
+  "Gnidrolog": {
+   "styles": [
+    "Eclectic Prog"
+   ],
+   "albums": {}
+  },
+  "Kansas": {
+   "styles": [
+    "American Prog"
+   ],
+   "albums": {}
+  },
+  "FFN": {
+   "styles": [
+    "Eastern Euro Prog"
+   ],
+   "albums": {}
+  },
+  "Niemen": {
+   "styles": [
+    "Eastern Euro Prog"
+   ],
+   "albums": {}
+  },
+  "Czesław Niemen": {
+   "styles": [
+    "Eastern Euro Prog"
+   ],
+   "albums": {}
+  },
+  "Procol Harum": {
+   "styles": [
+    "Symphonic Prog"
    ],
    "albums": {}
   }
