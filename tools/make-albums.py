@@ -176,7 +176,7 @@ def write_sort_sql(artists):
     print("%d sort names -> sql/007-sort-names.sql" % len(rows))
 
 COUNTRIES = {
-    "AT": "Austria", "AU": "Australia", "BE": "Belgium", "CA": "Canada", "CH": "Switzerland",
+    "AT": "Austria", "AU": "Australia", "BA": "Bosnia and Herzegovina", "BE": "Belgium", "CA": "Canada", "CH": "Switzerland",
     "CZ": "Czechia", "DE": "Germany", "ES": "Spain", "FI": "Finland", "FR": "France",
     "GB": "United Kingdom", "GR": "Greece", "HU": "Hungary", "IE": "Ireland", "IL": "Israel",
     "IS": "Iceland", "IT": "Italy", "LV": "Latvia", "NL": "Netherlands", "NO": "Norway", "PL": "Poland",

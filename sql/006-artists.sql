@@ -1,4 +1,4 @@
--- 006: artists and which albums they are on (875 albums, 887 links).
+-- 006: artists and which albums they are on (892 albums, 905 links).
 -- Made by tools/make-albums.py. Run after 002. Safe to run again: the links are rebuilt.
 -- Run the whole file at once. dbo.Albums is not changed.
 
@@ -176,6 +176,9 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Colosseum', N'Daughter of Time', N'Colosseum', 1),
     (N'Colosseum', N'Valentyne Suite', N'Colosseum', 1),
     (N'Colosseum II', N'Electric Savage', N'Colosseum II', 1),
+    (N'Compact', N'Cine ești tu, oare?', N'Compact', 1),
+    (N'Compact', N'Cîntec pentru prieteni', N'Compact', 1),
+    (N'Compact', N'Fata din vis', N'Compact', 1),
     (N'Coryell/Mouzon', N'Back Together Again', N'Coryell/Mouzon', 1),
     (N'COS', N'Postaeolian Train Robbery', N'COS', 1),
     (N'Coverdale · Page', N'Coverdale · Page', N'Coverdale · Page', 1),
@@ -364,6 +367,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Ian Anderson', N'Walk into Light', N'Ian Anderson', 1),
     (N'Implant pentru Refuz', N'Acustic (Live@Unirii15)', N'Implant pentru Refuz', 1),
     (N'Implant pentru Refuz', N'Cartography', N'Implant pentru Refuz', 1),
+    (N'Indexi', N'Indexi', N'Indexi', 1),
     (N'Infel Gamothrate', N'Music for the Best Men', N'Infel Gamothrate', 1),
     (N'Ioan Gyuri Pascu', N'12 ani, 12 balade', N'Ioan Gyuri Pascu', 1),
     (N'Ioan Gyuri Pascu', N'Gânduri nevinovate', N'Ioan Gyuri Pascu', 1),
@@ -372,6 +376,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Ioan Gyuri Pascu', N'Mașina cu jazzolină', N'Ioan Gyuri Pascu', 1),
     (N'Ioan Gyuri Pascu', N'Prinde o stea', N'Ioan Gyuri Pascu', 1),
     (N'Ioan Gyuri Pascu', N'Stângul de a visa', N'Ioan Gyuri Pascu', 1),
+    (N'Iris', N'Iris', N'Iris', 1),
+    (N'Iris', N'Iris II', N'Iris', 1),
     (N'Iris', N'Iris IV', N'Iris', 1),
     (N'Iris', N'Lumea toată e un circ', N'Iris', 1),
     (N'Iris', N'Nu te opri!', N'Iris', 1),
@@ -443,6 +449,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'John McLaughlin', N'Thieves and Poets', N'John McLaughlin', 1),
     (N'John McLaughlin with the One Truth Band', N'Electric Dreams', N'John McLaughlin', 1),
     (N'Johnny McLaughlin', N'Electric Guitarist', N'Johnny McLaughlin', 1),
+    (N'Johnny Răducanu', N'Confesiuni II', N'Johnny Răducanu', 1),
     (N'Jon and Vangelis', N'The Friends of Mr Cairo', N'Jon and Vangelis', 1),
     (N'Joni Mitchell', N'Don Juan''s Reckless Daughter', N'Joni Mitchell', 1),
     (N'Judas Priest', N'British Steel', N'Judas Priest', 1),
@@ -480,6 +487,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Koinonia', N'More Than a Feelin''', N'Koinonia', 1),
     (N'Kraan', N'Andy Nogger', N'Kraan', 1),
     (N'Kraan', N'Live', N'Kraan', 1),
+    (N'Krypton', N'30 minute', N'Krypton', 1),
+    (N'Krypton', N'Fără teamă', N'Krypton', 1),
     (N'Kult', N'Kult', N'Kult', 1),
     (N'Le Orme', N'Felona e Sorona', N'Le Orme', 1),
     (N'Led Zeppelin', N'Houses of the Holy', N'Led Zeppelin', 1),
@@ -512,7 +521,9 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mahagon', N'Mahagon', N'Mahagon', 1),
     (N'Mahagon', N'Slunečnice pro Vincenta van Gogha', N'Mahagon', 1),
     (N'Mahavishnu Orchestra', N'Birds of Fire', N'Mahavishnu Orchestra', 1),
-    (N'Mahavishnu Orchestra', N'The Inner Mounting Flame', N'Mahavishnu Orchestra', 1),
+    (N'Mahavishnu Orchestra', N'The Inner Mounting Flame', N'Mahavishnu Orchestra', 1);
+
+INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mahavishnu Orchestra', N'Visions of the Emerald Beyond', N'Mahavishnu Orchestra', 1),
     (N'Manowar', N'Kings of Metal', N'Manowar', 1),
     (N'Manuel Göttsching', N'E2-E4', N'Manuel Göttsching', 1),
@@ -521,9 +532,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Marillion', N'Fugazi', N'Marillion', 1),
     (N'Marillion', N'Misplaced Childhood', N'Marillion', 1),
     (N'Marillion', N'Script for a Jester''s Tear', N'Marillion', 1),
-    (N'Marillion', N'The Thieving Magpie', N'Marillion', 1);
-
-INSERT INTO #Links (Credit, Title, Name, Position) VALUES
+    (N'Marillion', N'The Thieving Magpie', N'Marillion', 1),
     (N'Marina Voica & Mircea Baniciu', N'Tu vei rămâne tu / Săptămâna', N'Mircea Baniciu', 1),
     (N'Marián Varga & Collegium Musicum', N'Marián Varga & Collegium Musicum', N'Collegium Musicum', 1),
     (N'Mark Knopfler', N'Sailing to Philadelphia', N'Mark Knopfler', 1),
@@ -548,6 +557,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mircea Vintilă', N'Crezul meu', N'Mircea Vintilă', 1),
     (N'Mircea Vintilă', N'Mircea Vintilă', N'Mircea Vintilă', 1),
     (N'Mircea Vintilă', N'Peripeții noi', N'Mircea Vintilă', 1),
+    (N'Mircea Vintilă & Florian Pittiș', N'Nu trîntiți ușa!', N'Mircea Vintilă', 1),
+    (N'Mircea Vintilă & Florian Pittiș', N'Nu trîntiți ușa!', N'Florian Pittiș', 2),
     (N'Moebius & Plank', N'Rastakraut Pasta', N'Moebius & Plank', 1),
     (N'Molly Hatchet', N'Molly Hatchet', N'Molly Hatchet', 1),
     (N'Mondial', N'Romanță fără ecou', N'Mondial', 1),
@@ -561,6 +572,10 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'National Health', N'National Health', N'National Health', 1),
     (N'National Health', N'Of Queues and Cures', N'National Health', 1),
     (N'National Health', N'Playtime', N'National Health', 1),
+    (N'Negură Bunget', N'Om', N'Negură Bunget', 1),
+    (N'Negură Bunget', N'Tău', N'Negură Bunget', 1),
+    (N'Negură Bunget', N'Vîrstele pămîntului', N'Negură Bunget', 1),
+    (N'Negură Bunget', N'Zi', N'Negură Bunget', 1),
     (N'Neil Young', N'Comes a Time', N'Neil Young', 1),
     (N'Neil Young', N'Old Ways', N'Neil Young', 1),
     (N'Nektar', N'...Sounds Like This', N'Nektar', 1),
@@ -675,6 +690,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Piramis', N'Piramis 2', N'Piramis', 1),
     (N'Pokolgép', N'Pokoli színjáték', N'Pokolgép', 1),
     (N'Pokolgép', N'Éjszakai bevetés', N'Pokolgép', 1),
+    (N'Post Scriptum', N'Post Scriptum', N'Post Scriptum', 1),
     (N'Potemkine', N'Triton', N'Potemkine', 1),
     (N'Procol Harum', N'A Salty Dog', N'Procol Harum', 1),
     (N'Procol Harum', N'A Whiter Shade of Pale', N'Procol Harum', 1),
@@ -700,6 +716,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Rezident EX', N'Alpha', N'Rezident EX', 1),
     (N'Rezident EX', N'Audio Doping', N'Rezident EX', 1),
     (N'Riblja Čorba', N'Mrtva priroda', N'Riblja Čorba', 1),
+    (N'Riff', N'Primii pași', N'Riff', 1),
     (N'Riverside', N'Out of Myself', N'Riverside', 1),
     (N'Robert Fripp', N'Let the Power Fall', N'Robert Fripp', 1),
     (N'Robin Trower', N'Back It Up', N'Robin Trower', 1),
@@ -737,6 +754,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Schroeder', N'Live in Tokio', N'Schroeder', 1),
     (N'Scorpions', N'Savage Amusement', N'Scorpions', 1),
     (N'Semnal M', N'Cîntece transilvane', N'Semnal M', 1),
+    (N'Semnal M', N'Planeta visurilor noastre', N'Semnal M', 1),
     (N'Semnal M', N'Povești la gura sobei', N'Semnal M', 1),
     (N'Sfinx', N'Din nou acasă / Zmeul / Fetele albinele', N'Sfinx', 1),
     (N'Sfinx', N'Lume albă', N'Sfinx', 1),

@@ -1,4 +1,4 @@
--- 008: countries of origin of artists (28 countries, 406 links).
+-- 008: countries of origin of artists (29 countries, 414 links).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again: the links are rebuilt.
 -- Run the whole file at once.
 
@@ -23,6 +23,7 @@ INSERT INTO dbo.Countries (Code, Name)
 SELECT v.Code, v.Name FROM (VALUES
     ('AT', N'Austria'),
     ('AU', N'Australia'),
+    ('BA', N'Bosnia and Herzegovina'),
     ('BE', N'Belgium'),
     ('CA', N'Canada'),
     ('CH', N'Switzerland'),
@@ -128,6 +129,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Collegium Musicum', 'SK', 1),
     (N'Colosseum', 'GB', 1),
     (N'Colosseum II', 'GB', 1),
+    (N'Compact', 'RO', 1),
     (N'Coryell/Mouzon', 'US', 1),
     (N'Coverdale · Page', 'GB', 1),
     (N'Cravinkel', 'DE', 1),
@@ -177,6 +179,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Fish', 'GB', 1),
     (N'Flairck', 'NL', 1),
     (N'Fleetwood Mac', 'GB', 1),
+    (N'Florian Pittiș', 'RO', 1),
     (N'Fläsket Brinner', 'SE', 1),
     (N'Focus', 'NL', 1),
     (N'Foreigner', 'US', 1),
@@ -217,6 +220,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Hölderlin', 'DE', 1),
     (N'Ian Anderson', 'GB', 1),
     (N'Implant pentru Refuz', 'RO', 1),
+    (N'Indexi', 'BA', 1),
     (N'Infel Gamothrate', 'FI', 1),
     (N'Ioan Gyuri Pascu', 'RO', 1),
     (N'Iris', 'RO', 1),
@@ -240,6 +244,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'John Lennon', 'GB', 1),
     (N'John McLaughlin', 'GB', 1),
     (N'Johnny McLaughlin', 'GB', 1),
+    (N'Johnny Răducanu', 'RO', 1),
     (N'Jon and Vangelis', 'GB', 1),
     (N'Jon and Vangelis', 'GR', 2),
     (N'Joni Mitchell', 'CA', 1),
@@ -261,6 +266,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Kingston Wall', 'FI', 1),
     (N'Koinonia', 'US', 1),
     (N'Kraan', 'DE', 1),
+    (N'Krypton', 'RO', 1),
     (N'Kult', 'PL', 1),
     (N'Le Orme', 'IT', 1),
     (N'Led Zeppelin', 'GB', 1),
@@ -308,6 +314,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Moving Gelatine Plates', 'FR', 1),
     (N'Mythos', 'DE', 1),
     (N'National Health', 'GB', 1),
+    (N'Negură Bunget', 'RO', 1),
     (N'Neil Young', 'CA', 1),
     (N'Nektar', 'DE', 1),
     (N'Neu!', 'DE', 1),
@@ -350,6 +357,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Pink Floyd', 'GB', 1),
     (N'Piramis', 'HU', 1),
     (N'Pokolgép', 'HU', 1),
+    (N'Post Scriptum', 'RO', 1),
     (N'Potemkine', 'FR', 1),
     (N'Procol Harum', 'GB', 1),
     (N'Progresiv TM', 'RO', 1),
@@ -362,6 +370,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Return to Forever', 'US', 1),
     (N'Rezident EX', 'RO', 1),
     (N'Riblja Čorba', 'RS', 1),
+    (N'Riff', 'RO', 1),
     (N'Riverside', 'PL', 1),
     (N'Robert Fripp', 'GB', 1),
     (N'Robert Wyatt', 'GB', 1),

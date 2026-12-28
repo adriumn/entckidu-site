@@ -1,4 +1,4 @@
--- 002: fill Albums from the captions on the music page (875 albums, doubles merged).
+-- 002: fill Albums from the captions on the music page (892 albums, doubles merged).
 -- Made by tools/make-albums.py. Safe to run again: albums already in the table are skipped.
 
 INSERT INTO dbo.Albums (Artist, Album)
@@ -161,6 +161,9 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Colosseum', N'Daughter of Time'),
     (N'Colosseum', N'Valentyne Suite'),
     (N'Colosseum II', N'Electric Savage'),
+    (N'Compact', N'Cine ești tu, oare?'),
+    (N'Compact', N'Cîntec pentru prieteni'),
+    (N'Compact', N'Fata din vis'),
     (N'Coryell/Mouzon', N'Back Together Again'),
     (N'COS', N'Postaeolian Train Robbery'),
     (N'Coverdale · Page', N'Coverdale · Page'),
@@ -304,15 +307,15 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Gong', N'Magick Brother'),
     (N'Gong', N'Rejoice! I''m Dead!'),
     (N'Gong', N'Shamal'),
-    (N'Gong', N'Shapeshifter'),
-    (N'Gong', N'You'),
-    (N'Gong', N'Zero to Infinity'),
-    (N'Gordon Lightfoot', N'Dream Street Rose')
+    (N'Gong', N'Shapeshifter')
 ) AS v(Artist, Album)
 WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
 
 INSERT INTO dbo.Albums (Artist, Album)
 SELECT v.Artist, v.Album FROM (VALUES
+    (N'Gong', N'You'),
+    (N'Gong', N'Zero to Infinity'),
+    (N'Gordon Lightfoot', N'Dream Street Rose'),
     (N'Grateful Dead', N'Blues for Allah'),
     (N'Gravy Train', N'Gravy Train'),
     (N'Grobschnitt', N'Ballermann'),
@@ -347,6 +350,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Ian Anderson', N'Walk into Light'),
     (N'Implant pentru Refuz', N'Acustic (Live@Unirii15)'),
     (N'Implant pentru Refuz', N'Cartography'),
+    (N'Indexi', N'Indexi'),
     (N'Infel Gamothrate', N'Music for the Best Men'),
     (N'Ioan Gyuri Pascu', N'12 ani, 12 balade'),
     (N'Ioan Gyuri Pascu', N'Gânduri nevinovate'),
@@ -355,6 +359,8 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Ioan Gyuri Pascu', N'Mașina cu jazzolină'),
     (N'Ioan Gyuri Pascu', N'Prinde o stea'),
     (N'Ioan Gyuri Pascu', N'Stângul de a visa'),
+    (N'Iris', N'Iris'),
+    (N'Iris', N'Iris II'),
     (N'Iris', N'Iris IV'),
     (N'Iris', N'Lumea toată e un circ'),
     (N'Iris', N'Nu te opri!'),
@@ -424,6 +430,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'John McLaughlin', N'Thieves and Poets'),
     (N'John McLaughlin with the One Truth Band', N'Electric Dreams'),
     (N'Johnny McLaughlin', N'Electric Guitarist'),
+    (N'Johnny Răducanu', N'Confesiuni II'),
     (N'Jon and Vangelis', N'The Friends of Mr Cairo'),
     (N'Joni Mitchell', N'Don Juan''s Reckless Daughter'),
     (N'Judas Priest', N'British Steel'),
@@ -455,19 +462,21 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'King Crimson', N'Red'),
     (N'King Crimson', N'Starless and Bible Black'),
     (N'King Crimson', N'USA'),
-    (N'Kingston Wall', N'II'),
-    (N'KISS', N'Music from The Elder'),
-    (N'KISS', N'Unmasked'),
-    (N'Koinonia', N'More Than a Feelin'''),
-    (N'Kraan', N'Andy Nogger'),
-    (N'Kraan', N'Live'),
-    (N'Kult', N'Kult'),
-    (N'Le Orme', N'Felona e Sorona')
+    (N'Kingston Wall', N'II')
 ) AS v(Artist, Album)
 WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
 
 INSERT INTO dbo.Albums (Artist, Album)
 SELECT v.Artist, v.Album FROM (VALUES
+    (N'KISS', N'Music from The Elder'),
+    (N'KISS', N'Unmasked'),
+    (N'Koinonia', N'More Than a Feelin'''),
+    (N'Kraan', N'Andy Nogger'),
+    (N'Kraan', N'Live'),
+    (N'Krypton', N'30 minute'),
+    (N'Krypton', N'Fără teamă'),
+    (N'Kult', N'Kult'),
+    (N'Le Orme', N'Felona e Sorona'),
     (N'Led Zeppelin', N'Houses of the Holy'),
     (N'Led Zeppelin', N'III'),
     (N'Led Zeppelin', N'Led Zeppelin'),
@@ -532,6 +541,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Mircea Vintilă', N'Crezul meu'),
     (N'Mircea Vintilă', N'Mircea Vintilă'),
     (N'Mircea Vintilă', N'Peripeții noi'),
+    (N'Mircea Vintilă & Florian Pittiș', N'Nu trîntiți ușa!'),
     (N'Moebius & Plank', N'Rastakraut Pasta'),
     (N'Molly Hatchet', N'Molly Hatchet'),
     (N'Mondial', N'Romanță fără ecou'),
@@ -545,6 +555,10 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'National Health', N'National Health'),
     (N'National Health', N'Of Queues and Cures'),
     (N'National Health', N'Playtime'),
+    (N'Negură Bunget', N'Om'),
+    (N'Negură Bunget', N'Tău'),
+    (N'Negură Bunget', N'Vîrstele pămîntului'),
+    (N'Negură Bunget', N'Zi'),
     (N'Neil Young', N'Comes a Time'),
     (N'Neil Young', N'Old Ways'),
     (N'Nektar', N'...Sounds Like This'),
@@ -603,7 +617,12 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Ozzy Osbourne', N'Blizzard of Ozz'),
     (N'Ozzy Osbourne', N'No More Tears'),
     (N'Ozzy Osbourne', N'No Rest for the Wicked'),
-    (N'Ozzy Osbourne', N'Ozzmosis'),
+    (N'Ozzy Osbourne', N'Ozzmosis')
+) AS v(Artist, Album)
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
+
+INSERT INTO dbo.Albums (Artist, Album)
+SELECT v.Artist, v.Album FROM (VALUES
     (N'Ozzy Osbourne', N'Speak of the Devil'),
     (N'Ozzy Osbourne', N'The Ultimate Sin'),
     (N'Ozzy Osbourne & Randy Rhoads', N'Tribute'),
@@ -617,12 +636,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Patti Smith Group', N'Easter'),
     (N'Paul & Linda McCartney', N'Ram'),
     (N'Paul McCartney', N'McCartney'),
-    (N'Paul Simon', N'Graceland')
-) AS v(Artist, Album)
-WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
-
-INSERT INTO dbo.Albums (Artist, Album)
-SELECT v.Artist, v.Album FROM (VALUES
+    (N'Paul Simon', N'Graceland'),
     (N'Paul Simon', N'Hearts and Bones'),
     (N'Paul Simon', N'One-Trick Pony'),
     (N'Paul Simon', N'Paul Simon'),
@@ -664,6 +678,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Piramis', N'Piramis 2'),
     (N'Pokolgép', N'Pokoli színjáték'),
     (N'Pokolgép', N'Éjszakai bevetés'),
+    (N'Post Scriptum', N'Post Scriptum'),
     (N'Potemkine', N'Triton'),
     (N'Procol Harum', N'A Salty Dog'),
     (N'Procol Harum', N'A Whiter Shade of Pale'),
@@ -689,6 +704,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Rezident EX', N'Alpha'),
     (N'Rezident EX', N'Audio Doping'),
     (N'Riblja Čorba', N'Mrtva priroda'),
+    (N'Riff', N'Primii pași'),
     (N'Riverside', N'Out of Myself'),
     (N'Robert Fripp', N'Let the Power Fall'),
     (N'Robin Trower', N'Back It Up'),
@@ -726,6 +742,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Schroeder', N'Live in Tokio'),
     (N'Scorpions', N'Savage Amusement'),
     (N'Semnal M', N'Cîntece transilvane'),
+    (N'Semnal M', N'Planeta visurilor noastre'),
     (N'Semnal M', N'Povești la gura sobei'),
     (N'Sfinx', N'Din nou acasă / Zmeul / Fetele albinele'),
     (N'Sfinx', N'Lume albă'),
@@ -755,7 +772,12 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Spirogyra', N'St. Radigunds'),
     (N'Spooky Tooth', N'Spooky Two'),
     (N'Spooky Tooth', N'The Mirror'),
-    (N'Stackridge', N'Extravaganza'),
+    (N'Stackridge', N'Extravaganza')
+) AS v(Artist, Album)
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
+
+INSERT INTO dbo.Albums (Artist, Album)
+SELECT v.Artist, v.Album FROM (VALUES
     (N'Stanley Clarke', N'Stanley Clarke'),
     (N'Stanley Clarke, Al Di Meola, Jean-Luc Ponty', N'The Rite of Strings'),
     (N'Steely Dan', N'Aja'),
@@ -772,12 +794,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Strassenjungs', N'Dauerlutscher'),
     (N'Strawbs', N'Deadlines'),
     (N'Strawbs', N'From the Witchwood'),
-    (N'Strawbs', N'Hero and Heroine')
-) AS v(Artist, Album)
-WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
-
-INSERT INTO dbo.Albums (Artist, Album)
-SELECT v.Artist, v.Album FROM (VALUES
+    (N'Strawbs', N'Hero and Heroine'),
     (N'Styx', N'Pieces of Eight'),
     (N'Supersister', N'Present from Nancy'),
     (N'Supersister', N'To the Highest Bidder'),

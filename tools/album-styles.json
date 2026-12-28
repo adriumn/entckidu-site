@@ -1711,6 +1711,37 @@
    "Prog Rock"
   ]
  },
+ "Compact|Cine ești tu, oare?": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Compact|Cîntec pentru prieteni": {
+  "discogsMaster": 348261,
+  "discogsTitle": "Cîntec Pentru Prieteni",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Soft Rock",
+   "Hard Rock",
+   "Ballad"
+  ]
+ },
+ "Compact|Fata din vis": {
+  "discogsMaster": 543335,
+  "discogsTitle": "«Fata Din Vis»",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal",
+   "Prog Rock"
+  ]
+ },
  "Coryell/Mouzon|Back Together Again": {
   "discogsMaster": 39875,
   "discogsTitle": "Back Together Again",
@@ -3726,6 +3757,25 @@
    "Nu Metal"
   ]
  },
+ "Indexi|Indexi": {
+  "discogsMaster": 4210146,
+  "discogsTitle": "Indexi",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Ballad",
+   "Europop",
+   "Baroque Pop",
+   "Beat",
+   "Hard Rock",
+   "Pop Rock",
+   "Prog Rock",
+   "Psychedelic Rock",
+   "Soft Rock"
+  ]
+ },
  "Infel Gamothrate|Music for the Best Men": {
   "discogsMaster": null,
   "genres": [],
@@ -3793,6 +3843,28 @@
    "Soft Rock",
    "Blues Rock",
    "Pop Rock"
+  ]
+ },
+ "Iris|Iris": {
+  "discogsMaster": 3222937,
+  "discogsTitle": "Iris",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Space Rock"
+  ]
+ },
+ "Iris|Iris II": {
+  "discogsMaster": 402819,
+  "discogsTitle": "II",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
   ]
  },
  "Iris|Iris IV": {
@@ -4566,6 +4638,12 @@
    "Fusion"
   ]
  },
+ "Johnny Răducanu|Confesiuni II": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
  "Jon and Vangelis|The Friends of Mr Cairo": {
   "discogsMaster": 19731,
   "discogsTitle": "The Friends Of Mr Cairo",
@@ -4964,6 +5042,29 @@
    "Jazz-Rock",
    "Prog Rock",
    "Krautrock"
+  ]
+ },
+ "Krypton|30 minute": {
+  "discogsMaster": 1313068,
+  "discogsTitle": "30 Minute",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Pop Rock"
+  ]
+ },
+ "Krypton|Fără teamă": {
+  "discogsMaster": 481850,
+  "discogsTitle": "Fără Teamă",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal",
+   "Hard Rock",
+   "Pop Rock"
   ]
  },
  "Kult|Kult": {
@@ -5656,6 +5757,17 @@
    "Pop Rock"
   ]
  },
+ "Mircea Vintilă & Florian Pittiș|Nu trîntiți ușa!": {
+  "discogsMaster": 884477,
+  "discogsTitle": "Nu Trîntiți Ușa !",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
  "Mircea Vintilă|Crezul meu": {
   "discogsMaster": 491896,
   "discogsTitle": "Crezul Meu",
@@ -5824,6 +5936,54 @@
   ],
   "styles": [
    "Prog Rock"
+  ]
+ },
+ "Negură Bunget|Om": {
+  "discogsMaster": 101767,
+  "discogsTitle": "OM",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Dark Ambient",
+   "Black Metal",
+   "Experimental",
+   "Avantgarde"
+  ]
+ },
+ "Negură Bunget|Tău": {
+  "discogsMaster": 804309,
+  "discogsTitle": "Tău",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Metal",
+   "Atmospheric Black Metal",
+   "Avantgarde"
+  ]
+ },
+ "Negură Bunget|Vîrstele pămîntului": {
+  "discogsMaster": 296267,
+  "discogsTitle": "Vîrstele Pamîntului",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Black Metal",
+   "Avantgarde"
+  ]
+ },
+ "Negură Bunget|Zi": {
+  "discogsMaster": 1068579,
+  "discogsTitle": "ZI",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Black Metal",
+   "Folk Metal",
+   "Avantgarde"
   ]
  },
  "Neil Young|Comes a Time": {
@@ -7057,6 +7217,20 @@
    "Heavy Metal"
   ]
  },
+ "Post Scriptum|Post Scriptum": {
+  "discogsMaster": 200369,
+  "discogsTitle": "Post Scriptum",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Jazz-Rock",
+   "Pop Rock"
+  ]
+ },
  "Potemkine|Triton": {
   "discogsMaster": 260884,
   "discogsTitle": "Triton",
@@ -7319,6 +7493,17 @@
   ],
   "styles": [
    "Hard Rock"
+  ]
+ },
+ "Riff|Primii pași": {
+  "discogsMaster": 670162,
+  "discogsTitle": "Primii Pași",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Classic Rock"
   ]
  },
  "Riverside|Out of Myself": {
@@ -7733,6 +7918,18 @@
    "Blues Rock",
    "Hard Rock",
    "Folk",
+   "Ballad"
+  ]
+ },
+ "Semnal M|Planeta visurilor noastre": {
+  "discogsMaster": 583283,
+  "discogsTitle": "Planeta Visurilor Noastre",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Soft Rock",
+   "Pop Rock",
    "Ballad"
   ]
  },

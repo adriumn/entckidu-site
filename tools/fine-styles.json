@@ -56,9 +56,11 @@
      "Canterbury Scene"
     ],
     "Stationary Traveller": [
+     "Pop Rock",
      "Art Pop"
     ],
     "The Single Factor": [
+     "Pop Rock",
      "Art Pop"
     ]
    }
@@ -180,6 +182,7 @@
      "Symphonic Prog"
     ],
     "Omega XI": [
+     "Pop Rock",
      "Art Pop"
     ]
    }
@@ -332,6 +335,30 @@
     "Even in the Quietest Moments...": [
      "Art Pop",
      "Symphonic Prog"
+    ],
+    "...Famous Last Words...": [
+     "Pop Rock",
+     "Art Pop"
+    ],
+    "Breakfast in America": [
+     "Pop Rock",
+     "Art Pop"
+    ],
+    "Crisis? What Crisis?": [
+     "Pop Rock",
+     "Art Pop"
+    ],
+    "Indelibly Stamped": [
+     "Pop Rock",
+     "Art Pop"
+    ],
+    "Paris": [
+     "Pop Rock",
+     "Art Pop"
+    ],
+    "Supertramp": [
+     "Pop Rock",
+     "Art Pop"
     ]
    }
   },
@@ -1746,7 +1773,9 @@
    "styles": [
     "Symphonic Prog"
    ],
-   "albums": {"90125": []}
+   "albums": {
+    "90125": []
+   }
   },
   "Neil Young": {
    "styles": [
@@ -1831,6 +1860,95 @@
     "Symphonic Prog"
    ],
    "albums": {}
+  },
+  "Dire Straits": {
+   "styles": [],
+   "albums": {
+    "Alchemy": [
+     "Pop Rock"
+    ],
+    "Dire Straits": [
+     "Pop Rock"
+    ],
+    "Love over Gold": [
+     "Pop Rock"
+    ],
+    "On Every Street": [
+     "Pop Rock"
+    ]
+   }
+  },
+  "Holograf": {
+   "styles": [],
+   "albums": {
+    "Holograf 2": [
+     "Pop Rock"
+    ]
+   }
+  },
+  "Locomotiv GT": {
+   "styles": [],
+   "albums": {
+    "Mindenki": [
+     "Pop Rock"
+    ]
+   }
+  },
+  "Olympic": {
+   "styles": [],
+   "albums": {
+    "Holidays on Earth": [
+     "Pop Rock"
+    ],
+    "Overhead": [
+     "Pop Rock"
+    ],
+    "Prázdniny na Zemi": [
+     "Pop Rock"
+    ],
+    "V Lucerně": [
+     "Pop Rock"
+    ],
+    "Ó, jé": [
+     "Pop Rock"
+    ]
+   }
+  },
+  "Roșu și Negru": {
+   "styles": [],
+   "albums": {
+    "Roșu și Negru": [
+     "Pop Rock"
+    ]
+   }
+  },
+  "Semnal M": {
+   "styles": [],
+   "albums": {
+    "Cîntece transilvane": [
+     "Pop Rock"
+    ],
+    "Planeta visurilor noastre": [
+     "Pop Rock"
+    ],
+    "Povești la gura sobei": [
+     "Pop Rock"
+    ]
+   }
+  },
+  "The Beatles": {
+   "styles": [],
+   "albums": {
+    "Abbey Road": [
+     "Pop Rock"
+    ],
+    "The Beatles (White Album)": [
+     "Pop Rock"
+    ],
+    "Yellow Submarine": [
+     "Pop Rock"
+    ]
+   }
   }
  }
 }
