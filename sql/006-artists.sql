@@ -1,4 +1,4 @@
--- 006: artists and which albums they are on (827 albums, 839 links).
+-- 006: artists and which albums they are on (854 albums, 866 links).
 -- Made by tools/make-albums.py. Run after 002. Safe to run again: the links are rebuilt.
 -- Run the whole file at once. dbo.Albums is not changed.
 
@@ -109,6 +109,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Brand X', N'Product', N'Brand X', 1),
     (N'Branduardi', N'Cercando l''oro', N'Branduardi', 1),
     (N'Brave New World', N'Impressions on Reading Aldous Huxley', N'Brave New World', 1),
+    (N'Breakout', N'ZOL', N'Breakout', 1),
     (N'Bruford', N'Feels Good to Me', N'Bruford', 1),
     (N'Bruford', N'Gradually Going Tornado', N'Bruford', 1),
     (N'Bruford', N'One of a Kind', N'Bruford', 1),
@@ -169,6 +170,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Cinderella', N'Long Cold Winter', N'Cinderella', 1),
     (N'CMU', N'Open Spaces', N'CMU', 1),
     (N'CMU', N'Space Cabaret', N'CMU', 1),
+    (N'Collegium Musicum', N'Konvergencie', N'Collegium Musicum', 1),
     (N'Colosseum', N'Daughter of Time', N'Colosseum', 1),
     (N'Colosseum', N'Valentyne Suite', N'Colosseum', 1),
     (N'Colosseum II', N'Electric Savage', N'Colosseum II', 1),
@@ -221,6 +223,9 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Dream Theater', N'Metropolis Pt. 2: Scenes from a Memory', N'Dream Theater', 1),
     (N'Dust', N'Dust', N'Dust', 1),
     (N'Dust', N'Hard Attack', N'Dust', 1),
+    (N'East', N'Hűség', N'East', 1),
+    (N'East', N'Játékok', N'East', 1),
+    (N'East', N'Rések a falon', N'East', 1),
     (N'East of Eden', N'Jig-a-Jig', N'East of Eden', 1),
     (N'East of Eden', N'Snafu', N'East of Eden', 1),
     (N'Edda Művek', N'Edda Művek 1.', N'Edda Művek', 1),
@@ -240,6 +245,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Elton John', N'Songs from the West Coast', N'Elton John', 1),
     (N'Emerson, Lake & Palmer', N'Brain Salad Surgery', N'Emerson, Lake & Palmer', 1),
     (N'Emerson, Lake & Palmer', N'Tarkus', N'Emerson, Lake & Palmer', 1),
+    (N'Energit', N'Energit', N'Energit', 1),
     (N'Epitaph', N'Handicap', N'Epitaph', 1),
     (N'Epitaph', N'Stop, Look and Listen', N'Epitaph', 1),
     (N'Eric Clapton', N'Journeyman', N'Eric Clapton', 1),
@@ -258,6 +264,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Faust', N'So Far', N'Faust', 1),
     (N'Faust', N'Tapes', N'Faust', 1),
     (N'Fermáta', N'Generation', N'Fermáta', 1),
+    (N'Fermáta', N'Huascaran', N'Fermáta', 1),
+    (N'Fermáta', N'Pieseň z hôľ', N'Fermáta', 1),
     (N'FFN', N'Un joc', N'FFN', 1),
     (N'FFN', N'Zece pași', N'FFN', 1),
     (N'FFN', N'Zi cu zi', N'FFN', 1),
@@ -334,6 +342,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Henry Cow', N'Legend', N'Henry Cow', 1),
     (N'High Tide', N'Sea Shanties', N'High Tide', 1),
     (N'Hobo Blues Band', N'Középeurópai Hobo Blues', N'Hobo Blues Band', 1),
+    (N'Hobo Blues Band', N'Még élünk', N'Hobo Blues Band', 1),
+    (N'Hobo Blues Band', N'Vadászat', N'Hobo Blues Band', 1),
     (N'Holger Czukay', N'Rome Remains Rome / Der Osten ist Rot', N'Holger Czukay', 1),
     (N'Holger Czukay, Jah Wobble, Jaki Liebezeit', N'Full Circle', N'Holger Czukay, Jah Wobble, Jaki Liebezeit', 1),
     (N'Holger Czukay, Jah Wobble, Jaki Liebezeit', N'Full Circle', N'Holger Czukay', 2),
@@ -460,8 +470,10 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Kingston Wall', N'II', N'Kingston Wall', 1),
     (N'KISS', N'Music from The Elder', N'KISS', 1),
     (N'KISS', N'Unmasked', N'KISS', 1),
+    (N'Koinonia', N'More Than a Feelin''', N'Koinonia', 1),
     (N'Kraan', N'Andy Nogger', N'Kraan', 1),
     (N'Kraan', N'Live', N'Kraan', 1),
+    (N'Kult', N'Kult', N'Kult', 1),
     (N'Le Orme', N'Felona e Sorona', N'Le Orme', 1),
     (N'Led Zeppelin', N'Houses of the Holy', N'Led Zeppelin', 1),
     (N'Led Zeppelin', N'III', N'Led Zeppelin', 1),
@@ -490,6 +502,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Magma', N'Mëkanïk Dëstruktïẁ Kömmandöh', N'Magma', 1),
     (N'Magma', N'Üdü Wüdü', N'Magma', 1),
     (N'Magna Carta', N'Seasons', N'Magna Carta', 1),
+    (N'Mahagon', N'Mahagon', N'Mahagon', 1),
+    (N'Mahagon', N'Slunečnice pro Vincenta van Gogha', N'Mahagon', 1),
     (N'Mahavishnu Orchestra', N'Birds of Fire', N'Mahavishnu Orchestra', 1),
     (N'Mahavishnu Orchestra', N'The Inner Mounting Flame', N'Mahavishnu Orchestra', 1),
     (N'Mahavishnu Orchestra', N'Visions of the Emerald Beyond', N'Mahavishnu Orchestra', 1),
@@ -507,7 +521,9 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mark-Almond', N'Mark-Almond II', N'Mark-Almond', 1),
     (N'Masters of Reality', N'Masters of Reality', N'Masters of Reality', 1),
     (N'Matching Mole', N'Little Red Record', N'Matching Mole', 1),
-    (N'Melanie', N'Stoneground Words', N'Melanie', 1),
+    (N'Melanie', N'Stoneground Words', N'Melanie', 1);
+
+INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mere', N'Corpuri cerești', N'Mere', 1),
     (N'Methadone Skies', N'Eclectic Electric', N'Methadone Skies', 1),
     (N'Methadone Skies', N'Retrofuture Caveman', N'Methadone Skies', 1),
@@ -521,9 +537,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mike Oldfield', N'Amarok', N'Mike Oldfield', 1),
     (N'Miles Davis', N'Seven Steps to Heaven', N'Miles Davis', 1),
     (N'Mircea Baniciu', N'Secunda 1', N'Mircea Baniciu', 1),
-    (N'Mircea Vintilă', N'Crezul meu', N'Mircea Vintilă', 1);
-
-INSERT INTO #Links (Credit, Title, Name, Position) VALUES
+    (N'Mircea Vintilă', N'Crezul meu', N'Mircea Vintilă', 1),
     (N'Mircea Vintilă', N'Mircea Vintilă', N'Mircea Vintilă', 1),
     (N'Mircea Vintilă', N'Peripeții noi', N'Mircea Vintilă', 1),
     (N'Moebius & Plank', N'Rastakraut Pasta', N'Moebius & Plank', 1),
@@ -563,7 +577,10 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Nuevo Tango Quintet', N'AniverTango (Astor Piazzolla)', N'Nuevo Tango Quintet', 1),
     (N'October', N'After the Fall', N'October', 1),
     (N'Olympic', N'Holidays on Earth', N'Olympic', 1),
+    (N'Olympic', N'Overhead', N'Olympic', 1),
+    (N'Olympic', N'Prázdniny na Zemi', N'Olympic', 1),
     (N'Olympic', N'V Lucerně', N'Olympic', 1),
+    (N'Olympic', N'Ó, jé', N'Olympic', 1),
     (N'Omega', N'1968–1973', N'Omega', 1),
     (N'Omega', N'A föld árnyékos oldalán', N'Omega', 1),
     (N'Omega', N'Az arc', N'Omega', 1),
@@ -618,6 +635,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Paul Simon', N'There Goes Rhymin'' Simon', N'Paul Simon', 1),
     (N'Paul Simon', N'You''re the One', N'Paul Simon', 1),
     (N'Pavlov''s Dog', N'Pampered Menial', N'Pavlov''s Dog', 1),
+    (N'Pavol Hammel & Marián Varga', N'Zelená pošta', N'Pavol Hammel & Marián Varga', 1),
     (N'Pekka Pohjola', N'Pihkasilmä Kaarnakorva / Harakka Bialoipokku', N'Pekka Pohjola', 1),
     (N'Penguin Cafe Orchestra', N'Penguin Cafe Orchestra', N'Penguin Cafe Orchestra', 1),
     (N'Pete Bardens', N'Big Sky', N'Pete Bardens', 1),
@@ -626,6 +644,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Peter Green', N'Whatcha Gonna Do?', N'Peter Green', 1),
     (N'Peter Green', N'White Sky', N'Peter Green', 1),
     (N'Peter Hammill', N'Singularity', N'Peter Hammill', 1),
+    (N'Petra Janů & Pro-Rock', N'Motorest', N'Petra Janů & Pro-Rock', 1),
     (N'Phil Manzanera', N'Diamond Head', N'Phil Manzanera', 1),
     (N'Phil Manzanera', N'Vozero', N'Phil Manzanera', 1),
     (N'Philip Lynott', N'Solo in Soho', N'Philip Lynott', 1),
@@ -644,6 +663,9 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Pink Floyd', N'The Dark Side of the Moon', N'Pink Floyd', 1),
     (N'Pink Floyd', N'The Final Cut', N'Pink Floyd', 1),
     (N'Pink Floyd', N'Wish You Were Here', N'Pink Floyd', 1),
+    (N'Piramis', N'Piramis 2', N'Piramis', 1),
+    (N'Pokolgép', N'Pokoli színjáték', N'Pokolgép', 1),
+    (N'Pokolgép', N'Éjszakai bevetés', N'Pokolgép', 1),
     (N'Potemkine', N'Triton', N'Potemkine', 1),
     (N'Procol Harum', N'A Salty Dog', N'Procol Harum', 1),
     (N'Procol Harum', N'A Whiter Shade of Pale', N'Procol Harum', 1),
@@ -693,6 +715,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Saga', N'Worlds Apart', N'Saga', 1),
     (N'Samla Mammas Manna', N'Måltid', N'Samla Mammas Manna', 1),
     (N'Sarmalele Reci', N'Țara te vrea prost', N'Sarmalele Reci', 1),
+    (N'Saturnus', N'Saturnus', N'Saturnus', 1),
     (N'Saxon', N'Crusader', N'Saxon', 1),
     (N'Saxon', N'Denim and Leather', N'Saxon', 1),
     (N'SBB', N'Memento z banalnym tryptykiem', N'SBB', 1),
@@ -816,6 +839,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Traffic', N'John Barleycorn Must Die', N'Traffic', 1),
     (N'Traffic', N'The Low Spark of High Heeled Boys', N'Traffic', 1),
     (N'Traveling Wilburys', N'Vol. 1', N'Traveling Wilburys', 1),
+    (N'TSA', N'TSA', N'TSA', 1),
+    (N'Tublatanka', N'Tublatanka', N'Tublatanka', 1),
     (N'Twink', N'Think Pink', N'Twink', 1),
     (N'Twisted Sister', N'Come Out and Play', N'Twisted Sister', 1),
     (N'Twisted Sister', N'Love Is for Suckers', N'Twisted Sister', 1),
@@ -837,6 +862,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Van der Graaf Generator', N'Pawn Hearts', N'Van der Graaf Generator', 1),
     (N'Various Artists', N'Formații rock 4', N'Various Artists', 1),
     (N'Various Artists', N'Never Never Land', N'Various Artists', 1),
+    (N'Walk Away', N'Penelopa', N'Walk Away', 1),
     (N'Wallenstein', N'Charline', N'Wallenstein', 1),
     (N'Wallenstein', N'Stories, Songs & Symphonies', N'Wallenstein', 1),
     (N'Wapassou', N'Salammbô', N'Wapassou', 1),
@@ -862,7 +888,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Yes', N'Going for the One', N'Yes', 1),
     (N'Yes', N'Relayer', N'Yes', 1),
     (N'Yusuf', N'An Other Cup', N'Yusuf', 1),
-    (N'Yusuf', N'Roadsinger', N'Yusuf', 1);
+    (N'Yusuf', N'Roadsinger', N'Yusuf', 1),
+    (N'Zodiac', N'Music in the Universe', N'Zodiac', 1);
 
 INSERT INTO dbo.Artists (Name)
 SELECT DISTINCT l.Name FROM #Links l

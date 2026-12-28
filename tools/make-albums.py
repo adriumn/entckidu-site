@@ -16,6 +16,7 @@ tools/artist-countries.json gives each artist's countries of origin (where a ban
 formed, where a person was born) as two-letter codes.
 
 Run after adding records:  python3 tools/make-albums.py
+Then run sql/update.sql (all four scripts in one) in the portal Query editor.
 """
 import json, os, re
 
@@ -176,7 +177,7 @@ COUNTRIES = {
     "AT": "Austria", "AU": "Australia", "BE": "Belgium", "CA": "Canada", "CH": "Switzerland",
     "CZ": "Czechia", "DE": "Germany", "ES": "Spain", "FI": "Finland", "FR": "France",
     "GB": "United Kingdom", "GR": "Greece", "HU": "Hungary", "IE": "Ireland", "IL": "Israel",
-    "IS": "Iceland", "IT": "Italy", "NL": "Netherlands", "NO": "Norway", "PL": "Poland",
+    "IS": "Iceland", "IT": "Italy", "LV": "Latvia", "NL": "Netherlands", "NO": "Norway", "PL": "Poland",
     "RO": "Romania", "RS": "Serbia", "SE": "Sweden", "SK": "Slovakia", "TM": "Turkmenistan",
     "TZ": "Tanzania", "US": "United States",
 }
@@ -272,6 +273,34 @@ def write_json(rows, artists):
     with open(os.path.join(ROOT, "site", "data", "albums.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 
+def write_all_sql():
+    """sql/update.sql: 002, 006, 007 and 008 in one file, to paste once into the portal's Query editor.
+    No GO lines (the portal editor does not take them). One transaction: an error undoes everything."""
+    # (file, where its own result query starts: left out, so only the counts at the end are shown)
+    parts = [("002-seed-albums.sql", "SELECT COUNT(*) AS AlbumsInTable"),
+             ("006-artists.sql", "SELECT (SELECT COUNT(*) FROM dbo.Artists)"),
+             ("007-sort-names.sql", "    SELECT COUNT(SortName)"),
+             ("008-countries.sql", "SELECT (SELECT COUNT(*) FROM dbo.ArtistCountries)")]
+    lines = ["-- Everything to update the database, in one script (002, 006, 007, 008).",
+             "-- Made by tools/make-albums.py. Safe to run again. Run the whole file at once.", "",
+             "SET NOCOUNT ON;", "SET XACT_ABORT ON;   -- any error undoes everything", "BEGIN TRANSACTION;"]
+    for name, result in parts:
+        with open(os.path.join(ROOT, "sql", name), encoding="utf-8") as f:
+            text = f.read()
+        head, found, tail = text.partition("\n" + result)
+        assert found, "result query not found in " + name
+        rest = tail.split(";", 1)[1]           # what follows the result query
+        lines += ["", "-- ===== %s =====" % name, head + rest.rstrip()]
+    lines += ["", "COMMIT;", "",
+              """SELECT (SELECT COUNT(*) FROM dbo.Albums)          AS Albums,
+       (SELECT COUNT(*) FROM dbo.Artists)         AS Artists,
+       (SELECT COUNT(*) FROM dbo.ArtistCountries) AS CountryLinks,
+       (SELECT COUNT(*) FROM dbo.Artists a
+         WHERE NOT EXISTS (SELECT 1 FROM dbo.ArtistCountries x WHERE x.ArtistId = a.Id)) AS ArtistsWithoutCountry;"""]
+    with open(os.path.join(ROOT, "sql", "update.sql"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+    print("all in one -> sql/update.sql")
+
 if __name__ == "__main__":
     rows = albums()
     write_sql(rows)
@@ -282,3 +311,4 @@ if __name__ == "__main__":
     write_covers(rows)
     write_json(rows, artists)
     print("%d albums -> sql/002-seed-albums.sql, site/data/albums.json" % len(rows))
+    write_all_sql()

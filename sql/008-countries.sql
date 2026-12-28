@@ -1,4 +1,4 @@
--- 008: countries of origin of artists (27 countries, 389 links).
+-- 008: countries of origin of artists (28 countries, 404 links).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again: the links are rebuilt.
 -- Run the whole file at once.
 
@@ -38,6 +38,7 @@ SELECT v.Code, v.Name FROM (VALUES
     ('IL', N'Israel'),
     ('IS', N'Iceland'),
     ('IT', N'Italy'),
+    ('LV', N'Latvia'),
     ('NL', N'Netherlands'),
     ('NO', N'Norway'),
     ('PL', N'Poland'),
@@ -101,6 +102,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Brand X', 'GB', 1),
     (N'Branduardi', 'IT', 1),
     (N'Brave New World', 'DE', 1),
+    (N'Breakout', 'PL', 1),
     (N'Brian Eno', 'GB', 1),
     (N'Bruford', 'GB', 1),
     (N'Byrds', 'US', 1),
@@ -148,6 +150,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Doctors of Madness', 'GB', 1),
     (N'Dream Theater', 'US', 1),
     (N'Dust', 'US', 1),
+    (N'East', 'HU', 1),
     (N'East of Eden', 'GB', 1),
     (N'Edda Művek', 'HU', 1),
     (N'Edgar Froese', 'DE', 1),
@@ -156,6 +159,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Eloy', 'DE', 1),
     (N'Elton John', 'GB', 1),
     (N'Emerson, Lake & Palmer', 'GB', 1),
+    (N'Energit', 'CZ', 1),
     (N'Epitaph', 'DE', 1),
     (N'Eric Clapton', 'GB', 1),
     (N'Erlend Krauser', 'DE', 1),
@@ -253,7 +257,9 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Khan', 'GB', 1),
     (N'King Crimson', 'GB', 1),
     (N'Kingston Wall', 'FI', 1),
+    (N'Koinonia', 'US', 1),
     (N'Kraan', 'DE', 1),
+    (N'Kult', 'PL', 1),
     (N'Le Orme', 'IT', 1),
     (N'Led Zeppelin', 'GB', 1),
     (N'Leonard Cohen', 'CA', 1),
@@ -266,6 +272,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Machiavel', 'BE', 1),
     (N'Magma', 'FR', 1),
     (N'Magna Carta', 'GB', 1),
+    (N'Mahagon', 'CZ', 1),
     (N'Mahavishnu Orchestra', 'US', 1),
     (N'Manowar', 'US', 1),
     (N'Manuel Göttsching', 'DE', 1),
@@ -328,16 +335,20 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Paul McCartney', 'GB', 1),
     (N'Paul Simon', 'US', 1),
     (N'Pavlov''s Dog', 'US', 1),
+    (N'Pavol Hammel & Marián Varga', 'SK', 1),
     (N'Pekka Pohjola', 'FI', 1),
     (N'Penguin Cafe Orchestra', 'GB', 1),
     (N'Pete Bardens', 'GB', 1),
     (N'Peter Green', 'GB', 1),
     (N'Peter Hammill', 'GB', 1),
+    (N'Petra Janů & Pro-Rock', 'CZ', 1),
     (N'Phil Manzanera', 'GB', 1),
     (N'Philip Lynott', 'GB', 1),
     (N'Phoenix', 'RO', 1),
     (N'Pierre Moerlen''s Gong', 'FR', 1),
     (N'Pink Floyd', 'GB', 1),
+    (N'Piramis', 'HU', 1),
+    (N'Pokolgép', 'HU', 1),
     (N'Potemkine', 'FR', 1),
     (N'Procol Harum', 'GB', 1),
     (N'Progresiv TM', 'RO', 1),
@@ -365,6 +376,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Saga', 'CA', 1),
     (N'Samla Mammas Manna', 'SE', 1),
     (N'Sarmalele Reci', 'RO', 1),
+    (N'Saturnus', 'HU', 1),
     (N'Saxon', 'GB', 1),
     (N'Schroeder', 'DE', 1),
     (N'Scorpions', 'DE', 1),
@@ -397,6 +409,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Supersister', 'NL', 1),
     (N'Supertramp', 'GB', 1),
     (N'Syrius', 'HU', 1),
+    (N'TSA', 'PL', 1),
     (N'Talking Heads', 'US', 1),
     (N'Tangerine Dream', 'DE', 1),
     (N'The Alan Parsons Project', 'GB', 1),
@@ -423,6 +436,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Tracy Chapman', 'US', 1),
     (N'Traffic', 'GB', 1),
     (N'Traveling Wilburys', 'US', 1),
+    (N'Tublatanka', 'SK', 1),
     (N'Twink', 'GB', 1),
     (N'Twisted Sister', 'US', 1),
     (N'UFO', 'GB', 1),
@@ -431,6 +445,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Valeriu Sterian', 'RO', 1),
     (N'Valeriu Sterian și Compania de Sunet', 'RO', 1),
     (N'Van der Graaf Generator', 'GB', 1),
+    (N'Walk Away', 'PL', 1),
     (N'Wallenstein', 'DE', 1),
     (N'Wapassou', 'FR', 1),
     (N'Weather Report', 'US', 1),
@@ -441,7 +456,8 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Wyatt, Atzmon, Stephen', 'GB', 1),
     (N'Wyatt, Atzmon, Stephen', 'IL', 2),
     (N'Yes', 'GB', 1),
-    (N'Yusuf', 'GB', 1);
+    (N'Yusuf', 'GB', 1),
+    (N'Zodiac', 'LV', 1);
 
 DELETE FROM dbo.ArtistCountries;
 
