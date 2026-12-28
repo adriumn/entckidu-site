@@ -1,4 +1,4 @@
--- 006: artists and which albums they are on (854 albums, 866 links).
+-- 006: artists and which albums they are on (875 albums, 887 links).
 -- Made by tools/make-albums.py. Run after 002. Safe to run again: the links are rebuilt.
 -- Run the whole file at once. dbo.Albums is not changed.
 
@@ -73,6 +73,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Area', N'Maledetti', N'Area', 1),
     (N'Argent', N'Nexus', N'Argent', 1),
     (N'Arzachel', N'Arzachel', N'Arzachel', 1),
+    (N'Asia', N'Alpha', N'Asia', 1),
+    (N'Asia', N'Asia', N'Asia', 1),
     (N'Atlantis', N'Live', N'Atlantis', 1),
     (N'Atoll', N'Musiciens-Magiciens', N'Atoll', 1),
     (N'Audience', N'Audience / Friend''s Friend''s Friend', N'Audience', 1),
@@ -236,7 +238,11 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Edgar Froese', N'Aqua', N'Edgar Froese', 1),
     (N'Egg', N'The Civil Surface', N'Egg', 1),
     (N'Egg', N'The Polite Force', N'Egg', 1),
+    (N'Electric Light Orchestra', N'A New World Record', N'Electric Light Orchestra', 1),
     (N'Electric Light Orchestra', N'Eldorado', N'Electric Light Orchestra', 1),
+    (N'Electric Light Orchestra', N'On the Third Day', N'Electric Light Orchestra', 1),
+    (N'Electric Light Orchestra', N'Out of the Blue', N'Electric Light Orchestra', 1),
+    (N'Electric Light Orchestra', N'Time', N'Electric Light Orchestra', 1),
     (N'Eloy', N'Dawn', N'Eloy', 1),
     (N'Eloy', N'Ocean', N'Eloy', 1),
     (N'Eloy', N'Silent Cries and Mighty Echoes', N'Eloy', 1),
@@ -340,6 +346,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Hen Ogledd', N'Free Humans', N'Hen Ogledd', 1),
     (N'Henry Cow', N'In Praise of Learning', N'Henry Cow', 1),
     (N'Henry Cow', N'Legend', N'Henry Cow', 1),
+    (N'Herbie Hancock', N'Future Shock', N'Herbie Hancock', 1),
     (N'High Tide', N'Sea Shanties', N'High Tide', 1),
     (N'Hobo Blues Band', N'Középeurópai Hobo Blues', N'Hobo Blues Band', 1),
     (N'Hobo Blues Band', N'Még élünk', N'Hobo Blues Band', 1),
@@ -514,17 +521,18 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Marillion', N'Fugazi', N'Marillion', 1),
     (N'Marillion', N'Misplaced Childhood', N'Marillion', 1),
     (N'Marillion', N'Script for a Jester''s Tear', N'Marillion', 1),
-    (N'Marillion', N'The Thieving Magpie', N'Marillion', 1),
+    (N'Marillion', N'The Thieving Magpie', N'Marillion', 1);
+
+INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Marina Voica & Mircea Baniciu', N'Tu vei rămâne tu / Săptămâna', N'Mircea Baniciu', 1),
     (N'Marián Varga & Collegium Musicum', N'Marián Varga & Collegium Musicum', N'Collegium Musicum', 1),
     (N'Mark Knopfler', N'Sailing to Philadelphia', N'Mark Knopfler', 1),
     (N'Mark-Almond', N'Mark-Almond II', N'Mark-Almond', 1),
     (N'Masters of Reality', N'Masters of Reality', N'Masters of Reality', 1),
     (N'Matching Mole', N'Little Red Record', N'Matching Mole', 1),
-    (N'Melanie', N'Stoneground Words', N'Melanie', 1);
-
-INSERT INTO #Links (Credit, Title, Name, Position) VALUES
+    (N'Melanie', N'Stoneground Words', N'Melanie', 1),
     (N'Mere', N'Corpuri cerești', N'Mere', 1),
+    (N'Message', N'Synapse', N'Message', 1),
     (N'Methadone Skies', N'Eclectic Electric', N'Methadone Skies', 1),
     (N'Methadone Skies', N'Retrofuture Caveman', N'Methadone Skies', 1),
     (N'Methadone Skies', N'Retrofuture Caverns', N'Methadone Skies', 1),
@@ -617,6 +625,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Ozzy Osbourne & Randy Rhoads', N'Tribute', N'Ozzy Osbourne', 1),
     (N'Partizan', N'Am cu ce', N'Partizan', 1),
     (N'Passport', N'Garden of Eden', N'Passport', 1),
+    (N'Passport', N'Iguaçu', N'Passport', 1),
     (N'Patrick Moraz', N'i', N'Patrick Moraz', 1),
     (N'Patrick Moraz & Syrinx', N'Coexistence', N'Patrick Moraz', 1),
     (N'Patti Smith', N'Gone Again', N'Patti Smith', 1),
@@ -678,6 +687,9 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Queen', N'Innuendo', N'Queen', 1),
     (N'Queen', N'Jazz', N'Queen', 1),
     (N'Queen', N'Live in Vienna, Austria, July 21, 1986', N'Queen', 1),
+    (N'Queen', N'News of the World', N'Queen', 1),
+    (N'Queen', N'The Miracle', N'Queen', 1),
+    (N'Queen', N'The Works', N'Queen', 1),
     (N'Quest for Sanity', N'After Laughter', N'Quest for Sanity', 1),
     (N'Quicksand', N'Home Is Where I Belong', N'Quicksand', 1),
     (N'R.E.M.', N'Up', N'R.E.M.', 1),
@@ -736,6 +748,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Shakti with John McLaughlin', N'Shakti', N'John McLaughlin', 1),
     (N'Simon & Garfunkel', N'Bridge over Troubled Water', N'Simon & Garfunkel', 1),
     (N'Simon & Garfunkel', N'The Concert in Central Park', N'Simon & Garfunkel', 1),
+    (N'Simple Minds', N'Street Fighting Years', N'Simple Minds', 1),
     (N'Slowdive', N'Souvlaki', N'Slowdive', 1),
     (N'Smak', N'Crna dama', N'Smak', 1),
     (N'Smak', N'Smak', N'Smak', 1),
@@ -790,7 +803,11 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Talking Heads', N'Speak in Tongues', N'Talking Heads', 1),
     (N'Talking Heads', N'Stop Making Sense', N'Talking Heads', 1),
     (N'Tangerine Dream', N'Stratosfear', N'Tangerine Dream', 1),
+    (N'The Alan Parsons Project', N'Eye in the Sky', N'The Alan Parsons Project', 1),
     (N'The Alan Parsons Project', N'I Robot', N'The Alan Parsons Project', 1),
+    (N'The Alan Parsons Project', N'Pyramid', N'The Alan Parsons Project', 1),
+    (N'The Alan Parsons Project', N'Stereotomy', N'The Alan Parsons Project', 1),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'The Alan Parsons Project', 1),
     (N'The Beatles', N'Abbey Road', N'The Beatles', 1),
     (N'The Beatles', N'The Beatles (White Album)', N'The Beatles', 1),
     (N'The Beatles', N'Yellow Submarine', N'The Beatles', 1),
@@ -882,11 +899,15 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Wings', N'London Town', N'Wings', 1),
     (N'Wings', N'Venus and Mars', N'Wings', 1),
     (N'Wishbone Ash', N'Argus', N'Wishbone Ash', 1),
+    (N'Wishbone Ash', N'Nouveau Calls', N'Wishbone Ash', 1),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Wyatt, Atzmon, Stephen', 1),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Robert Wyatt', 2),
+    (N'Yes', N'90125', N'Yes', 1),
+    (N'Yes', N'Close to the Edge', N'Yes', 1),
     (N'Yes', N'Fragile', N'Yes', 1),
     (N'Yes', N'Going for the One', N'Yes', 1),
     (N'Yes', N'Relayer', N'Yes', 1),
+    (N'Yes', N'The Yes Album', N'Yes', 1),
     (N'Yusuf', N'An Other Cup', N'Yusuf', 1),
     (N'Yusuf', N'Roadsinger', N'Yusuf', 1),
     (N'Zodiac', N'Music in the Universe', N'Zodiac', 1);

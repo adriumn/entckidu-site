@@ -127,7 +127,7 @@
   "East of Eden": {"main": "Prog Rock", "also": ["Jazz-Rock"], "albums": {}},
   "Edda Művek": {"main": "Hard Rock", "also": [], "albums": {}},
   "Egg": {"main": "Prog Rock", "also": ["Psychedelic Rock"], "albums": {}},
-  "Electric Light Orchestra": {"main": "Pop Rock", "also": ["Symphonic Rock"], "albums": {}},
+  "Electric Light Orchestra": {"main": "Pop Rock", "also": ["Symphonic Rock"], "albums": {"On the Third Day": "Art Rock"}},
   "Eloy": {"main": "Prog Rock", "also": ["Krautrock"], "albums": {}},
   "Emerson, Lake & Palmer": {"main": "Prog Rock", "also": ["Avantgarde"], "albums": {}},
   "Energit": {"main": "Fusion", "also": ["Jazz-Funk"], "albums": {}},
@@ -395,5 +395,9 @@
   "Neil Young": {"main": "Folk Rock", "also": ["Country Rock", "Classic Rock"], "albums": {}},
   "Yusuf": {"main": "Folk Rock", "also": ["Acoustic"], "albums": {}},
   "Joe Zawinul": {"main": "Fusion", "also": ["Afrobeat"], "albums": {}},
-  "Zodiac": {"main": "Space Rock", "also": ["Prog Rock", "Disco"], "albums": {}}
+  "Zodiac": {"main": "Space Rock", "also": ["Prog Rock", "Disco"], "albums": {}},
+  "Herbie Hancock": {"main": "Fusion", "also": ["Jazz-Funk"], "albums": {"Future Shock": "Jazz-Funk"}},
+  "Asia": {"main": "Prog Rock", "also": ["Pop Rock"], "albums": {}},
+  "Simple Minds": {"main": "New Wave", "also": ["Pop Rock"], "albums": {"Street Fighting Years": "Pop Rock"}},
+  "Message": {"main": "Prog Rock", "also": ["Krautrock"], "albums": {}}
 }

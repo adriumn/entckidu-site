@@ -1,4 +1,4 @@
--- 002: fill Albums from the captions on the music page (854 albums, doubles merged).
+-- 002: fill Albums from the captions on the music page (875 albums, doubles merged).
 -- Made by tools/make-albums.py. Safe to run again: albums already in the table are skipped.
 
 INSERT INTO dbo.Albums (Artist, Album)
@@ -53,6 +53,8 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Area', N'Maledetti'),
     (N'Argent', N'Nexus'),
     (N'Arzachel', N'Arzachel'),
+    (N'Asia', N'Alpha'),
+    (N'Asia', N'Asia'),
     (N'Atlantis', N'Live'),
     (N'Atoll', N'Musiciens-Magiciens'),
     (N'Audience', N'Audience / Friend''s Friend''s Friend'),
@@ -150,14 +152,14 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Cinderella', N'Long Cold Winter'),
     (N'CMU', N'Open Spaces'),
     (N'CMU', N'Space Cabaret'),
-    (N'Collegium Musicum', N'Konvergencie'),
-    (N'Colosseum', N'Daughter of Time'),
-    (N'Colosseum', N'Valentyne Suite')
+    (N'Collegium Musicum', N'Konvergencie')
 ) AS v(Artist, Album)
 WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
 
 INSERT INTO dbo.Albums (Artist, Album)
 SELECT v.Artist, v.Album FROM (VALUES
+    (N'Colosseum', N'Daughter of Time'),
+    (N'Colosseum', N'Valentyne Suite'),
     (N'Colosseum II', N'Electric Savage'),
     (N'Coryell/Mouzon', N'Back Together Again'),
     (N'COS', N'Postaeolian Train Robbery'),
@@ -217,7 +219,11 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Edgar Froese', N'Aqua'),
     (N'Egg', N'The Civil Surface'),
     (N'Egg', N'The Polite Force'),
+    (N'Electric Light Orchestra', N'A New World Record'),
     (N'Electric Light Orchestra', N'Eldorado'),
+    (N'Electric Light Orchestra', N'On the Third Day'),
+    (N'Electric Light Orchestra', N'Out of the Blue'),
+    (N'Electric Light Orchestra', N'Time'),
     (N'Eloy', N'Dawn'),
     (N'Eloy', N'Ocean'),
     (N'Eloy', N'Silent Cries and Mighty Echoes'),
@@ -301,18 +307,18 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Gong', N'Shapeshifter'),
     (N'Gong', N'You'),
     (N'Gong', N'Zero to Infinity'),
-    (N'Gordon Lightfoot', N'Dream Street Rose'),
-    (N'Grateful Dead', N'Blues for Allah'),
-    (N'Gravy Train', N'Gravy Train'),
-    (N'Grobschnitt', N'Ballermann'),
-    (N'Grobschnitt', N'Jumbo'),
-    (N'Groundhogs', N'Split / Who Will Save the World?'),
-    (N'Gunesh', N'Gunesh')
+    (N'Gordon Lightfoot', N'Dream Street Rose')
 ) AS v(Artist, Album)
 WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
 
 INSERT INTO dbo.Albums (Artist, Album)
 SELECT v.Artist, v.Album FROM (VALUES
+    (N'Grateful Dead', N'Blues for Allah'),
+    (N'Gravy Train', N'Gravy Train'),
+    (N'Grobschnitt', N'Ballermann'),
+    (N'Grobschnitt', N'Jumbo'),
+    (N'Groundhogs', N'Split / Who Will Save the World?'),
+    (N'Gunesh', N'Gunesh'),
     (N'Guru Guru', N'Hinten'),
     (N'Guru Guru', N'Tango Fango'),
     (N'Guru Guru', N'This Is Guru Guru'),
@@ -324,6 +330,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Hen Ogledd', N'Free Humans'),
     (N'Henry Cow', N'In Praise of Learning'),
     (N'Henry Cow', N'Legend'),
+    (N'Herbie Hancock', N'Future Shock'),
     (N'High Tide', N'Sea Shanties'),
     (N'Hobo Blues Band', N'Középeurópai Hobo Blues'),
     (N'Hobo Blues Band', N'Még élünk'),
@@ -455,19 +462,19 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Kraan', N'Andy Nogger'),
     (N'Kraan', N'Live'),
     (N'Kult', N'Kult'),
-    (N'Le Orme', N'Felona e Sorona'),
+    (N'Le Orme', N'Felona e Sorona')
+) AS v(Artist, Album)
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
+
+INSERT INTO dbo.Albums (Artist, Album)
+SELECT v.Artist, v.Album FROM (VALUES
     (N'Led Zeppelin', N'Houses of the Holy'),
     (N'Led Zeppelin', N'III'),
     (N'Led Zeppelin', N'Led Zeppelin'),
     (N'Led Zeppelin', N'Physical Graffiti'),
     (N'Leonard Cohen', N'Live Songs'),
     (N'Leonard Cohen', N'Songs of Love and Hate'),
-    (N'Lindsay Cooper', N'Music for Other Occasions')
-) AS v(Artist, Album)
-WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
-
-INSERT INTO dbo.Albums (Artist, Album)
-SELECT v.Artist, v.Album FROM (VALUES
+    (N'Lindsay Cooper', N'Music for Other Occasions'),
     (N'Little Feat', N'Dixie Chicken'),
     (N'Little Feat', N'The Last Record Album'),
     (N'Little Feat', N'Time Loves a Hero'),
@@ -509,6 +516,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Matching Mole', N'Little Red Record'),
     (N'Melanie', N'Stoneground Words'),
     (N'Mere', N'Corpuri cerești'),
+    (N'Message', N'Synapse'),
     (N'Methadone Skies', N'Eclectic Electric'),
     (N'Methadone Skies', N'Retrofuture Caveman'),
     (N'Methadone Skies', N'Retrofuture Caverns'),
@@ -601,6 +609,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Ozzy Osbourne & Randy Rhoads', N'Tribute'),
     (N'Partizan', N'Am cu ce'),
     (N'Passport', N'Garden of Eden'),
+    (N'Passport', N'Iguaçu'),
     (N'Patrick Moraz', N'i'),
     (N'Patrick Moraz & Syrinx', N'Coexistence'),
     (N'Patti Smith', N'Gone Again'),
@@ -608,7 +617,12 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Patti Smith Group', N'Easter'),
     (N'Paul & Linda McCartney', N'Ram'),
     (N'Paul McCartney', N'McCartney'),
-    (N'Paul Simon', N'Graceland'),
+    (N'Paul Simon', N'Graceland')
+) AS v(Artist, Album)
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
+
+INSERT INTO dbo.Albums (Artist, Album)
+SELECT v.Artist, v.Album FROM (VALUES
     (N'Paul Simon', N'Hearts and Bones'),
     (N'Paul Simon', N'One-Trick Pony'),
     (N'Paul Simon', N'Paul Simon'),
@@ -617,12 +631,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Paul Simon', N'Stranger to Stranger'),
     (N'Paul Simon', N'The Rhythm of the Saints'),
     (N'Paul Simon', N'There Goes Rhymin'' Simon'),
-    (N'Paul Simon', N'You''re the One')
-) AS v(Artist, Album)
-WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
-
-INSERT INTO dbo.Albums (Artist, Album)
-SELECT v.Artist, v.Album FROM (VALUES
+    (N'Paul Simon', N'You''re the One'),
     (N'Pavlov''s Dog', N'Pampered Menial'),
     (N'Pavol Hammel & Marián Varga', N'Zelená pošta'),
     (N'Pekka Pohjola', N'Pihkasilmä Kaarnakorva / Harakka Bialoipokku'),
@@ -667,6 +676,9 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Queen', N'Innuendo'),
     (N'Queen', N'Jazz'),
     (N'Queen', N'Live in Vienna, Austria, July 21, 1986'),
+    (N'Queen', N'News of the World'),
+    (N'Queen', N'The Miracle'),
+    (N'Queen', N'The Works'),
     (N'Quest for Sanity', N'After Laughter'),
     (N'Quicksand', N'Home Is Where I Belong'),
     (N'R.E.M.', N'Up'),
@@ -725,6 +737,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Shakti with John McLaughlin', N'Shakti'),
     (N'Simon & Garfunkel', N'Bridge over Troubled Water'),
     (N'Simon & Garfunkel', N'The Concert in Central Park'),
+    (N'Simple Minds', N'Street Fighting Years'),
     (N'Slowdive', N'Souvlaki'),
     (N'Smak', N'Crna dama'),
     (N'Smak', N'Smak'),
@@ -759,7 +772,12 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Strassenjungs', N'Dauerlutscher'),
     (N'Strawbs', N'Deadlines'),
     (N'Strawbs', N'From the Witchwood'),
-    (N'Strawbs', N'Hero and Heroine'),
+    (N'Strawbs', N'Hero and Heroine')
+) AS v(Artist, Album)
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
+
+INSERT INTO dbo.Albums (Artist, Album)
+SELECT v.Artist, v.Album FROM (VALUES
     (N'Styx', N'Pieces of Eight'),
     (N'Supersister', N'Present from Nancy'),
     (N'Supersister', N'To the Highest Bidder'),
@@ -772,19 +790,18 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Supertramp', N'Paris'),
     (N'Supertramp', N'Supertramp'),
     (N'Syrius', N'Az ördög álarcosbálja'),
-    (N'Talking Heads', N'Fear of Music')
-) AS v(Artist, Album)
-WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
-
-INSERT INTO dbo.Albums (Artist, Album)
-SELECT v.Artist, v.Album FROM (VALUES
+    (N'Talking Heads', N'Fear of Music'),
     (N'Talking Heads', N'Little Creatures'),
     (N'Talking Heads', N'Naked'),
     (N'Talking Heads', N'Remain in Light'),
     (N'Talking Heads', N'Speak in Tongues'),
     (N'Talking Heads', N'Stop Making Sense'),
     (N'Tangerine Dream', N'Stratosfear'),
+    (N'The Alan Parsons Project', N'Eye in the Sky'),
     (N'The Alan Parsons Project', N'I Robot'),
+    (N'The Alan Parsons Project', N'Pyramid'),
+    (N'The Alan Parsons Project', N'Stereotomy'),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card'),
     (N'The Beatles', N'Abbey Road'),
     (N'The Beatles', N'The Beatles (White Album)'),
     (N'The Beatles', N'Yellow Submarine'),
@@ -875,10 +892,14 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Wings', N'London Town'),
     (N'Wings', N'Venus and Mars'),
     (N'Wishbone Ash', N'Argus'),
+    (N'Wishbone Ash', N'Nouveau Calls'),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within'),
+    (N'Yes', N'90125'),
+    (N'Yes', N'Close to the Edge'),
     (N'Yes', N'Fragile'),
     (N'Yes', N'Going for the One'),
     (N'Yes', N'Relayer'),
+    (N'Yes', N'The Yes Album'),
     (N'Yusuf', N'An Other Cup'),
     (N'Yusuf', N'Roadsinger'),
     (N'Zodiac', N'Music in the Universe')

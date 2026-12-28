@@ -6,7 +6,7 @@ SET XACT_ABORT ON;   -- any error undoes everything
 BEGIN TRANSACTION;
 
 -- ===== 002-seed-albums.sql =====
--- 002: fill Albums from the captions on the music page (854 albums, doubles merged).
+-- 002: fill Albums from the captions on the music page (875 albums, doubles merged).
 -- Made by tools/make-albums.py. Safe to run again: albums already in the table are skipped.
 
 INSERT INTO dbo.Albums (Artist, Album)
@@ -61,6 +61,8 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Area', N'Maledetti'),
     (N'Argent', N'Nexus'),
     (N'Arzachel', N'Arzachel'),
+    (N'Asia', N'Alpha'),
+    (N'Asia', N'Asia'),
     (N'Atlantis', N'Live'),
     (N'Atoll', N'Musiciens-Magiciens'),
     (N'Audience', N'Audience / Friend''s Friend''s Friend'),
@@ -158,14 +160,14 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Cinderella', N'Long Cold Winter'),
     (N'CMU', N'Open Spaces'),
     (N'CMU', N'Space Cabaret'),
-    (N'Collegium Musicum', N'Konvergencie'),
-    (N'Colosseum', N'Daughter of Time'),
-    (N'Colosseum', N'Valentyne Suite')
+    (N'Collegium Musicum', N'Konvergencie')
 ) AS v(Artist, Album)
 WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
 
 INSERT INTO dbo.Albums (Artist, Album)
 SELECT v.Artist, v.Album FROM (VALUES
+    (N'Colosseum', N'Daughter of Time'),
+    (N'Colosseum', N'Valentyne Suite'),
     (N'Colosseum II', N'Electric Savage'),
     (N'Coryell/Mouzon', N'Back Together Again'),
     (N'COS', N'Postaeolian Train Robbery'),
@@ -225,7 +227,11 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Edgar Froese', N'Aqua'),
     (N'Egg', N'The Civil Surface'),
     (N'Egg', N'The Polite Force'),
+    (N'Electric Light Orchestra', N'A New World Record'),
     (N'Electric Light Orchestra', N'Eldorado'),
+    (N'Electric Light Orchestra', N'On the Third Day'),
+    (N'Electric Light Orchestra', N'Out of the Blue'),
+    (N'Electric Light Orchestra', N'Time'),
     (N'Eloy', N'Dawn'),
     (N'Eloy', N'Ocean'),
     (N'Eloy', N'Silent Cries and Mighty Echoes'),
@@ -309,18 +315,18 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Gong', N'Shapeshifter'),
     (N'Gong', N'You'),
     (N'Gong', N'Zero to Infinity'),
-    (N'Gordon Lightfoot', N'Dream Street Rose'),
-    (N'Grateful Dead', N'Blues for Allah'),
-    (N'Gravy Train', N'Gravy Train'),
-    (N'Grobschnitt', N'Ballermann'),
-    (N'Grobschnitt', N'Jumbo'),
-    (N'Groundhogs', N'Split / Who Will Save the World?'),
-    (N'Gunesh', N'Gunesh')
+    (N'Gordon Lightfoot', N'Dream Street Rose')
 ) AS v(Artist, Album)
 WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
 
 INSERT INTO dbo.Albums (Artist, Album)
 SELECT v.Artist, v.Album FROM (VALUES
+    (N'Grateful Dead', N'Blues for Allah'),
+    (N'Gravy Train', N'Gravy Train'),
+    (N'Grobschnitt', N'Ballermann'),
+    (N'Grobschnitt', N'Jumbo'),
+    (N'Groundhogs', N'Split / Who Will Save the World?'),
+    (N'Gunesh', N'Gunesh'),
     (N'Guru Guru', N'Hinten'),
     (N'Guru Guru', N'Tango Fango'),
     (N'Guru Guru', N'This Is Guru Guru'),
@@ -332,6 +338,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Hen Ogledd', N'Free Humans'),
     (N'Henry Cow', N'In Praise of Learning'),
     (N'Henry Cow', N'Legend'),
+    (N'Herbie Hancock', N'Future Shock'),
     (N'High Tide', N'Sea Shanties'),
     (N'Hobo Blues Band', N'Középeurópai Hobo Blues'),
     (N'Hobo Blues Band', N'Még élünk'),
@@ -463,19 +470,19 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Kraan', N'Andy Nogger'),
     (N'Kraan', N'Live'),
     (N'Kult', N'Kult'),
-    (N'Le Orme', N'Felona e Sorona'),
+    (N'Le Orme', N'Felona e Sorona')
+) AS v(Artist, Album)
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
+
+INSERT INTO dbo.Albums (Artist, Album)
+SELECT v.Artist, v.Album FROM (VALUES
     (N'Led Zeppelin', N'Houses of the Holy'),
     (N'Led Zeppelin', N'III'),
     (N'Led Zeppelin', N'Led Zeppelin'),
     (N'Led Zeppelin', N'Physical Graffiti'),
     (N'Leonard Cohen', N'Live Songs'),
     (N'Leonard Cohen', N'Songs of Love and Hate'),
-    (N'Lindsay Cooper', N'Music for Other Occasions')
-) AS v(Artist, Album)
-WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
-
-INSERT INTO dbo.Albums (Artist, Album)
-SELECT v.Artist, v.Album FROM (VALUES
+    (N'Lindsay Cooper', N'Music for Other Occasions'),
     (N'Little Feat', N'Dixie Chicken'),
     (N'Little Feat', N'The Last Record Album'),
     (N'Little Feat', N'Time Loves a Hero'),
@@ -517,6 +524,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Matching Mole', N'Little Red Record'),
     (N'Melanie', N'Stoneground Words'),
     (N'Mere', N'Corpuri cerești'),
+    (N'Message', N'Synapse'),
     (N'Methadone Skies', N'Eclectic Electric'),
     (N'Methadone Skies', N'Retrofuture Caveman'),
     (N'Methadone Skies', N'Retrofuture Caverns'),
@@ -609,6 +617,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Ozzy Osbourne & Randy Rhoads', N'Tribute'),
     (N'Partizan', N'Am cu ce'),
     (N'Passport', N'Garden of Eden'),
+    (N'Passport', N'Iguaçu'),
     (N'Patrick Moraz', N'i'),
     (N'Patrick Moraz & Syrinx', N'Coexistence'),
     (N'Patti Smith', N'Gone Again'),
@@ -616,7 +625,12 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Patti Smith Group', N'Easter'),
     (N'Paul & Linda McCartney', N'Ram'),
     (N'Paul McCartney', N'McCartney'),
-    (N'Paul Simon', N'Graceland'),
+    (N'Paul Simon', N'Graceland')
+) AS v(Artist, Album)
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
+
+INSERT INTO dbo.Albums (Artist, Album)
+SELECT v.Artist, v.Album FROM (VALUES
     (N'Paul Simon', N'Hearts and Bones'),
     (N'Paul Simon', N'One-Trick Pony'),
     (N'Paul Simon', N'Paul Simon'),
@@ -625,12 +639,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Paul Simon', N'Stranger to Stranger'),
     (N'Paul Simon', N'The Rhythm of the Saints'),
     (N'Paul Simon', N'There Goes Rhymin'' Simon'),
-    (N'Paul Simon', N'You''re the One')
-) AS v(Artist, Album)
-WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
-
-INSERT INTO dbo.Albums (Artist, Album)
-SELECT v.Artist, v.Album FROM (VALUES
+    (N'Paul Simon', N'You''re the One'),
     (N'Pavlov''s Dog', N'Pampered Menial'),
     (N'Pavol Hammel & Marián Varga', N'Zelená pošta'),
     (N'Pekka Pohjola', N'Pihkasilmä Kaarnakorva / Harakka Bialoipokku'),
@@ -675,6 +684,9 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Queen', N'Innuendo'),
     (N'Queen', N'Jazz'),
     (N'Queen', N'Live in Vienna, Austria, July 21, 1986'),
+    (N'Queen', N'News of the World'),
+    (N'Queen', N'The Miracle'),
+    (N'Queen', N'The Works'),
     (N'Quest for Sanity', N'After Laughter'),
     (N'Quicksand', N'Home Is Where I Belong'),
     (N'R.E.M.', N'Up'),
@@ -733,6 +745,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Shakti with John McLaughlin', N'Shakti'),
     (N'Simon & Garfunkel', N'Bridge over Troubled Water'),
     (N'Simon & Garfunkel', N'The Concert in Central Park'),
+    (N'Simple Minds', N'Street Fighting Years'),
     (N'Slowdive', N'Souvlaki'),
     (N'Smak', N'Crna dama'),
     (N'Smak', N'Smak'),
@@ -767,7 +780,12 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Strassenjungs', N'Dauerlutscher'),
     (N'Strawbs', N'Deadlines'),
     (N'Strawbs', N'From the Witchwood'),
-    (N'Strawbs', N'Hero and Heroine'),
+    (N'Strawbs', N'Hero and Heroine')
+) AS v(Artist, Album)
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
+
+INSERT INTO dbo.Albums (Artist, Album)
+SELECT v.Artist, v.Album FROM (VALUES
     (N'Styx', N'Pieces of Eight'),
     (N'Supersister', N'Present from Nancy'),
     (N'Supersister', N'To the Highest Bidder'),
@@ -780,19 +798,18 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Supertramp', N'Paris'),
     (N'Supertramp', N'Supertramp'),
     (N'Syrius', N'Az ördög álarcosbálja'),
-    (N'Talking Heads', N'Fear of Music')
-) AS v(Artist, Album)
-WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Album = v.Album);
-
-INSERT INTO dbo.Albums (Artist, Album)
-SELECT v.Artist, v.Album FROM (VALUES
+    (N'Talking Heads', N'Fear of Music'),
     (N'Talking Heads', N'Little Creatures'),
     (N'Talking Heads', N'Naked'),
     (N'Talking Heads', N'Remain in Light'),
     (N'Talking Heads', N'Speak in Tongues'),
     (N'Talking Heads', N'Stop Making Sense'),
     (N'Tangerine Dream', N'Stratosfear'),
+    (N'The Alan Parsons Project', N'Eye in the Sky'),
     (N'The Alan Parsons Project', N'I Robot'),
+    (N'The Alan Parsons Project', N'Pyramid'),
+    (N'The Alan Parsons Project', N'Stereotomy'),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card'),
     (N'The Beatles', N'Abbey Road'),
     (N'The Beatles', N'The Beatles (White Album)'),
     (N'The Beatles', N'Yellow Submarine'),
@@ -883,10 +900,14 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Wings', N'London Town'),
     (N'Wings', N'Venus and Mars'),
     (N'Wishbone Ash', N'Argus'),
+    (N'Wishbone Ash', N'Nouveau Calls'),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within'),
+    (N'Yes', N'90125'),
+    (N'Yes', N'Close to the Edge'),
     (N'Yes', N'Fragile'),
     (N'Yes', N'Going for the One'),
     (N'Yes', N'Relayer'),
+    (N'Yes', N'The Yes Album'),
     (N'Yusuf', N'An Other Cup'),
     (N'Yusuf', N'Roadsinger'),
     (N'Zodiac', N'Music in the Universe')
@@ -895,7 +916,7 @@ WHERE NOT EXISTS (SELECT 1 FROM dbo.Albums a WHERE a.Artist = v.Artist AND a.Alb
 
 
 -- ===== 006-artists.sql =====
--- 006: artists and which albums they are on (854 albums, 866 links).
+-- 006: artists and which albums they are on (875 albums, 887 links).
 -- Made by tools/make-albums.py. Run after 002. Safe to run again: the links are rebuilt.
 -- Run the whole file at once. dbo.Albums is not changed.
 
@@ -970,6 +991,8 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Area', N'Maledetti', N'Area', 1),
     (N'Argent', N'Nexus', N'Argent', 1),
     (N'Arzachel', N'Arzachel', N'Arzachel', 1),
+    (N'Asia', N'Alpha', N'Asia', 1),
+    (N'Asia', N'Asia', N'Asia', 1),
     (N'Atlantis', N'Live', N'Atlantis', 1),
     (N'Atoll', N'Musiciens-Magiciens', N'Atoll', 1),
     (N'Audience', N'Audience / Friend''s Friend''s Friend', N'Audience', 1),
@@ -1133,7 +1156,11 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Edgar Froese', N'Aqua', N'Edgar Froese', 1),
     (N'Egg', N'The Civil Surface', N'Egg', 1),
     (N'Egg', N'The Polite Force', N'Egg', 1),
+    (N'Electric Light Orchestra', N'A New World Record', N'Electric Light Orchestra', 1),
     (N'Electric Light Orchestra', N'Eldorado', N'Electric Light Orchestra', 1),
+    (N'Electric Light Orchestra', N'On the Third Day', N'Electric Light Orchestra', 1),
+    (N'Electric Light Orchestra', N'Out of the Blue', N'Electric Light Orchestra', 1),
+    (N'Electric Light Orchestra', N'Time', N'Electric Light Orchestra', 1),
     (N'Eloy', N'Dawn', N'Eloy', 1),
     (N'Eloy', N'Ocean', N'Eloy', 1),
     (N'Eloy', N'Silent Cries and Mighty Echoes', N'Eloy', 1),
@@ -1237,6 +1264,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Hen Ogledd', N'Free Humans', N'Hen Ogledd', 1),
     (N'Henry Cow', N'In Praise of Learning', N'Henry Cow', 1),
     (N'Henry Cow', N'Legend', N'Henry Cow', 1),
+    (N'Herbie Hancock', N'Future Shock', N'Herbie Hancock', 1),
     (N'High Tide', N'Sea Shanties', N'High Tide', 1),
     (N'Hobo Blues Band', N'Középeurópai Hobo Blues', N'Hobo Blues Band', 1),
     (N'Hobo Blues Band', N'Még élünk', N'Hobo Blues Band', 1),
@@ -1411,17 +1439,18 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Marillion', N'Fugazi', N'Marillion', 1),
     (N'Marillion', N'Misplaced Childhood', N'Marillion', 1),
     (N'Marillion', N'Script for a Jester''s Tear', N'Marillion', 1),
-    (N'Marillion', N'The Thieving Magpie', N'Marillion', 1),
+    (N'Marillion', N'The Thieving Magpie', N'Marillion', 1);
+
+INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Marina Voica & Mircea Baniciu', N'Tu vei rămâne tu / Săptămâna', N'Mircea Baniciu', 1),
     (N'Marián Varga & Collegium Musicum', N'Marián Varga & Collegium Musicum', N'Collegium Musicum', 1),
     (N'Mark Knopfler', N'Sailing to Philadelphia', N'Mark Knopfler', 1),
     (N'Mark-Almond', N'Mark-Almond II', N'Mark-Almond', 1),
     (N'Masters of Reality', N'Masters of Reality', N'Masters of Reality', 1),
     (N'Matching Mole', N'Little Red Record', N'Matching Mole', 1),
-    (N'Melanie', N'Stoneground Words', N'Melanie', 1);
-
-INSERT INTO #Links (Credit, Title, Name, Position) VALUES
+    (N'Melanie', N'Stoneground Words', N'Melanie', 1),
     (N'Mere', N'Corpuri cerești', N'Mere', 1),
+    (N'Message', N'Synapse', N'Message', 1),
     (N'Methadone Skies', N'Eclectic Electric', N'Methadone Skies', 1),
     (N'Methadone Skies', N'Retrofuture Caveman', N'Methadone Skies', 1),
     (N'Methadone Skies', N'Retrofuture Caverns', N'Methadone Skies', 1),
@@ -1514,6 +1543,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Ozzy Osbourne & Randy Rhoads', N'Tribute', N'Ozzy Osbourne', 1),
     (N'Partizan', N'Am cu ce', N'Partizan', 1),
     (N'Passport', N'Garden of Eden', N'Passport', 1),
+    (N'Passport', N'Iguaçu', N'Passport', 1),
     (N'Patrick Moraz', N'i', N'Patrick Moraz', 1),
     (N'Patrick Moraz & Syrinx', N'Coexistence', N'Patrick Moraz', 1),
     (N'Patti Smith', N'Gone Again', N'Patti Smith', 1),
@@ -1575,6 +1605,9 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Queen', N'Innuendo', N'Queen', 1),
     (N'Queen', N'Jazz', N'Queen', 1),
     (N'Queen', N'Live in Vienna, Austria, July 21, 1986', N'Queen', 1),
+    (N'Queen', N'News of the World', N'Queen', 1),
+    (N'Queen', N'The Miracle', N'Queen', 1),
+    (N'Queen', N'The Works', N'Queen', 1),
     (N'Quest for Sanity', N'After Laughter', N'Quest for Sanity', 1),
     (N'Quicksand', N'Home Is Where I Belong', N'Quicksand', 1),
     (N'R.E.M.', N'Up', N'R.E.M.', 1),
@@ -1633,6 +1666,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Shakti with John McLaughlin', N'Shakti', N'John McLaughlin', 1),
     (N'Simon & Garfunkel', N'Bridge over Troubled Water', N'Simon & Garfunkel', 1),
     (N'Simon & Garfunkel', N'The Concert in Central Park', N'Simon & Garfunkel', 1),
+    (N'Simple Minds', N'Street Fighting Years', N'Simple Minds', 1),
     (N'Slowdive', N'Souvlaki', N'Slowdive', 1),
     (N'Smak', N'Crna dama', N'Smak', 1),
     (N'Smak', N'Smak', N'Smak', 1),
@@ -1687,7 +1721,11 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Talking Heads', N'Speak in Tongues', N'Talking Heads', 1),
     (N'Talking Heads', N'Stop Making Sense', N'Talking Heads', 1),
     (N'Tangerine Dream', N'Stratosfear', N'Tangerine Dream', 1),
+    (N'The Alan Parsons Project', N'Eye in the Sky', N'The Alan Parsons Project', 1),
     (N'The Alan Parsons Project', N'I Robot', N'The Alan Parsons Project', 1),
+    (N'The Alan Parsons Project', N'Pyramid', N'The Alan Parsons Project', 1),
+    (N'The Alan Parsons Project', N'Stereotomy', N'The Alan Parsons Project', 1),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'The Alan Parsons Project', 1),
     (N'The Beatles', N'Abbey Road', N'The Beatles', 1),
     (N'The Beatles', N'The Beatles (White Album)', N'The Beatles', 1),
     (N'The Beatles', N'Yellow Submarine', N'The Beatles', 1),
@@ -1779,11 +1817,15 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Wings', N'London Town', N'Wings', 1),
     (N'Wings', N'Venus and Mars', N'Wings', 1),
     (N'Wishbone Ash', N'Argus', N'Wishbone Ash', 1),
+    (N'Wishbone Ash', N'Nouveau Calls', N'Wishbone Ash', 1),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Wyatt, Atzmon, Stephen', 1),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Robert Wyatt', 2),
+    (N'Yes', N'90125', N'Yes', 1),
+    (N'Yes', N'Close to the Edge', N'Yes', 1),
     (N'Yes', N'Fragile', N'Yes', 1),
     (N'Yes', N'Going for the One', N'Yes', 1),
     (N'Yes', N'Relayer', N'Yes', 1),
+    (N'Yes', N'The Yes Album', N'Yes', 1),
     (N'Yusuf', N'An Other Cup', N'Yusuf', 1),
     (N'Yusuf', N'Roadsinger', N'Yusuf', 1),
     (N'Zodiac', N'Music in the Universe', N'Zodiac', 1);
@@ -1815,7 +1857,7 @@ COMMIT;
 
 
 -- ===== 007-sort-names.sql =====
--- 007: the SortName of artists (102 are not filed as written).
+-- 007: the SortName of artists (103 are not filed as written).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again. Run the whole file at once.
 
 IF COL_LENGTH(N'dbo.Artists', N'SortName') IS NULL
@@ -1924,7 +1966,8 @@ INSERT INTO #Sort (Name, SortName) VALUES
     (N'Robert Wyatt', N'Wyatt, Robert'),
     (N'Neil Young', N'Young, Neil'),
     (N'Frank Zappa', N'Zappa, Frank'),
-    (N'Joe Zawinul', N'Zawinul, Joe');
+    (N'Joe Zawinul', N'Zawinul, Joe'),
+    (N'Herbie Hancock', N'Hancock, Herbie');
 
 -- EXEC: the new column can only be used by code that is read after it exists.
 EXEC (N'
@@ -1936,7 +1979,7 @@ EXEC (N'
 DROP TABLE #Sort;
 
 -- ===== 008-countries.sql =====
--- 008: countries of origin of artists (28 countries, 402 links).
+-- 008: countries of origin of artists (28 countries, 406 links).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again: the links are rebuilt.
 -- Run the whole file at once.
 
@@ -2018,6 +2061,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Area', 'IT', 1),
     (N'Argent', 'GB', 1),
     (N'Arzachel', 'GB', 1),
+    (N'Asia', 'GB', 1),
     (N'Atlantis', 'DE', 1),
     (N'Atoll', 'FR', 1),
     (N'Audience', 'GB', 1),
@@ -2142,6 +2186,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Hawkwind', 'GB', 1),
     (N'Hen Ogledd', 'GB', 1),
     (N'Henry Cow', 'GB', 1),
+    (N'Herbie Hancock', 'US', 1),
     (N'High Tide', 'GB', 1),
     (N'Hobo Blues Band', 'HU', 1),
     (N'Holger Czukay', 'DE', 1),
@@ -2223,6 +2268,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Matching Mole', 'GB', 1),
     (N'Melanie', 'US', 1),
     (N'Mere', 'RO', 1),
+    (N'Message', 'DE', 1),
     (N'Methadone Skies', 'RO', 1),
     (N'Metropol Group', 'RO', 1),
     (N'Michael Rother', 'DE', 1),
@@ -2320,6 +2366,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Sfinx', 'RO', 1),
     (N'Shadowfax', 'US', 1),
     (N'Simon & Garfunkel', 'US', 1),
+    (N'Simple Minds', 'GB', 1),
     (N'Slowdive', 'GB', 1),
     (N'Smak', 'RS', 1),
     (N'Soft Heap', 'GB', 1),
@@ -2413,7 +2460,7 @@ COMMIT;
 
 
 -- ===== 010-styles.sql =====
--- 010: genres and styles of albums and artists (157 styles, 2504 album links).
+-- 010: genres and styles of albums and artists (158 styles, 2579 album links).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again: the links are rebuilt.
 -- Run the whole file at once.
 
@@ -2603,6 +2650,7 @@ INSERT INTO #Style (Name, Parent) VALUES
     (N'Jazz-Funk', NULL),
     (N'Jazz-Rock', NULL),
     (N'Krautrock', NULL),
+    (N'Latin', NULL),
     (N'Latin Jazz', NULL),
     (N'Leftfield', NULL),
     (N'Louisiana Blues', NULL),
@@ -3508,7 +3556,15 @@ INSERT INTO #ArtistStyle (Artist, Style, IsMain, Position, Source) VALUES
     (N'Joe Zawinul', N'Afrobeat', 0, 2, N'Claude'),
     (N'Zodiac', N'Space Rock', 1, 1, N'Claude'),
     (N'Zodiac', N'Prog Rock', 0, 2, N'Claude'),
-    (N'Zodiac', N'Disco', 0, 3, N'Claude');
+    (N'Zodiac', N'Disco', 0, 3, N'Claude'),
+    (N'Herbie Hancock', N'Fusion', 1, 1, N'Claude'),
+    (N'Herbie Hancock', N'Jazz-Funk', 0, 2, N'Claude'),
+    (N'Asia', N'Prog Rock', 1, 1, N'Claude'),
+    (N'Asia', N'Pop Rock', 0, 2, N'Claude'),
+    (N'Simple Minds', N'New Wave', 1, 1, N'Claude'),
+    (N'Simple Minds', N'Pop Rock', 0, 2, N'Claude'),
+    (N'Message', N'Prog Rock', 1, 1, N'Claude'),
+    (N'Message', N'Krautrock', 0, 2, N'Claude');
 INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'10cc', N'Sheet Music', N'Art Rock', 1, 1, N'Claude'),
     (N'10cc', N'Sheet Music', N'Art Pop', 0, 2, N'Claude'),
@@ -3653,6 +3709,12 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Arzachel', N'Arzachel', N'Psychedelic Rock', 1, 1, N'Claude'),
     (N'Arzachel', N'Arzachel', N'Space Rock', 0, 2, N'Claude'),
     (N'Arzachel', N'Arzachel', N'Prog Rock', 0, 3, N'Discogs'),
+    (N'Asia', N'Alpha', N'Prog Rock', 1, 1, N'Claude'),
+    (N'Asia', N'Alpha', N'Pop Rock', 0, 2, N'Discogs'),
+    (N'Asia', N'Alpha', N'Symphonic Rock', 0, 3, N'Discogs'),
+    (N'Asia', N'Asia', N'Prog Rock', 1, 1, N'Claude'),
+    (N'Asia', N'Asia', N'Pop Rock', 0, 2, N'Discogs'),
+    (N'Asia', N'Asia', N'AOR', 0, 3, N'Discogs'),
     (N'Atlantis', N'Live', N'Prog Rock', 1, 1, N'Claude'),
     (N'Atoll', N'Musiciens-Magiciens', N'Prog Rock', 1, 1, N'Claude'),
     (N'Atoll', N'Musiciens-Magiciens', N'Symphonic Prog', 0, 2, N'Claude'),
@@ -4003,14 +4065,14 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Daevid Allen', N'Now Is the Happiest Time of Your Life', N'Folk Rock', 0, 4, N'Discogs'),
     (N'Darryl Way''s Wolf', N'Canis Lupus', N'Prog Rock', 1, 1, N'Claude'),
     (N'Darryl Way''s Wolf', N'Canis Lupus', N'Symphonic Prog', 0, 2, N'Claude'),
-    (N'Darryl Way''s Wolf', N'Night Music', N'Prog Rock', 1, 1, N'Claude'),
+    (N'Darryl Way''s Wolf', N'Night Music', N'Prog Rock', 1, 1, N'Claude');
+INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Darryl Way''s Wolf', N'Night Music', N'Symphonic Prog', 0, 2, N'Claude'),
     (N'David Bowie', N'David Bowie (Space Oddity)', N'Pop Rock', 1, 1, N'Claude'),
     (N'David Bowie', N'David Bowie (Space Oddity)', N'Singer-Songwriter', 0, 2, N'Claude'),
     (N'David Bowie', N'David Bowie (Space Oddity)', N'Novelty', 0, 3, N'Discogs'),
     (N'David Bowie', N'David Bowie (Space Oddity)', N'Music Hall', 0, 4, N'Discogs'),
-    (N'David Bowie', N'David Bowie (Space Oddity)', N'Folk', 0, 5, N'Discogs');
-INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
+    (N'David Bowie', N'David Bowie (Space Oddity)', N'Folk', 0, 5, N'Discogs'),
     (N'David Bowie', N'Low', N'Art Rock', 1, 1, N'Claude'),
     (N'David Bowie', N'Low', N'Electronic Rock', 0, 2, N'Claude'),
     (N'David Bowie', N'Low', N'Ambient', 0, 3, N'Discogs'),
@@ -4109,9 +4171,26 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Egg', N'The Polite Force', N'Prog Rock', 1, 1, N'Claude'),
     (N'Egg', N'The Polite Force', N'Canterbury Scene', 0, 2, N'Claude'),
     (N'Egg', N'The Polite Force', N'Psychedelic Rock', 0, 3, N'Discogs'),
+    (N'Electric Light Orchestra', N'A New World Record', N'Pop Rock', 1, 1, N'Claude'),
+    (N'Electric Light Orchestra', N'A New World Record', N'Art Pop', 0, 2, N'Claude'),
+    (N'Electric Light Orchestra', N'A New World Record', N'Symphonic Rock', 0, 3, N'Discogs'),
+    (N'Electric Light Orchestra', N'A New World Record', N'Classic Rock', 0, 4, N'Discogs'),
     (N'Electric Light Orchestra', N'Eldorado', N'Pop Rock', 1, 1, N'Claude'),
     (N'Electric Light Orchestra', N'Eldorado', N'Art Pop', 0, 2, N'Claude'),
     (N'Electric Light Orchestra', N'Eldorado', N'Symphonic Rock', 0, 3, N'Discogs'),
+    (N'Electric Light Orchestra', N'On the Third Day', N'Art Rock', 1, 1, N'Claude'),
+    (N'Electric Light Orchestra', N'On the Third Day', N'Art Pop', 0, 2, N'Claude'),
+    (N'Electric Light Orchestra', N'On the Third Day', N'Prog Rock', 0, 3, N'Discogs'),
+    (N'Electric Light Orchestra', N'On the Third Day', N'Symphonic Rock', 0, 4, N'Discogs'),
+    (N'Electric Light Orchestra', N'Out of the Blue', N'Pop Rock', 1, 1, N'Claude'),
+    (N'Electric Light Orchestra', N'Out of the Blue', N'Art Pop', 0, 2, N'Claude'),
+    (N'Electric Light Orchestra', N'Out of the Blue', N'Prog Rock', 0, 3, N'Discogs'),
+    (N'Electric Light Orchestra', N'Out of the Blue', N'Symphonic Rock', 0, 4, N'Discogs'),
+    (N'Electric Light Orchestra', N'Out of the Blue', N'Classic Rock', 0, 5, N'Discogs'),
+    (N'Electric Light Orchestra', N'Time', N'Pop Rock', 1, 1, N'Claude'),
+    (N'Electric Light Orchestra', N'Time', N'Art Pop', 0, 2, N'Claude'),
+    (N'Electric Light Orchestra', N'Time', N'Synth-pop', 0, 3, N'Discogs'),
+    (N'Electric Light Orchestra', N'Time', N'Symphonic Rock', 0, 4, N'Discogs'),
     (N'Eloy', N'Dawn', N'Prog Rock', 1, 1, N'Claude'),
     (N'Eloy', N'Dawn', N'Space Prog', 0, 2, N'Claude'),
     (N'Eloy', N'Dawn', N'Space Rock', 0, 3, N'Claude'),
@@ -4435,6 +4514,9 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Henry Cow', N'Legend', N'Avant-Prog', 0, 2, N'Claude'),
     (N'Henry Cow', N'Legend', N'Art Rock', 0, 3, N'Discogs'),
     (N'Henry Cow', N'Legend', N'Prog Rock', 0, 4, N'Discogs'),
+    (N'Herbie Hancock', N'Future Shock', N'Jazz-Funk', 1, 1, N'Claude'),
+    (N'Herbie Hancock', N'Future Shock', N'Electro', 0, 2, N'Discogs'),
+    (N'Herbie Hancock', N'Future Shock', N'Funk', 0, 3, N'Discogs'),
     (N'High Tide', N'Sea Shanties', N'Hard Rock', 1, 1, N'Claude'),
     (N'High Tide', N'Sea Shanties', N'Proto-Metal', 0, 2, N'Claude'),
     (N'High Tide', N'Sea Shanties', N'Art Rock', 0, 3, N'Discogs'),
@@ -4484,7 +4566,8 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Ian Anderson', N'Walk into Light', N'Pop Rock', 1, 1, N'Claude'),
     (N'Ian Anderson', N'Walk into Light', N'Art Pop', 0, 2, N'Claude'),
     (N'Ian Anderson', N'Walk into Light', N'Synth-pop', 0, 3, N'Discogs'),
-    (N'Implant pentru Refuz', N'Acustic (Live@Unirii15)', N'Heavy Metal', 1, 1, N'Claude'),
+    (N'Implant pentru Refuz', N'Acustic (Live@Unirii15)', N'Heavy Metal', 1, 1, N'Claude');
+INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Implant pentru Refuz', N'Cartography', N'Heavy Metal', 1, 1, N'Claude'),
     (N'Implant pentru Refuz', N'Cartography', N'Hardcore', 0, 2, N'Discogs'),
     (N'Implant pentru Refuz', N'Cartography', N'Nu Metal', 0, 3, N'Discogs'),
@@ -4510,8 +4593,7 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Iris', N'Iris IV', N'Hard Rock', 1, 1, N'Claude'),
     (N'Iris', N'Iris IV', N'Heavy Metal', 0, 2, N'Discogs'),
     (N'Iris', N'Lumea toată e un circ', N'Hard Rock', 1, 1, N'Claude'),
-    (N'Iris', N'Lumea toată e un circ', N'Heavy Metal', 0, 2, N'Discogs');
-INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
+    (N'Iris', N'Lumea toată e un circ', N'Heavy Metal', 0, 2, N'Discogs'),
     (N'Iris', N'Nu te opri!', N'Hard Rock', 1, 1, N'Claude'),
     (N'Iris', N'Nu te opri!', N'Heavy Metal', 0, 2, N'Discogs'),
     (N'Iron Butterfly', N'Heavy', N'Psychedelic Rock', 1, 1, N'Claude'),
@@ -4968,6 +5050,8 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Melanie', N'Stoneground Words', N'Singer-Songwriter', 0, 2, N'Claude'),
     (N'Melanie', N'Stoneground Words', N'Acoustic', 0, 3, N'Discogs'),
     (N'Mere', N'Corpuri cerești', N'Alternative Rock', 1, 1, N'Adi'),
+    (N'Message', N'Synapse', N'Prog Rock', 1, 1, N'Claude'),
+    (N'Message', N'Synapse', N'Krautrock', 0, 2, N'Discogs'),
     (N'Methadone Skies', N'Eclectic Electric', N'Stoner Rock', 1, 1, N'Claude'),
     (N'Methadone Skies', N'Eclectic Electric', N'Stoner Metal', 0, 2, N'Claude'),
     (N'Methadone Skies', N'Eclectic Electric', N'Psychedelic Rock', 0, 3, N'Discogs'),
@@ -4983,7 +5067,8 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Metropol Group', N'Metropol Group', N'Hard Rock', 1, 1, N'Adi'),
     (N'Metropol Group', N'Metropol Group', N'Blues Rock', 0, 2, N'Adi'),
     (N'Metropol Group', N'Vouă', N'Hard Rock', 1, 1, N'Adi'),
-    (N'Metropol Group', N'Vouă', N'Blues Rock', 0, 2, N'Adi'),
+    (N'Metropol Group', N'Vouă', N'Blues Rock', 0, 2, N'Adi');
+INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Metropol Grup', N'Din nou împreună', N'Hard Rock', 1, 1, N'Adi'),
     (N'Metropol Grup', N'Din nou împreună', N'Blues Rock', 0, 2, N'Adi'),
     (N'Metropol Grup', N'Din nou împreună', N'Classic Rock', 0, 3, N'Discogs'),
@@ -5011,8 +5096,7 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Mircea Vintilă', N'Peripeții noi', N'Singer-Songwriter', 0, 2, N'Claude'),
     (N'Moebius & Plank', N'Rastakraut Pasta', N'Krautrock', 1, 1, N'Claude'),
     (N'Moebius & Plank', N'Rastakraut Pasta', N'Electronic Rock', 0, 2, N'Claude'),
-    (N'Molly Hatchet', N'Molly Hatchet', N'Southern Rock', 1, 1, N'Claude');
-INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
+    (N'Molly Hatchet', N'Molly Hatchet', N'Southern Rock', 1, 1, N'Claude'),
     (N'Molly Hatchet', N'Molly Hatchet', N'Boogie Hard Rock', 0, 2, N'Claude'),
     (N'Mondial', N'Romanță fără ecou', N'Pop Rock', 1, 1, N'Adi'),
     (N'Morrissey', N'You Are the Quarry', N'Alternative Rock', 1, 1, N'Claude'),
@@ -5223,6 +5307,11 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Passport', N'Garden of Eden', N'Fusion', 1, 1, N'Claude'),
     (N'Passport', N'Garden of Eden', N'Electric Jazz', 0, 2, N'Claude'),
     (N'Passport', N'Garden of Eden', N'Jazz-Funk', 0, 3, N'Discogs'),
+    (N'Passport', N'Iguaçu', N'Fusion', 1, 1, N'Claude'),
+    (N'Passport', N'Iguaçu', N'Electric Jazz', 0, 2, N'Claude'),
+    (N'Passport', N'Iguaçu', N'Latin', 0, 3, N'Discogs'),
+    (N'Passport', N'Iguaçu', N'Jazz-Funk', 0, 4, N'Discogs'),
+    (N'Passport', N'Iguaçu', N'Latin Jazz', 0, 5, N'Discogs'),
     (N'Patrick Moraz', N'i', N'Prog Rock', 1, 1, N'Claude'),
     (N'Patrick Moraz', N'i', N'Symphonic Prog', 0, 2, N'Claude'),
     (N'Patrick Moraz & Syrinx', N'Coexistence', N'Prog Rock', 1, 1, N'Claude'),
@@ -5407,6 +5496,16 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Queen', N'Jazz', N'Pop Rock', 0, 3, N'Discogs'),
     (N'Queen', N'Live in Vienna, Austria, July 21, 1986', N'Hard Rock', 1, 1, N'Claude'),
     (N'Queen', N'Live in Vienna, Austria, July 21, 1986', N'Melodic Hard Rock', 0, 2, N'Claude'),
+    (N'Queen', N'News of the World', N'Hard Rock', 1, 1, N'Claude'),
+    (N'Queen', N'News of the World', N'Melodic Hard Rock', 0, 2, N'Claude'),
+    (N'Queen', N'News of the World', N'Pop Rock', 0, 3, N'Discogs'),
+    (N'Queen', N'The Miracle', N'Hard Rock', 1, 1, N'Claude'),
+    (N'Queen', N'The Miracle', N'Melodic Hard Rock', 0, 2, N'Claude'),
+    (N'Queen', N'The Miracle', N'Pop Rock', 0, 3, N'Discogs'),
+    (N'Queen', N'The Miracle', N'Classic Rock', 0, 4, N'Discogs'),
+    (N'Queen', N'The Works', N'Hard Rock', 1, 1, N'Claude'),
+    (N'Queen', N'The Works', N'Melodic Hard Rock', 0, 2, N'Claude'),
+    (N'Queen', N'The Works', N'Pop Rock', 0, 3, N'Discogs'),
     (N'Quest for Sanity', N'After Laughter', N'Alternative Rock', 1, 1, N'Claude'),
     (N'Quicksand', N'Home Is Where I Belong', N'Prog Rock', 1, 1, N'Claude'),
     (N'R.E.M.', N'Up', N'Alternative Rock', 1, 1, N'Claude'),
@@ -5469,7 +5568,8 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Roșu și Negru', N'Roșu și Negru', N'Soft Rock', 0, 2, N'Discogs'),
     (N'Roșu și Negru', N'Roșu și Negru', N'Ballad', 0, 3, N'Discogs'),
     (N'Roșu și Negru', N'Roșu și Negru', N'Glam', 0, 4, N'Discogs'),
-    (N'Rupert Hine', N'Immunity', N'New Wave', 1, 1, N'Claude'),
+    (N'Rupert Hine', N'Immunity', N'New Wave', 1, 1, N'Claude');
+INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Rush', N'2112', N'Prog Rock', 1, 1, N'Claude'),
     (N'Rush', N'2112', N'Heavy Prog', 0, 2, N'Claude'),
     (N'Rush', N'2112', N'Hard Rock', 0, 3, N'Discogs'),
@@ -5512,8 +5612,7 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Saturnus', N'Saturnus', N'Prog Rock', 1, 1, N'Claude'),
     (N'Saxon', N'Crusader', N'Heavy Metal', 1, 1, N'Claude'),
     (N'Saxon', N'Crusader', N'NWOBHM', 0, 2, N'Claude'),
-    (N'Saxon', N'Denim and Leather', N'Heavy Metal', 1, 1, N'Claude');
-INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
+    (N'Saxon', N'Denim and Leather', N'Heavy Metal', 1, 1, N'Claude'),
     (N'Saxon', N'Denim and Leather', N'NWOBHM', 0, 2, N'Claude'),
     (N'Saxon', N'Denim and Leather', N'Hard Rock', 0, 3, N'Discogs'),
     (N'SBB', N'Memento z banalnym tryptykiem', N'Prog Rock', 1, 1, N'Claude'),
@@ -5576,6 +5675,9 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Simon & Garfunkel', N'The Concert in Central Park', N'Singer-Songwriter', 0, 2, N'Claude'),
     (N'Simon & Garfunkel', N'The Concert in Central Park', N'Pop Rock', 0, 3, N'Discogs'),
     (N'Simon & Garfunkel', N'The Concert in Central Park', N'Soft Rock', 0, 4, N'Discogs'),
+    (N'Simple Minds', N'Street Fighting Years', N'Pop Rock', 1, 1, N'Claude'),
+    (N'Simple Minds', N'Street Fighting Years', N'Soft Rock', 0, 2, N'Discogs'),
+    (N'Simple Minds', N'Street Fighting Years', N'Arena Rock', 0, 3, N'Discogs'),
     (N'Slowdive', N'Souvlaki', N'Shoegaze', 1, 1, N'Claude'),
     (N'Slowdive', N'Souvlaki', N'Indie Rock', 0, 2, N'Discogs'),
     (N'Slowdive', N'Souvlaki', N'Dream Pop', 0, 3, N'Discogs'),
@@ -5743,10 +5845,29 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Tangerine Dream', N'Stratosfear', N'Krautrock', 1, 1, N'Claude'),
     (N'Tangerine Dream', N'Stratosfear', N'Berlin School', 0, 2, N'Claude'),
     (N'Tangerine Dream', N'Stratosfear', N'Ambient', 0, 3, N'Discogs'),
+    (N'The Alan Parsons Project', N'Eye in the Sky', N'Prog Rock', 1, 1, N'Claude'),
+    (N'The Alan Parsons Project', N'Eye in the Sky', N'Art Pop', 0, 2, N'Claude'),
+    (N'The Alan Parsons Project', N'Eye in the Sky', N'Soft Rock', 0, 3, N'Discogs'),
+    (N'The Alan Parsons Project', N'Eye in the Sky', N'Pop Rock', 0, 4, N'Discogs'),
+    (N'The Alan Parsons Project', N'Eye in the Sky', N'Classic Rock', 0, 5, N'Discogs'),
     (N'The Alan Parsons Project', N'I Robot', N'Prog Rock', 1, 1, N'Claude'),
     (N'The Alan Parsons Project', N'I Robot', N'Art Pop', 0, 2, N'Claude'),
     (N'The Alan Parsons Project', N'I Robot', N'Symphonic Rock', 0, 3, N'Discogs'),
     (N'The Alan Parsons Project', N'I Robot', N'Pop Rock', 0, 4, N'Discogs'),
+    (N'The Alan Parsons Project', N'Pyramid', N'Prog Rock', 1, 1, N'Claude'),
+    (N'The Alan Parsons Project', N'Pyramid', N'Art Pop', 0, 2, N'Claude'),
+    (N'The Alan Parsons Project', N'Pyramid', N'Symphonic Rock', 0, 3, N'Discogs'),
+    (N'The Alan Parsons Project', N'Pyramid', N'Pop Rock', 0, 4, N'Discogs'),
+    (N'The Alan Parsons Project', N'Pyramid', N'Art Rock', 0, 5, N'Discogs'),
+    (N'The Alan Parsons Project', N'Stereotomy', N'Prog Rock', 1, 1, N'Claude'),
+    (N'The Alan Parsons Project', N'Stereotomy', N'Art Pop', 0, 2, N'Claude'),
+    (N'The Alan Parsons Project', N'Stereotomy', N'Art Rock', 0, 3, N'Discogs'),
+    (N'The Alan Parsons Project', N'Stereotomy', N'Pop Rock', 0, 4, N'Discogs'),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'Prog Rock', 1, 1, N'Claude'),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'Art Pop', 0, 2, N'Claude'),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'Pop Rock', 0, 3, N'Discogs'),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'AOR', 0, 4, N'Discogs'),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'Soft Rock', 0, 5, N'Discogs'),
     (N'The Beatles', N'Abbey Road', N'Pop Rock', 1, 1, N'Claude'),
     (N'The Beatles', N'The Beatles (White Album)', N'Pop Rock', 1, 1, N'Claude'),
     (N'The Beatles', N'The Beatles (White Album)', N'Rock & Roll', 0, 2, N'Discogs'),
@@ -5948,7 +6069,8 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Van der Graaf Generator', N'H to He, Who Am the Only One', N'Eclectic Prog', 0, 2, N'Claude'),
     (N'Van der Graaf Generator', N'Pawn Hearts', N'Prog Rock', 1, 1, N'Claude'),
     (N'Van der Graaf Generator', N'Pawn Hearts', N'Eclectic Prog', 0, 2, N'Claude'),
-    (N'Walk Away', N'Penelopa', N'Fusion', 1, 1, N'Claude'),
+    (N'Walk Away', N'Penelopa', N'Fusion', 1, 1, N'Claude');
+INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Walk Away', N'Penelopa', N'Electric Jazz', 0, 2, N'Claude'),
     (N'Wallenstein', N'Charline', N'Krautrock', 1, 1, N'Claude'),
     (N'Wallenstein', N'Charline', N'Symphonic Prog', 0, 2, N'Claude'),
@@ -5996,11 +6118,19 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Wishbone Ash', N'Argus', N'Prog Rock', 0, 2, N'Discogs'),
     (N'Wishbone Ash', N'Argus', N'Ballad', 0, 3, N'Discogs'),
     (N'Wishbone Ash', N'Argus', N'Folk Rock', 0, 4, N'Discogs'),
+    (N'Wishbone Ash', N'Nouveau Calls', N'Hard Rock', 1, 1, N'Claude'),
+    (N'Wishbone Ash', N'Nouveau Calls', N'Pop Rock', 0, 2, N'Discogs'),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Contemporary Jazz', 1, 1, N'Claude'),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Canterbury Scene', 0, 2, N'Claude'),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Smooth Jazz', 0, 3, N'Discogs'),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Neofolk', 0, 4, N'Discogs'),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Pop Rock', 0, 5, N'Discogs'),
+    (N'Yes', N'90125', N'Prog Rock', 1, 1, N'Claude'),
+    (N'Yes', N'90125', N'Pop Rock', 0, 2, N'Discogs'),
+    (N'Yes', N'Close to the Edge', N'Prog Rock', 1, 1, N'Claude'),
+    (N'Yes', N'Close to the Edge', N'Symphonic Prog', 0, 2, N'Claude'),
+    (N'Yes', N'Close to the Edge', N'Art Rock', 0, 3, N'Discogs'),
+    (N'Yes', N'Close to the Edge', N'Symphonic Rock', 0, 4, N'Discogs'),
     (N'Yes', N'Fragile', N'Prog Rock', 1, 1, N'Claude'),
     (N'Yes', N'Fragile', N'Symphonic Prog', 0, 2, N'Claude'),
     (N'Yes', N'Fragile', N'Symphonic Rock', 0, 3, N'Discogs'),
@@ -6008,13 +6138,14 @@ INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
     (N'Yes', N'Going for the One', N'Symphonic Prog', 0, 2, N'Claude'),
     (N'Yes', N'Relayer', N'Prog Rock', 1, 1, N'Claude'),
     (N'Yes', N'Relayer', N'Symphonic Prog', 0, 2, N'Claude'),
+    (N'Yes', N'The Yes Album', N'Prog Rock', 1, 1, N'Claude'),
+    (N'Yes', N'The Yes Album', N'Symphonic Prog', 0, 2, N'Claude'),
     (N'Yusuf', N'An Other Cup', N'Folk Rock', 1, 1, N'Claude'),
     (N'Yusuf', N'An Other Cup', N'Singer-Songwriter', 0, 2, N'Claude'),
     (N'Yusuf', N'An Other Cup', N'Acoustic', 0, 3, N'Discogs'),
     (N'Yusuf', N'Roadsinger', N'Folk Rock', 1, 1, N'Claude'),
     (N'Yusuf', N'Roadsinger', N'Singer-Songwriter', 0, 2, N'Claude'),
-    (N'Yusuf', N'Roadsinger', N'Acoustic', 0, 3, N'Discogs');
-INSERT INTO #AlbumStyle (Credit, Title, Style, IsMain, Position, Source) VALUES
+    (N'Yusuf', N'Roadsinger', N'Acoustic', 0, 3, N'Discogs'),
     (N'Yusuf', N'Roadsinger', N'Vocal', 0, 4, N'Discogs'),
     (N'Zodiac', N'Music in the Universe', N'Space Rock', 1, 1, N'Claude'),
     (N'Zodiac', N'Music in the Universe', N'Prog Rock', 0, 2, N'Discogs'),
@@ -6085,6 +6216,8 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Area', N'Maledetti', N'Rock', 3),
     (N'Argent', N'Nexus', N'Rock', 1),
     (N'Arzachel', N'Arzachel', N'Rock', 1),
+    (N'Asia', N'Alpha', N'Rock', 1),
+    (N'Asia', N'Asia', N'Rock', 1),
     (N'Atlantis', N'Live', N'Jazz', 1),
     (N'Atlantis', N'Live', N'Rock', 2),
     (N'Atlantis', N'Live', N'Funk / Soul', 3),
@@ -6282,7 +6415,13 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Edgar Froese', N'Aqua', N'Electronic', 1),
     (N'Egg', N'The Civil Surface', N'Rock', 1),
     (N'Egg', N'The Polite Force', N'Rock', 1),
+    (N'Electric Light Orchestra', N'A New World Record', N'Rock', 1),
     (N'Electric Light Orchestra', N'Eldorado', N'Rock', 1),
+    (N'Electric Light Orchestra', N'On the Third Day', N'Rock', 1),
+    (N'Electric Light Orchestra', N'On the Third Day', N'Pop', 2),
+    (N'Electric Light Orchestra', N'Out of the Blue', N'Rock', 1),
+    (N'Electric Light Orchestra', N'Time', N'Rock', 1),
+    (N'Electric Light Orchestra', N'Time', N'Pop', 2),
     (N'Eloy', N'Dawn', N'Rock', 1),
     (N'Eloy', N'Ocean', N'Electronic', 1),
     (N'Eloy', N'Ocean', N'Rock', 2),
@@ -6426,6 +6565,10 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Henry Cow', N'In Praise of Learning', N'Jazz', 1),
     (N'Henry Cow', N'In Praise of Learning', N'Rock', 2),
     (N'Henry Cow', N'Legend', N'Rock', 1),
+    (N'Herbie Hancock', N'Future Shock', N'Electronic', 1),
+    (N'Herbie Hancock', N'Future Shock', N'Hip Hop', 2),
+    (N'Herbie Hancock', N'Future Shock', N'Jazz', 3),
+    (N'Herbie Hancock', N'Future Shock', N'Funk / Soul', 4),
     (N'High Tide', N'Sea Shanties', N'Rock', 1),
     (N'High Tide', N'Sea Shanties', N'Classical', 2),
     (N'Hobo Blues Band', N'Középeurópai Hobo Blues', N'Blues', 1),
@@ -6507,7 +6650,8 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Jethro Tull', N'Minstrel in the Gallery', N'Rock', 1),
     (N'Jethro Tull', N'Original Masters', N'Jazz', 1),
     (N'Jethro Tull', N'Original Masters', N'Rock', 2),
-    (N'Jethro Tull', N'Original Masters', N'Folk, World, & Country', 3),
+    (N'Jethro Tull', N'Original Masters', N'Folk, World, & Country', 3);
+INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Jethro Tull', N'Rock Island', N'Rock', 1),
     (N'Jethro Tull', N'Roots to Branches', N'Rock', 1),
     (N'Jethro Tull', N'RökFlöte', N'Rock', 1),
@@ -6519,8 +6663,7 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Jethro Tull', N'This Was', N'Rock', 1),
     (N'Jethro Tull', N'Too Old to Rock ''n'' Roll: Too Young to Die!', N'Rock', 1),
     (N'Jethro Tull', N'War Child', N'Rock', 1),
-    (N'Joan Baez', N'From Every Stage', N'Rock', 1);
-INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
+    (N'Joan Baez', N'From Every Stage', N'Rock', 1),
     (N'Joan Baez', N'In Concert', N'Folk, World, & Country', 1),
     (N'Joan Baez', N'The Joan Baez Ballad Book', N'Folk, World, & Country', 1),
     (N'Joe Walsh', N'But Seriously, Folks...', N'Rock', 1),
@@ -6646,6 +6789,7 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Masters of Reality', N'Masters of Reality', N'Rock', 1),
     (N'Melanie', N'Stoneground Words', N'Rock', 1),
     (N'Melanie', N'Stoneground Words', N'Folk, World, & Country', 2),
+    (N'Message', N'Synapse', N'Rock', 1),
     (N'Methadone Skies', N'Eclectic Electric', N'Rock', 1),
     (N'Methadone Skies', N'Retrofuture Caveman', N'Rock', 1),
     (N'Metropol Group', N'Vouă', N'Rock', 1),
@@ -6744,6 +6888,8 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Partizan', N'Am cu ce', N'Electronic', 1),
     (N'Partizan', N'Am cu ce', N'Pop', 2),
     (N'Passport', N'Garden of Eden', N'Jazz', 1),
+    (N'Passport', N'Iguaçu', N'Jazz', 1),
+    (N'Passport', N'Iguaçu', N'Latin', 2),
     (N'Patrick Moraz & Syrinx', N'Coexistence', N'Electronic', 1),
     (N'Patrick Moraz & Syrinx', N'Coexistence', N'Rock', 2),
     (N'Patrick Moraz & Syrinx', N'Coexistence', N'Pop', 3),
@@ -6825,6 +6971,9 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Queen', N'A Night at the Opera', N'Rock', 1),
     (N'Queen', N'Innuendo', N'Rock', 1),
     (N'Queen', N'Jazz', N'Rock', 1),
+    (N'Queen', N'News of the World', N'Rock', 1),
+    (N'Queen', N'The Miracle', N'Rock', 1),
+    (N'Queen', N'The Works', N'Rock', 1),
     (N'Quicksand', N'Home Is Where I Belong', N'Rock', 1),
     (N'R.E.M.', N'Up', N'Electronic', 1),
     (N'R.E.M.', N'Up', N'Rock', 2),
@@ -6892,6 +7041,9 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Simon & Garfunkel', N'The Concert in Central Park', N'Rock', 1),
     (N'Simon & Garfunkel', N'The Concert in Central Park', N'Pop', 2),
     (N'Simon & Garfunkel', N'The Concert in Central Park', N'Folk, World, & Country', 3),
+    (N'Simple Minds', N'Street Fighting Years', N'Electronic', 1),
+    (N'Simple Minds', N'Street Fighting Years', N'Rock', 2),
+    (N'Simple Minds', N'Street Fighting Years', N'Pop', 3),
     (N'Slowdive', N'Souvlaki', N'Rock', 1),
     (N'Smak', N'Crna dama', N'Rock', 1),
     (N'Smak', N'Smak', N'Rock', 1),
@@ -6952,7 +7104,14 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Talking Heads', N'Stop Making Sense', N'Funk / Soul', 2),
     (N'Talking Heads', N'Stop Making Sense', N'Stage & Screen', 3),
     (N'Tangerine Dream', N'Stratosfear', N'Electronic', 1),
+    (N'The Alan Parsons Project', N'Eye in the Sky', N'Rock', 1),
     (N'The Alan Parsons Project', N'I Robot', N'Rock', 1),
+    (N'The Alan Parsons Project', N'Pyramid', N'Rock', 1),
+    (N'The Alan Parsons Project', N'Pyramid', N'Pop', 2),
+    (N'The Alan Parsons Project', N'Stereotomy', N'Rock', 1),
+    (N'The Alan Parsons Project', N'Stereotomy', N'Pop', 2),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'Rock', 1),
+    (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'Pop', 2),
     (N'The Beatles', N'Abbey Road', N'Rock', 1),
     (N'The Beatles', N'The Beatles (White Album)', N'Rock', 1),
     (N'The Beatles', N'Yellow Submarine', N'Rock', 1),
@@ -6992,7 +7151,8 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Thin Lizzy', N'Chinatown', N'Rock', 1),
     (N'Thin Lizzy', N'Fighting', N'Rock', 1),
     (N'Thin Lizzy', N'Jailbreak', N'Rock', 1),
-    (N'Thin Lizzy', N'Johnny the Fox', N'Rock', 1),
+    (N'Thin Lizzy', N'Johnny the Fox', N'Rock', 1);
+INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Thin Lizzy', N'Live and Dangerous at Hammersmith 16 Nov 1976', N'Rock', 1),
     (N'Thin Lizzy', N'Nightlife', N'Rock', 1),
     (N'Thin Lizzy', N'Renegade', N'Rock', 1),
@@ -7020,8 +7180,7 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Twink', N'Think Pink', N'Rock', 1),
     (N'Twisted Sister', N'Come Out and Play', N'Rock', 1),
     (N'Twisted Sister', N'Love Is for Suckers', N'Rock', 1),
-    (N'UFO', N'UFO 2: Flying', N'Rock', 1);
-INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
+    (N'UFO', N'UFO 2: Flying', N'Rock', 1),
     (N'Univers Zero', N'Ceux du dehors', N'Rock', 1),
     (N'Univers Zero', N'Phosphorescent Dreams', N'Jazz', 1),
     (N'Univers Zero', N'Phosphorescent Dreams', N'Rock', 2),
@@ -7059,11 +7218,15 @@ INSERT INTO #AlbumGenre (Credit, Title, Genre, Position) VALUES
     (N'Wings', N'London Town', N'Rock', 1),
     (N'Wings', N'Venus and Mars', N'Rock', 1),
     (N'Wishbone Ash', N'Argus', N'Rock', 1),
+    (N'Wishbone Ash', N'Nouveau Calls', N'Rock', 1),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Jazz', 1),
     (N'Wyatt, Atzmon, Stephen', N'...for the ghosts within', N'Folk, World, & Country', 2),
+    (N'Yes', N'90125', N'Rock', 1),
+    (N'Yes', N'Close to the Edge', N'Rock', 1),
     (N'Yes', N'Fragile', N'Rock', 1),
     (N'Yes', N'Going for the One', N'Rock', 1),
     (N'Yes', N'Relayer', N'Rock', 1),
+    (N'Yes', N'The Yes Album', N'Rock', 1),
     (N'Yusuf', N'An Other Cup', N'Rock', 1),
     (N'Yusuf', N'An Other Cup', N'Pop', 2),
     (N'Yusuf', N'An Other Cup', N'Folk, World, & Country', 3),

@@ -342,6 +342,9 @@ def write_styles_json(rows, artists):
     if unmapped:
         print("warning: main styles in no box of style-families.json (put under Other):", ", ".join(unmapped))
         boxes.setdefault("Other", []).extend(unmapped)
+    without = [a + " – " + b for a, b in rows if not styles.get((a, b), {}).get("style")]
+    if without:
+        print("no main style (add the artist to tools/main-styles.json):", "; ".join(without))
     with open(os.path.join(ROOT, "site", "data", "styles.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump({"families": boxes, "parents": {k: v for k, v in sorted(parents.items()) if v}},
                   f, ensure_ascii=False, separators=(",", ":"))
@@ -554,8 +557,9 @@ if __name__ == "__main__":
     write_sort_sql(artists)
     write_countries_sql(artists)
     write_covers(rows)
+    write_json(rows, artists)      # the lookup reads the album list from albums.json ...
     look_up_styles(rows)
-    write_json(rows, artists)
+    write_json(rows, artists)      # ... which then gets the styles just found
     write_styles_json(rows, artists)
     print("%d albums -> sql/002-seed-albums.sql, site/data/albums.json" % len(rows))
     write_styles_sql(rows, artists)

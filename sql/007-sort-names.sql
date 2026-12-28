@@ -1,4 +1,4 @@
--- 007: the SortName of artists (102 are not filed as written).
+-- 007: the SortName of artists (103 are not filed as written).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again. Run the whole file at once.
 
 IF COL_LENGTH(N'dbo.Artists', N'SortName') IS NULL
@@ -107,7 +107,8 @@ INSERT INTO #Sort (Name, SortName) VALUES
     (N'Robert Wyatt', N'Wyatt, Robert'),
     (N'Neil Young', N'Young, Neil'),
     (N'Frank Zappa', N'Zappa, Frank'),
-    (N'Joe Zawinul', N'Zawinul, Joe');
+    (N'Joe Zawinul', N'Zawinul, Joe'),
+    (N'Herbie Hancock', N'Hancock, Herbie');
 
 -- EXEC: the new column can only be used by code that is read after it exists.
 EXEC (N'

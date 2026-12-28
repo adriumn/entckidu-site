@@ -539,6 +539,29 @@
    "Prog Rock"
   ]
  },
+ "Asia|Alpha": {
+  "discogsMaster": 94348,
+  "discogsTitle": "Alpha",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Asia|Asia": {
+  "discogsMaster": 94351,
+  "discogsTitle": "Asia",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Prog Rock",
+   "AOR"
+  ]
+ },
  "Atlantis|Live": {
   "discogsMaster": 47254,
   "discogsTitle": "Live",
@@ -2286,6 +2309,18 @@
    "Prog Rock"
   ]
  },
+ "Electric Light Orchestra|A New World Record": {
+  "discogsMaster": 17470,
+  "discogsTitle": "A New World Record",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Symphonic Rock",
+   "Classic Rock"
+  ]
+ },
  "Electric Light Orchestra|Eldorado": {
   "discogsMaster": 21685,
   "discogsTitle": "Eldorado - A Symphony By The Electric Light Orchestra",
@@ -2294,6 +2329,44 @@
   ],
   "styles": [
    "Symphonic Rock"
+  ]
+ },
+ "Electric Light Orchestra|On the Third Day": {
+  "discogsMaster": 21705,
+  "discogsTitle": "On The Third Day",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Electric Light Orchestra|Out of the Blue": {
+  "discogsMaster": 21680,
+  "discogsTitle": "Out Of The Blue",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock",
+   "Classic Rock",
+   "Pop Rock"
+  ]
+ },
+ "Electric Light Orchestra|Time": {
+  "discogsMaster": 71368,
+  "discogsTitle": "Time",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Synth-pop",
+   "Symphonic Rock",
+   "Pop Rock"
   ]
  },
  "Eloy|Dawn": {
@@ -3453,6 +3526,20 @@
   "styles": [
    "Art Rock",
    "Prog Rock"
+  ]
+ },
+ "Herbie Hancock|Future Shock": {
+  "discogsMaster": 19473,
+  "discogsTitle": "Future Shock",
+  "genres": [
+   "Electronic",
+   "Hip Hop",
+   "Jazz",
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Electro",
+   "Funk"
   ]
  },
  "High Tide|Sea Shanties": {
@@ -5440,6 +5527,16 @@
   "notFoundIn": "discogs_20261201_masters.xml.gz",
   "styles": []
  },
+ "Message|Synapse": {
+  "discogsMaster": 693592,
+  "discogsTitle": "Synapse",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock"
+  ]
+ },
  "Methadone Skies|Eclectic Electric": {
   "discogsMaster": 824400,
   "discogsTitle": "Eclectic Electric",
@@ -6403,6 +6500,19 @@
    "Jazz-Funk"
   ]
  },
+ "Passport|Iguaçu": {
+  "discogsMaster": 60283,
+  "discogsTitle": "Iguaçu",
+  "genres": [
+   "Jazz",
+   "Latin"
+  ],
+  "styles": [
+   "Latin",
+   "Jazz-Funk",
+   "Latin Jazz"
+  ]
+ },
  "Patrick Moraz & Syrinx|Coexistence": {
   "discogsMaster": 203717,
   "discogsTitle": "Coexistence",
@@ -7078,6 +7188,39 @@
   "notFoundIn": "discogs_20261201_masters.xml.gz",
   "styles": []
  },
+ "Queen|News of the World": {
+  "discogsMaster": 6414,
+  "discogsTitle": "News Of The World",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Pop Rock"
+  ]
+ },
+ "Queen|The Miracle": {
+  "discogsMaster": 18755,
+  "discogsTitle": "The Miracle",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Classic Rock"
+  ]
+ },
+ "Queen|The Works": {
+  "discogsMaster": 15357,
+  "discogsTitle": "The Works",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Pop Rock"
+  ]
+ },
  "Quest for Sanity|After Laughter": {
   "discogsMaster": null,
   "genres": [],
@@ -7705,6 +7848,20 @@
    "Soft Rock"
   ]
  },
+ "Simple Minds|Street Fighting Years": {
+  "discogsMaster": 58937,
+  "discogsTitle": "Street Fighting Years",
+  "genres": [
+   "Electronic",
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Soft Rock",
+   "Arena Rock"
+  ]
+ },
  "Slowdive|Souvlaki": {
   "discogsMaster": 9478,
   "discogsTitle": "Souvlaki",
@@ -8301,6 +8458,18 @@
    "Ambient"
   ]
  },
+ "The Alan Parsons Project|Eye in the Sky": {
+  "discogsMaster": 4424,
+  "discogsTitle": "Eye In The Sky",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Soft Rock",
+   "Pop Rock",
+   "Classic Rock"
+  ]
+ },
  "The Alan Parsons Project|I Robot": {
   "discogsMaster": 4338,
   "discogsTitle": "I Robot",
@@ -8311,6 +8480,45 @@
    "Symphonic Rock",
    "Prog Rock",
    "Pop Rock"
+  ]
+ },
+ "The Alan Parsons Project|Pyramid": {
+  "discogsMaster": 4398,
+  "discogsTitle": "Pyramid",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Symphonic Rock",
+   "Prog Rock",
+   "Pop Rock",
+   "Art Rock"
+  ]
+ },
+ "The Alan Parsons Project|Stereotomy": {
+  "discogsMaster": 92211,
+  "discogsTitle": "Stereotomy",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Art Rock",
+   "Pop Rock"
+  ]
+ },
+ "The Alan Parsons Project|The Turn of a Friendly Card": {
+  "discogsMaster": 4495,
+  "discogsTitle": "The Turn Of A Friendly Card",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "AOR",
+   "Soft Rock"
   ]
  },
  "The Beatles|Abbey Road": {
@@ -9274,6 +9482,16 @@
    "Folk Rock"
   ]
  },
+ "Wishbone Ash|Nouveau Calls": {
+  "discogsMaster": 64325,
+  "discogsTitle": "Nouveau Calls",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
  "Wyatt, Atzmon, Stephen|...for the ghosts within": {
   "discogsMaster": 284627,
   "discogsTitle": "'..........For The Ghosts Within'",
@@ -9285,6 +9503,28 @@
    "Smooth Jazz",
    "Neofolk",
    "Pop Rock"
+  ]
+ },
+ "Yes|90125": {
+  "discogsMaster": 35745,
+  "discogsTitle": "90125",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Yes|Close to the Edge": {
+  "discogsMaster": 35006,
+  "discogsTitle": "Close To The Edge",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Art Rock",
+   "Symphonic Rock"
   ]
  },
  "Yes|Fragile": {
@@ -9311,6 +9551,16 @@
  "Yes|Relayer": {
   "discogsMaster": 35126,
   "discogsTitle": "Relayer",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Yes|The Yes Album": {
+  "discogsMaster": 34991,
+  "discogsTitle": "The Yes Album",
   "genres": [
    "Rock"
   ],

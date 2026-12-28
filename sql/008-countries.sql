@@ -1,4 +1,4 @@
--- 008: countries of origin of artists (28 countries, 402 links).
+-- 008: countries of origin of artists (28 countries, 406 links).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again: the links are rebuilt.
 -- Run the whole file at once.
 
@@ -80,6 +80,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Area', 'IT', 1),
     (N'Argent', 'GB', 1),
     (N'Arzachel', 'GB', 1),
+    (N'Asia', 'GB', 1),
     (N'Atlantis', 'DE', 1),
     (N'Atoll', 'FR', 1),
     (N'Audience', 'GB', 1),
@@ -204,6 +205,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Hawkwind', 'GB', 1),
     (N'Hen Ogledd', 'GB', 1),
     (N'Henry Cow', 'GB', 1),
+    (N'Herbie Hancock', 'US', 1),
     (N'High Tide', 'GB', 1),
     (N'Hobo Blues Band', 'HU', 1),
     (N'Holger Czukay', 'DE', 1),
@@ -285,6 +287,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Matching Mole', 'GB', 1),
     (N'Melanie', 'US', 1),
     (N'Mere', 'RO', 1),
+    (N'Message', 'DE', 1),
     (N'Methadone Skies', 'RO', 1),
     (N'Metropol Group', 'RO', 1),
     (N'Michael Rother', 'DE', 1),
@@ -382,6 +385,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Sfinx', 'RO', 1),
     (N'Shadowfax', 'US', 1),
     (N'Simon & Garfunkel', 'US', 1),
+    (N'Simple Minds', 'GB', 1),
     (N'Slowdive', 'GB', 1),
     (N'Smak', 'RS', 1),
     (N'Soft Heap', 'GB', 1),
