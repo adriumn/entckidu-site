@@ -1,0 +1,12 @@
+{
+ "Prog Rock": ["Prog Rock", "Symphonic Rock"],
+ "Hard & Metal": ["Hard Rock", "Heavy Metal", "Stoner Rock", "Glam"],
+ "Folk": ["Folk Rock", "Folk", "Country", "Tango", "Flamenco"],
+ "Jazz": ["Fusion", "Jazz-Rock", "Contemporary Jazz", "Latin Jazz", "Jazz-Funk", "Jazz"],
+ "Pop": ["Pop Rock", "Synth-pop", "Chanson", "Cabaret", "Soft Rock"],
+ "Art & Wave": ["Art Rock", "New Wave", "Alternative Rock", "Goth Rock", "Shoegaze", "Punk"],
+ "Blues": ["Blues Rock", "Southern Rock"],
+ "Kraut": ["Krautrock"],
+ "Psych": ["Psychedelic Rock", "Space Rock"],
+ "Other": ["Experimental", "Avantgarde", "Ambient", "Soul", "Downtempo", "Darkwave"]
+}

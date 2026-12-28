@@ -12,6 +12,9 @@ IF OBJECT_ID(N'dbo.Styles', N'U') IS NULL
         ParentId  INT               NULL CONSTRAINT FK_Styles_Parent REFERENCES dbo.Styles (Id)
     );
 
+IF COL_LENGTH(N'dbo.Styles', N'Family') IS NULL
+    ALTER TABLE dbo.Styles ADD Family NVARCHAR(50) NULL;
+
 IF OBJECT_ID(N'dbo.Genres', N'U') IS NULL
     CREATE TABLE dbo.Genres (
         Id    INT IDENTITY(1,1) NOT NULL CONSTRAINT PK_Genres PRIMARY KEY,
@@ -51,6 +54,47 @@ CREATE TABLE #ArtistStyle (Artist NVARCHAR(200), Style NVARCHAR(100), IsMain BIT
 CREATE TABLE #AlbumStyle (Credit NVARCHAR(200), Title NVARCHAR(300), Style NVARCHAR(100), IsMain BIT, Position INT, Source NVARCHAR(20));
 CREATE TABLE #AlbumGenre (Credit NVARCHAR(200), Title NVARCHAR(300), Genre NVARCHAR(100), Position INT);
 
+CREATE TABLE #Family (Style NVARCHAR(100), Family NVARCHAR(50));
+INSERT INTO #Family (Style, Family) VALUES
+    (N'Prog Rock', N'Prog Rock'),
+    (N'Symphonic Rock', N'Prog Rock'),
+    (N'Hard Rock', N'Hard & Metal'),
+    (N'Heavy Metal', N'Hard & Metal'),
+    (N'Stoner Rock', N'Hard & Metal'),
+    (N'Glam', N'Hard & Metal'),
+    (N'Folk Rock', N'Folk'),
+    (N'Folk', N'Folk'),
+    (N'Country', N'Folk'),
+    (N'Tango', N'Folk'),
+    (N'Flamenco', N'Folk'),
+    (N'Fusion', N'Jazz'),
+    (N'Jazz-Rock', N'Jazz'),
+    (N'Contemporary Jazz', N'Jazz'),
+    (N'Latin Jazz', N'Jazz'),
+    (N'Jazz-Funk', N'Jazz'),
+    (N'Jazz', N'Jazz'),
+    (N'Pop Rock', N'Pop'),
+    (N'Synth-pop', N'Pop'),
+    (N'Chanson', N'Pop'),
+    (N'Cabaret', N'Pop'),
+    (N'Soft Rock', N'Pop'),
+    (N'Art Rock', N'Art & Wave'),
+    (N'New Wave', N'Art & Wave'),
+    (N'Alternative Rock', N'Art & Wave'),
+    (N'Goth Rock', N'Art & Wave'),
+    (N'Shoegaze', N'Art & Wave'),
+    (N'Punk', N'Art & Wave'),
+    (N'Blues Rock', N'Blues'),
+    (N'Southern Rock', N'Blues'),
+    (N'Krautrock', N'Kraut'),
+    (N'Psychedelic Rock', N'Psych'),
+    (N'Space Rock', N'Psych'),
+    (N'Experimental', N'Other'),
+    (N'Avantgarde', N'Other'),
+    (N'Ambient', N'Other'),
+    (N'Soul', N'Other'),
+    (N'Downtempo', N'Other'),
+    (N'Darkwave', N'Other');
 INSERT INTO #Style (Name, Parent) VALUES
     (N'AOR', NULL),
     (N'Abstract', NULL),
@@ -4622,6 +4666,9 @@ FROM dbo.Styles x
 JOIN #Style s ON s.Name = x.Name
 LEFT JOIN dbo.Styles p ON p.Name = s.Parent;
 
+-- EXEC: the new column can only be used by code that is read after it exists.
+EXEC (N'UPDATE x SET Family = f.Family FROM dbo.Styles x LEFT JOIN #Family f ON f.Style = x.Name;');
+
 INSERT INTO dbo.Genres (Name)
 SELECT DISTINCT g.Genre FROM #AlbumGenre g
 WHERE NOT EXISTS (SELECT 1 FROM dbo.Genres x WHERE x.Name = g.Genre);
@@ -4648,6 +4695,7 @@ FROM #AlbumGenre l
 JOIN dbo.Albums al ON al.Artist = l.Credit AND al.Album = l.Title
 JOIN dbo.Genres g  ON g.Name = l.Genre;
 
+DROP TABLE #Family;
 DROP TABLE #Style;
 DROP TABLE #ArtistStyle;
 DROP TABLE #AlbumStyle;

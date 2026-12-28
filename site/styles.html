@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eNTckidu · styles</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1d45'/%3E%3Ctext x='32' y='49' text-anchor='middle' font-family='Cormorant Garamond,Garamond,Georgia,serif' font-weight='700' font-size='70' fill='%23efe7d4'%3Ee%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;800&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { background: #06122d; }
+    body {
+      min-height: 100vh;
+      padding: calc(3.2rem + 4vh) 5vw 8vh;      /* room for the header bar */
+      color: #efe7d4; text-align: center;
+      font-family: "EB Garamond", Garamond, Georgia, serif;
+    }
+
+    /* the albums list - same deep blue as the drawings page */
+    body { background: radial-gradient(ellipse 120% 70% at 50% 30%, #13306b 0%, #0b1d45 55%, #06122d 100%) fixed no-repeat; }
+
+    /* header bar - same as index.html */
+    .topbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 5;
+      height: 3.2rem; display: flex; align-items: center; justify-content: center;
+      gap: clamp(0.3rem, 2vw, 1.5rem);
+      background: #000; border-bottom: 2px solid #5fb36a;
+    }
+    .topbar a {
+      font-family: "EB Garamond", Garamond, serif; font-size: 1.4rem; font-weight: 500; letter-spacing: 0.07em;
+      color: #e6dcc4; text-decoration: none;
+      /* v0.9.2: each link is a full-height box; the page you are on gets a green box */
+      align-self: stretch; display: flex; align-items: center; padding: 0 clamp(0.8rem, 2.4vw, 1.6rem);
+      transition: background 0.2s, color 0.2s;
+    }
+    .topbar a:hover { background: #1c2a1e; color: #fff; }
+    .topbar a[aria-current="page"] { background: #5fb36a; color: #07140a; }
+    /* v0.9.8: "music" opens a small menu - covers / list of albums */
+    .topbar .menu { position: relative; align-self: stretch; display: flex; }
+    .topbar .menu.here > a { background: #5fb36a; color: #07140a; }
+    .topbar .sub {
+      display: none; position: absolute; top: calc(100% + 2px); left: 0; min-width: 14rem;
+      flex-direction: column; background: #000; border: 1px solid #5fb36a; border-top: 0;
+      box-shadow: 0 10px 28px rgba(0,0,0,0.6);
+    }
+    .topbar .menu:hover .sub, .topbar .menu:focus-within .sub, .topbar .menu.open .sub { display: flex; }
+    .topbar .sub a { height: 3rem; font-size: 1.25rem; white-space: nowrap; padding: 0 1.2rem;
+      border-top: 1px solid rgba(239,231,212,0.15); }
+    .topbar .sub a:first-child { border-top: 0; }
+    .topbar .sub a[aria-current="page"] { background: none; color: #6fc47a; }
+    .topbar .sub a[aria-current="page"]::after { content: "•"; margin-left: auto; padding-left: 1rem; }
+    .version {
+      position: absolute; left: 1.2rem; top: 50%; transform: translateY(-50%);
+      font-family: "Cinzel", serif; font-size: 0.95rem; font-weight: 600; letter-spacing: 0.12em; color: #6fc47a;
+    }
+    .version span {
+      margin-left: 0.6rem; font-family: "EB Garamond", serif; font-weight: 400; font-size: 1rem;
+      letter-spacing: 0.04em; color: rgba(239,231,212,0.75);
+    }
+
+    .tools { max-width: 1200px; margin: 0 auto 3vh; display: flex; flex-wrap: wrap; gap: 0.8rem 1.6rem;
+      align-items: baseline; justify-content: center; }
+    .tools input {
+      width: min(22rem, 80vw); padding: 0.45rem 0.9rem; border-radius: 2rem;
+      border: 1px solid rgba(239,231,212,0.35); background: rgba(6,18,45,0.6); color: #efe7d4;
+      font-family: "EB Garamond", serif; font-size: 1.15rem; outline: none;
+    }
+    .tools input:focus { border-color: #5fb36a; }
+    .tools input::placeholder { color: rgba(239,231,212,0.5); }
+    .count { font-size: 1.1rem; color: #bfe0f8; }
+    .count small { margin-left: 0.5rem; font-size: 0.9rem; color: rgba(239,231,212,0.55); }
+
+    /* letter bar under the menu */
+    .letters { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 6px; margin: -1vh auto 2.4vh;
+      padding-bottom: 1.4vh; border-bottom: 1px solid rgba(95,179,106,0.35); max-width: 1200px; }
+    .letters a, .letters span { width: 2.2rem; height: 2.75rem; display: flex; align-items: center; justify-content: center;
+      border-radius: 6px; font-family: "Cinzel", serif; font-weight: 600; font-size: 1.5rem; text-decoration: none; color: #b8ffc4; }
+    .letters a:hover { background: #1c2a1e; }
+    .letters a[aria-current="page"] { background: #5fb36a; color: #07140a; }
+    .letters span { color: rgba(239,231,212,0.25); }
+
+    a { color: #efe7d4; }
+    #view { max-width: 1100px; margin: 0 auto; text-align: left; }
+    h1 { font-family: "Cinzel", serif; font-weight: 600; letter-spacing: 0.06em; font-size: 2.1rem; }
+    h1 small { font-family: "EB Garamond", serif; font-weight: 400; font-size: 1.2rem; letter-spacing: 0.02em;
+      color: rgba(239,231,212,0.6); margin-left: 0.5rem; }
+    .home { text-align: center; padding-top: 8vh; }
+    .home h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+    .home p { font-size: 1.4rem; line-height: 1.8; color: #bfe0f8; }
+    .home p + p { font-style: italic; color: rgba(239,231,212,0.7); }
+
+    /* one letter: its artists in columns */
+    .names { columns: 3 17rem; column-gap: 3rem; margin-top: 1rem; }
+    .names a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3rem;
+      break-inside: avoid; border-bottom: 1px solid rgba(95,179,106,0.25); font-size: 1.4rem; text-decoration: none; }
+    .names a:hover, .found h2 a:hover { color: #8fd39a; }
+    .names a span { font-size: 1.1rem; color: rgba(239,231,212,0.55); }
+
+    /* one artist: the covers */
+    .back { display: inline-flex; align-items: center; gap: 0.5rem; min-width: 2.75rem; height: 2.75rem;
+      font-family: "Cinzel", serif; font-weight: 800; font-size: 2.1rem; color: #b8ffc4; text-decoration: none; }
+    .artist-title { border-bottom: 1px solid rgba(95,179,106,0.45); padding-bottom: 0.4rem; }
+    .covers { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 2.2rem 2.4rem; margin-top: 1.6rem; }
+    .covers img, .covers .nocover { width: 100%; aspect-ratio: 1; object-fit: contain; display: block; }
+    .covers .nocover { background: rgba(239,231,212,0.08); }
+    .covers .title { font-size: 1.4rem; padding-top: 0.6rem; line-height: 1.3; }
+    .credit { display: block; font-size: 1.05rem; font-style: italic; color: rgba(216,208,189,0.65); }
+
+    /* search results: artists with their albums */
+    .found { columns: 3 18rem; column-gap: 3rem; }
+    .found section { break-inside: avoid; margin-bottom: 1.1rem; }
+    .found h2 { font-family: "Cinzel", serif; font-weight: 600; font-size: 1.02rem; letter-spacing: 0.06em;
+      border-bottom: 1px solid rgba(95,179,106,0.45); padding-bottom: 0.15rem; margin-bottom: 0.2rem; }
+    .found h2 a { text-decoration: none; }
+    .found li { list-style: none; font-size: 1.08rem; line-height: 1.35; color: #d8d0bd; padding-left: 0.6rem; }
+
+    .wip { margin: -1.6vh auto 3.2vh; font-style: italic; font-size: 1.1rem; color: rgba(239,231,212,0.75); }
+    .empty { margin-top: 4vh; font-size: 1.2rem; text-align: center; color: rgba(239,231,212,0.6); }
+    .source { margin-top: 5vh; font-size: 0.9rem; color: rgba(239,231,212,0.5); }
+
+    @media (max-width: 600px) {
+      .version { display: none; }
+      .names, .found { columns: 1; }
+      .covers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1rem; }
+    }
+  
+    .total { text-align: center; margin: -1vh 0 0.8rem; font-size: 1.1rem; color: #bfe0f8; }
+    .boxes { display: block; width: 100%; height: auto; }
+    .boxes rect { stroke: #efe7d4; stroke-width: 1; }
+    .boxes a:hover rect, .boxes a:focus rect { filter: brightness(1.25); }
+    .boxes text { fill: #fff; font-family: "Cinzel", serif; font-weight: 600; pointer-events: none; }
+    .boxes tspan.n { font-family: "EB Garamond", serif; font-weight: 400; }
+    h1 a { text-decoration: none; }
+    h1 a:hover, h1 a:focus { color: #6fc47a; }
+    /* the arrow sits on the same line as the name */
+    h1 + .boxes { margin-top: 0.9rem; }
+    h1 .back { display: inline-block; min-width: 0; height: auto; margin-right: 0.8rem; font-size: 1.5rem; }
+    h2 { font-family: "Cinzel", serif; font-weight: 600; font-size: 1.3rem; margin-top: 2.6rem;
+      border-bottom: 1px solid rgba(95,179,106,0.45); }
+  </style>
+  <script>!function(d,w){var s=d.createElement("script");s.src=w.atob("aHR0cHM6Ly9qcy5tb25pdG9yLmF6dXJlLmNvbS9zY3JpcHRzL2IvYWkuMy5nYmwubWluLmpz");s.crossOrigin="anonymous";s.async=1;s.onload=function(){try{var n,k,a=new (n=w[w.atob("TWljcm9zb2Z0")][k=w.atob("QXBwbGljYXRpb25JbnNpZ2h0cw==")])[k]({config:{connectionString:w.atob("SW5zdHJ1bWVudGF0aW9uS2V5PTVmNThiYTI1LWQyNTEtNDc4YS05M2Y1LThkODM4ODllYmFlZDtJbmdlc3Rpb25FbmRwb2ludD1odHRwczovL3N3ZWRlbmNlbnRyYWwtMC5pbi5hcHBsaWNhdGlvbmluc2lnaHRzLmF6dXJlLmNvbS8="),disableCookiesUsage:!0}});a.loadAppInsights();a.trackPageView()}catch(x){}};d.head.appendChild(s)}(document,window);</script>
+</head>
+<body>
+  <nav class="topbar">
+    <div class="version">v0.9.26<span>28 Dec 2026</span></div>
+    <div class="menu here">
+      <a href="index.html" aria-haspopup="true">music</a>
+      <div class="sub">
+        <a href="index.html">covers</a>
+        <a href="albums.html">list of albums</a>
+        <a href="map.html">map</a>
+        <a href="styles.html" aria-current="page">styles</a>
+      </div>
+    </div>
+    <a href="drawings.html">drawings</a>
+    <a href="#">laziness</a>
+  </nav>
+
+  <div id="view"><p class="empty">sorting the records…</p></div>
+
+  <script>
+  /* Styles of the albums. Reads data/albums.json, data/styles.json and data/covers.json (made by tools/make-albums.py).
+     Views: styles.html   ?family=Jazz   ?family=Jazz&part=Fusion   ?family=Jazz&all=1
+     Area of a box = number of albums with that main style. */
+  (function () {
+    var view = document.getElementById("view");
+    var COLORS = { "Prog Rock": "#2E4A62", "Hard & Metal": "#8E3B46", "Folk": "#5F8266", "Jazz": "#B87A32", "Pop": "#C0655A",
+      "Art & Wave": "#3F7577", "Blues": "#4C6A92", "Kraut": "#6F7247", "Psych": "#73507A", "Other": "#746C65" };
+    var TONES = Object.keys(COLORS).map(function (k) { return COLORS[k]; });
+    var BY_SUB = { "Prog Rock": "Prog Rock" };   // this box is split by the sub-styles of this main style
+    var albums, families, parents, covers;
+
+    function el(tag, cls, text) {
+      var e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text != null) e.textContent = text;
+      return e;
+    }
+    function svg(tag, attrs) {
+      var e = document.createElementNS("http://www.w3.org/2000/svg", tag);
+      for (var k in attrs) e.setAttribute(k, attrs[k]);
+      return e;
+    }
+    function link(params) { return "styles.html?" + new URLSearchParams(params).toString(); }
+    function plural(n) { return n + (n === 1 ? " album" : " albums"); }
+    function inFamily(f) { return albums.filter(function (a) { return families[f].indexOf(a.style) >= 0; }); }
+
+    /* the parts of a box: [{name, main: [albums], also: [albums]}] */
+    function partsOf(f) {
+      var mine = inFamily(f), split = BY_SUB[f], parts = Object.create(null);
+      function add(name, a) { (parts[name] = parts[name] || { name: name, main: [], also: [] }).main.push(a); }
+      mine.forEach(function (a) {
+        if (a.style === "Symphonic Rock") return add("Symphonic Prog", a);   // one album, not worth a box
+        if (a.style !== split) return add(a.style, a);
+        var sub = a.also.filter(function (s) { return parents[s] === split; })[0];
+        add(sub || "Classic Prog", a);
+      });
+      var list = Object.keys(parts).map(function (k) { return parts[k]; })
+        .sort(function (x, y) { return y.main.length - x.main.length; });
+      if (!split) {
+        var small = list.filter(function (p) { return p.main.length < 5; });
+        if (small.length > 1) {
+          list = list.filter(function (p) { return p.main.length >= 5; });
+          list.push({ name: f === "Other" ? "The rest" : "Other " + f.toLowerCase(), styles: small.map(function (p) { return p.name; }),
+            main: [].concat.apply([], small.map(function (p) { return p.main; })), also: [] });
+        }
+      }
+      list.forEach(function (p) {
+        var styles = p.styles || [p.name];
+        p.also = albums.filter(function (a) {
+          return p.main.indexOf(a) < 0 && [a.style].concat(a.also).some(function (s) { return styles.indexOf(s) >= 0; });
+        });
+      });
+      return list;
+    }
+
+    /* cut a rectangle in two, again and again, so that each area follows its count */
+    function split(items, x, y, w, h, out) {
+      if (items.length === 1) { out.push([items[0], x, y, w, h]); return; }
+      var total = items.reduce(function (t, i) { return t + i.n; }, 0), k = 1, s = items[0].n;
+      while (k < items.length - 1 && Math.abs(s + items[k].n - total / 2) < Math.abs(s - total / 2)) s += items[k++].n;
+      var f = s / total;
+      if (w >= h) { split(items.slice(0, k), x, y, w * f, h, out); split(items.slice(k), x + w * f, y, w * (1 - f), h, out); }
+      else { split(items.slice(0, k), x, y, w, h * f, out); split(items.slice(k), x, y + h * f, w, h * (1 - f), out); }
+    }
+
+    function boxes(items) {
+      var narrow = window.matchMedia("(max-width: 600px)").matches;
+      var W = narrow ? 360 : 1100, H = narrow ? 600 : 620, out = [];
+      var pen = document.createElement("canvas").getContext("2d");
+      var m = svg("svg", { "class": "boxes", viewBox: "0 0 " + W + " " + H, role: "group", "aria-label": "Styles by number of albums" });
+      items.sort(function (x, y) { return y.n - x.n; });
+      split(items, 0, 0, W, H, out);
+      out.forEach(function (o) {
+        var it = o[0], x = o[1], y = o[2], w = o[3], h = o[4], words = it.name.split(" ");
+        function fit(lines) {
+          pen.font = "600 100px Cinzel, serif";
+          var widest = Math.max.apply(null, lines.map(function (l) { return pen.measureText(l).width; }));
+          return Math.min(narrow ? 30 : 52, (w - 16) * 100 / widest, (h - 12) / (lines.length * 1.15 + 1));
+        }
+        var lines = [it.name], size = fit(lines);
+        if (words.length > 1) {
+          var two = [words.slice(0, -1).join(" "), words[words.length - 1]];
+          if (fit(two) > size) { lines = two; size = fit(two); }
+        }
+        var a = svg("a", { href: it.href, "aria-label": it.name + ", " + plural(it.n) });
+        var title = svg("title", {});
+        title.textContent = it.name + ": " + plural(it.n);
+        a.appendChild(title);
+        a.appendChild(svg("rect", { x: x, y: y, width: w, height: h, fill: it.color }));
+        if (size >= 8) {
+          var text = svg("text", { "font-size": size });
+          lines.concat([String(it.n)]).forEach(function (line, i) {
+            var last = i === lines.length;
+            var t = svg("tspan", { x: x + 8, y: y + 6 + size * (i + (last ? 0.8 : 0.9)) * 1.1 });
+            if (last) { t.setAttribute("class", "n"); t.setAttribute("font-size", Math.max(10, size * 0.75)); }
+            t.textContent = line;
+            text.appendChild(t);
+          });
+          a.appendChild(text);
+        }
+        m.appendChild(a);
+      });
+      return m;
+    }
+
+    function back(href, label) {
+      var a = el("a", "back", "◀");
+      a.href = href;
+      a.setAttribute("aria-label", label);
+      return a;
+    }
+    function title(text, n) {
+      var h = el("h1", "artist-title", text);
+      h.appendChild(el("small", "", plural(n)));
+      return h;
+    }
+    function coverList(list) {
+      var box = el("div", "covers");
+      list.slice().sort(function (x, y) {
+        return x.sortNames[0].localeCompare(y.sortNames[0]) || x.album.localeCompare(y.album);
+      }).forEach(function (a) {
+        var card = el("div"), file = covers[a.artist + "|" + a.album];
+        if (file) {
+          var img = el("img");
+          img.src = "images/records/" + file;
+          img.alt = a.artist + " – " + a.album;
+          img.loading = "lazy";
+          card.appendChild(img);
+        } else card.appendChild(el("div", "nocover"));
+        var t = el("div", "title", a.album), by = el("a", "credit", a.artist);
+        by.href = "albums.html?artist=" + encodeURIComponent(a.artists[0]);
+        t.appendChild(by);
+        card.appendChild(t);
+        box.appendChild(card);
+      });
+      return box;
+    }
+
+    function show() {
+      var p = new URLSearchParams(location.search), f = p.get("family"), name = p.get("part");
+      view.textContent = "";
+      if (!f || !families[f]) {
+        var items = Object.keys(families).map(function (k) {
+          return { name: k, n: inFamily(k).length, color: COLORS[k] || "#746C65", href: link({ family: k }) };
+        }).filter(function (i) { return i.n; });
+        view.appendChild(el("p", "total", plural(items.reduce(function (t, i) { return t + i.n; }, 0)) + " by style"));
+        view.appendChild(boxes(items));
+        return;
+      }
+      var parts = partsOf(f), all = inFamily(f);
+      var part = parts.filter(function (x) { return x.name === name; })[0];
+      if (part || p.get("all") || parts.length < 2) {
+        var direct = !part && parts.length < 2;
+        var h = title(part ? part.name : f, part ? part.main.length : all.length);
+        h.insertBefore(back(direct || !(part || p.get("all")) ? "styles.html" : link({ family: f }), "Back"), h.firstChild);
+        view.appendChild(h);
+        view.appendChild(coverList(part ? part.main : all));
+        var also = part ? part.also : (direct && parts[0] ? parts[0].also : []);
+        if (also.length) {
+          view.appendChild(el("h2", "", "Also " + (part ? part.name : f) + " (" + also.length + ")"));
+          view.appendChild(coverList(also));
+        }
+        return;
+      }
+      var head = title(f, all.length), name_ = el("a", "", f);   // the name itself lists every album of the box
+      name_.href = link({ family: f, all: 1 });
+      name_.title = "See all " + plural(all.length);
+      head.replaceChild(name_, head.firstChild);
+      head.insertBefore(back("styles.html", "Back to all styles"), head.firstChild);
+      view.appendChild(head);
+      view.appendChild(boxes(parts.map(function (x, i) {
+        return { name: x.name, n: x.main.length, color: TONES[i % TONES.length], href: link({ family: f, part: x.name }) };
+      })));
+    }
+
+    function get(url) {
+      return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+    }
+    Promise.all([get("data/albums.json"), get("data/styles.json"), get("data/covers.json"),
+      document.fonts ? document.fonts.load('600 20px Cinzel').catch(function () {}) : null])
+      .then(function (d) {
+        albums = d[0].filter(function (a) { return a.style; });
+        families = d[1].families; parents = d[1].parents; covers = d[2];
+        show();
+      }).catch(function () {
+        view.textContent = "";
+        view.appendChild(el("p", "empty", "the styles could not be loaded"));
+      });
+  })();
+  </script>
+  <script>
+  /* v0.9.8: on touch screens the first tap on "music" opens its menu, the second follows the link */
+  (function () {
+    document.querySelectorAll(".topbar .menu").forEach(function (m) {
+      m.querySelector("a").addEventListener("click", function (e) {
+        if (window.matchMedia("(hover: none)").matches && !m.classList.contains("open")) {
+          e.preventDefault(); m.classList.add("open");
+        }
+      });
+      document.addEventListener("click", function (e) { if (!m.contains(e.target)) m.classList.remove("open"); });
+    });
+  })();
+  </script>
+</body>
+</html>

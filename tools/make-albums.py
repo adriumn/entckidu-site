@@ -316,6 +316,36 @@ def styles_for(rows, artists):
         parents.setdefault(name, None)
     return parents, artist_links, album_links, genre_links
 
+def families():
+    """The entry boxes of the styles page: {box: [main styles in it]}."""
+    with open(os.path.join(ROOT, "tools", "style-families.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+def album_styles(rows, artists):
+    """Per album (credit, title): main style, the other styles; and the parents of all styles."""
+    parents, _, album_links, _ = styles_for(rows, artists)
+    out = {}
+    for credit, title, name, is_main, _, _ in album_links:
+        entry = out.setdefault((credit, title), {"style": None, "also": []})
+        if is_main:
+            entry["style"] = name
+        else:
+            entry["also"].append(name)
+    return out, parents
+
+def write_styles_json(rows, artists):
+    """site/data/styles.json: the entry boxes and which style is under which."""
+    styles, parents = album_styles(rows, artists)
+    boxes = families()
+    mapped = {s for names in boxes.values() for s in names}
+    unmapped = sorted({v["style"] for v in styles.values() if v["style"]} - mapped)
+    if unmapped:
+        print("warning: main styles in no box of style-families.json (put under Other):", ", ".join(unmapped))
+        boxes.setdefault("Other", []).extend(unmapped)
+    with open(os.path.join(ROOT, "site", "data", "styles.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump({"families": boxes, "parents": {k: v for k, v in sorted(parents.items()) if v}},
+                  f, ensure_ascii=False, separators=(",", ":"))
+
 def write_styles_sql(rows, artists):
     q = lambda t: "NULL" if t is None else "N'" + t.replace("'", "''") + "'"
     value = lambda v: str(v) if isinstance(v, int) else q(v)
@@ -337,6 +367,9 @@ def write_styles_sql(rows, artists):
         "CREATE TABLE #ArtistStyle (Artist NVARCHAR(200), Style NVARCHAR(100), IsMain BIT, Position INT, Source NVARCHAR(20));",
         "CREATE TABLE #AlbumStyle (Credit NVARCHAR(200), Title NVARCHAR(300), Style NVARCHAR(100), IsMain BIT, Position INT, Source NVARCHAR(20));",
         "CREATE TABLE #AlbumGenre (Credit NVARCHAR(200), Title NVARCHAR(300), Genre NVARCHAR(100), Position INT);", ""]
+    boxes = families()
+    lines.append("CREATE TABLE #Family (Style NVARCHAR(100), Family NVARCHAR(50));")
+    lines += insert("#Family", "Style, Family", [(s, box) for box, names in boxes.items() for s in names if s in parents])
     lines += insert("#Style", "Name, Parent", sorted(parents.items()))
     lines += insert("#ArtistStyle", "Artist, Style, IsMain, Position, Source", artist_links)
     lines += insert("#AlbumStyle", "Credit, Title, Style, IsMain, Position, Source", album_links)
@@ -354,6 +387,9 @@ STYLE_TABLES = """IF OBJECT_ID(N'dbo.Styles', N'U') IS NULL
         Name      NVARCHAR(100)     NOT NULL CONSTRAINT UQ_Styles_Name UNIQUE,
         ParentId  INT               NULL CONSTRAINT FK_Styles_Parent REFERENCES dbo.Styles (Id)
     );
+
+IF COL_LENGTH(N'dbo.Styles', N'Family') IS NULL
+    ALTER TABLE dbo.Styles ADD Family NVARCHAR(50) NULL;
 
 IF OBJECT_ID(N'dbo.Genres', N'U') IS NULL
     CREATE TABLE dbo.Genres (
@@ -400,6 +436,9 @@ FROM dbo.Styles x
 JOIN #Style s ON s.Name = x.Name
 LEFT JOIN dbo.Styles p ON p.Name = s.Parent;
 
+-- EXEC: the new column can only be used by code that is read after it exists.
+EXEC (N'UPDATE x SET Family = f.Family FROM dbo.Styles x LEFT JOIN #Family f ON f.Style = x.Name;');
+
 INSERT INTO dbo.Genres (Name)
 SELECT DISTINCT g.Genre FROM #AlbumGenre g
 WHERE NOT EXISTS (SELECT 1 FROM dbo.Genres x WHERE x.Name = g.Genre);
@@ -426,6 +465,7 @@ FROM #AlbumGenre l
 JOIN dbo.Albums al ON al.Artist = l.Credit AND al.Album = l.Title
 JOIN dbo.Genres g  ON g.Name = l.Genre;
 
+DROP TABLE #Family;
 DROP TABLE #Style;
 DROP TABLE #ArtistStyle;
 DROP TABLE #AlbumStyle;
@@ -467,7 +507,8 @@ def write_json(rows, artists):
     listed = sort_names()
     with open(os.path.join(ROOT, "tools", "artist-countries.json"), encoding="utf-8") as f:
         origin = json.load(f)
-    data = [{"artist": a, "album": b, "artists": n, "sortNames": [listed.get(x, x) for x in n],
+    styles, _ = album_styles(rows, artists)
+    data = [{**styles.get((a, b), {"style": None, "also": []}), "artist": a, "album": b, "artists": n, "sortNames": [listed.get(x, x) for x in n],
              "countries": [origin.get(x, []) for x in n]}
             for (a, b), n in zip(rows, artists)]
     with open(os.path.join(ROOT, "site", "data", "albums.json"), "w", encoding="utf-8", newline="\n") as f:
@@ -513,8 +554,9 @@ if __name__ == "__main__":
     write_sort_sql(artists)
     write_countries_sql(artists)
     write_covers(rows)
-    write_json(rows, artists)
-    print("%d albums -> sql/002-seed-albums.sql, site/data/albums.json" % len(rows))
     look_up_styles(rows)
+    write_json(rows, artists)
+    write_styles_json(rows, artists)
+    print("%d albums -> sql/002-seed-albums.sql, site/data/albums.json" % len(rows))
     write_styles_sql(rows, artists)
     write_all_sql()
