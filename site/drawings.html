@@ -75,14 +75,14 @@
       /* v0.9.1: no paper sheet here any more - the drawings lie straight on the dark wall */
       columns: 3 260px; column-gap: clamp(0.8rem, 2vw, 1.6rem);
     }
-    .sheet button, .latest button {
+    .sheet button, .latest button, .featured button {
       display: block; width: 100%; margin: 0 0 clamp(0.8rem, 2vw, 1.6rem);
       break-inside: avoid; border: 0; padding: 0; background: none; cursor: zoom-in;
       box-shadow: 0 0.5rem 1.6rem rgba(0,0,0,0.6);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-    .sheet button:hover, .latest button:hover { transform: rotate(-0.6deg) scale(1.02); box-shadow: 0 0.8rem 2.4rem rgba(0,0,0,0.75); }
-    .sheet button:focus-visible, .latest button:focus-visible { outline: 2px solid #efe7d4; outline-offset: 3px; }
+    .sheet button:hover, .latest button:hover, .featured button:hover { transform: rotate(-0.6deg) scale(1.02); box-shadow: 0 0.8rem 2.4rem rgba(0,0,0,0.75); }
+    .sheet button:focus-visible, .latest button:focus-visible, .featured button:focus-visible { outline: 2px solid #efe7d4; outline-offset: 3px; }
     .sheet img, .latest img { display: block; width: 100%; height: auto; }
 
     /* v0.9.23: the latest drawings in one row on top, newest first, all the same height */
@@ -97,6 +97,12 @@
     }
     /* --r = width / height (set by the script): width in proportion to it gives equal heights */
     .latest button { flex: var(--r, 0.75) 1 0; min-width: 0; margin: 0; }
+
+    /* the newest drawing, big and on its own, for its first FEATURE_DAYS days */
+    .featured { max-width: 1200px; margin: 0 auto 2.5rem; }
+    .featured[hidden] { display: none; }
+    .featured button { width: fit-content; max-width: 100%; margin: 0 auto; }
+    .featured img { display: block; width: auto; height: auto; max-width: 100%; max-height: 75vh; }
 
     /* enlarged drawing */
     .big {
@@ -146,7 +152,7 @@
 </head>
 <body>
   <nav class="topbar">
-    <div class="version">v0.9.28<span>28 Dec 2026</span></div>
+    <div class="version">v0.9.29<span>28 Dec 2026</span></div>
     <div class="menu">
       <a href="index.html" aria-haspopup="true">music</a>
       <div class="sub">
@@ -159,6 +165,8 @@
     <a href="drawings.html" aria-current="page">drawings</a>
     <a href="#">laziness</a>
   </nav>
+
+  <div class="featured" hidden><h2>new</h2></div>
 
   <h2>latest</h2>
   <div class="latest"></div>
@@ -183,6 +191,7 @@
     var sheet = document.querySelector(".sheet");
     var latest = document.querySelector(".latest");
     var LATEST = 6;   // the list is newest first: these many go in the top row
+    var FEATURE_DAYS = 7;   // how long the newest drawing also stays big on top
     var big = document.querySelector(".big");
     var bigImg = big.querySelector("img");
     var cap = big.querySelector("p");
@@ -198,6 +207,20 @@
       b.addEventListener("click", function () { opener = b; show(i); });
       (i < LATEST ? latest : sheet).appendChild(b);
     });
+
+    // the first in the list is the newest: show it big while it is new, then nothing to undo
+    var newest = DRAWINGS[0];
+    if (Date.now() - Date.parse(newest[2]) < FEATURE_DAYS * 24 * 60 * 60 * 1000) {
+      var featured = document.querySelector(".featured");
+      var fb = document.createElement("button");
+      fb.setAttribute("aria-label", "See big: " + newest[1]);
+      var fimg = document.createElement("img");
+      fimg.src = DIR + newest[0]; fimg.alt = "Drawing: " + newest[1];
+      fb.appendChild(fimg);
+      fb.addEventListener("click", function () { opener = fb; show(0); });
+      featured.appendChild(fb);
+      featured.hidden = false;
+    }
 
     function show(i) {
       now = (i + DRAWINGS.length) % DRAWINGS.length;
