@@ -6,11 +6,14 @@ Writes:
   sql/006-artists.sql      - creates and fills dbo.Artists and dbo.AlbumArtists (run after 002)
 
   sql/007-sort-names.sql   - fills dbo.Artists.SortName, for filing people by family name (run after 006)
+  sql/008-countries.sql    - creates and fills dbo.Countries and dbo.ArtistCountries (run after 006)
   site/data/covers.json    - one cover photo per album, for the artist pages
 
 tools/sort-names.json lists the names that are not filed as written.
 tools/artists.json says which cover texts stand for which artists; a text not
 listed there is one artist.
+tools/artist-countries.json gives each artist's countries of origin (where a band
+formed, where a person was born) as two-letter codes.
 
 Run after adding records:  python3 tools/make-albums.py
 """
@@ -169,6 +172,79 @@ def write_sort_sql(artists):
         f.write("\n".join(lines) + "\n")
     print("%d sort names -> sql/007-sort-names.sql" % len(rows))
 
+COUNTRIES = {
+    "AT": "Austria", "AU": "Australia", "BE": "Belgium", "CA": "Canada", "CH": "Switzerland",
+    "CZ": "Czechia", "DE": "Germany", "ES": "Spain", "FI": "Finland", "FR": "France",
+    "GB": "United Kingdom", "GR": "Greece", "HU": "Hungary", "IE": "Ireland", "IL": "Israel",
+    "IS": "Iceland", "IT": "Italy", "NL": "Netherlands", "NO": "Norway", "PL": "Poland",
+    "RO": "Romania", "RS": "Serbia", "SE": "Sweden", "SK": "Slovakia", "TM": "Turkmenistan",
+    "TZ": "Tanzania", "US": "United States",
+}
+
+def write_countries_sql(artists):
+    q = lambda t: "N'" + t.replace("'", "''") + "'"
+    with open(os.path.join(ROOT, "tools", "artist-countries.json"), encoding="utf-8") as f:
+        listed = json.load(f)
+    used = {n for names in artists for n in names}
+    unused = sorted(set(listed) - used)
+    if unused:
+        print("warning: in artist-countries.json but not an artist:", ", ".join(unused))
+    missing = sorted(used - set(listed))
+    if missing:
+        print("no country yet:", ", ".join(missing))
+    links = [(n, c, p) for n in sorted(listed) if n in used for p, c in enumerate(listed[n], 1)]
+    codes = sorted({c for _, c, _ in links})
+    lines = [
+        "-- 008: countries of origin of artists (%d countries, %d links)." % (len(codes), len(links)),
+        "-- Made by tools/make-albums.py. Run after 006. Safe to run again: the links are rebuilt.",
+        "-- Run the whole file at once.", "",
+        "SET XACT_ABORT ON;   -- any error undoes everything",
+        "BEGIN TRANSACTION;", "",
+        """IF OBJECT_ID(N'dbo.Countries', N'U') IS NULL
+    CREATE TABLE dbo.Countries (
+        Code  CHAR(2)       NOT NULL CONSTRAINT PK_Countries PRIMARY KEY,
+        Name  NVARCHAR(100) NOT NULL CONSTRAINT UQ_Countries_Name UNIQUE
+    );
+
+IF OBJECT_ID(N'dbo.ArtistCountries', N'U') IS NULL
+    CREATE TABLE dbo.ArtistCountries (
+        ArtistId     INT     NOT NULL CONSTRAINT FK_ArtistCountries_Artists   REFERENCES dbo.Artists (Id) ON DELETE CASCADE,
+        CountryCode  CHAR(2) NOT NULL CONSTRAINT FK_ArtistCountries_Countries REFERENCES dbo.Countries (Code),
+        Position     INT     NOT NULL,
+        CONSTRAINT PK_ArtistCountries PRIMARY KEY (ArtistId, CountryCode)
+    );
+""",
+        "INSERT INTO dbo.Countries (Code, Name)",
+        "SELECT v.Code, v.Name FROM (VALUES",
+        ",\n".join("    ('%s', %s)" % (c, q(COUNTRIES[c])) for c in codes),
+        ") AS v(Code, Name)",
+        "WHERE NOT EXISTS (SELECT 1 FROM dbo.Countries c WHERE c.Code = v.Code);", "",
+        "CREATE TABLE #Origin (Name NVARCHAR(200), CountryCode CHAR(2), Position INT);",
+        "INSERT INTO #Origin (Name, CountryCode, Position) VALUES",
+        ",\n".join("    (%s, '%s', %d)" % (q(n), c, p) for n, c, p in links) + ";", "",
+        """DELETE FROM dbo.ArtistCountries;
+
+INSERT INTO dbo.ArtistCountries (ArtistId, CountryCode, Position)
+SELECT a.Id, o.CountryCode, o.Position
+FROM #Origin o JOIN dbo.Artists a ON a.Name = o.Name;
+
+DROP TABLE #Origin;
+
+IF EXISTS (SELECT 1 FROM sys.database_principals WHERE name = N'entckidu-web')
+BEGIN
+    GRANT SELECT ON OBJECT::dbo.Countries TO [entckidu-web];
+    GRANT SELECT ON OBJECT::dbo.ArtistCountries TO [entckidu-web];
+END;
+
+COMMIT;
+
+SELECT (SELECT COUNT(*) FROM dbo.ArtistCountries) AS Links,
+       (SELECT COUNT(*) FROM dbo.Artists a
+         WHERE NOT EXISTS (SELECT 1 FROM dbo.ArtistCountries x WHERE x.ArtistId = a.Id)) AS ArtistsWithoutCountry;"""]
+    with open(os.path.join(ROOT, "sql", "008-countries.sql"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+    print("%d countries, %d links -> sql/008-countries.sql" % (len(codes), len(links)))
+
 def write_covers(rows):
     """One photo per album (the first one listed), keyed by "cover text|album"."""
     s = open(os.path.join(ROOT, "site", "index.html"), encoding="utf-8").read()
@@ -188,7 +264,10 @@ def write_covers(rows):
 def write_json(rows, artists):
     os.makedirs(os.path.join(ROOT, "site", "data"), exist_ok=True)
     listed = sort_names()
-    data = [{"artist": a, "album": b, "artists": n, "sortNames": [listed.get(x, x) for x in n]}
+    with open(os.path.join(ROOT, "tools", "artist-countries.json"), encoding="utf-8") as f:
+        origin = json.load(f)
+    data = [{"artist": a, "album": b, "artists": n, "sortNames": [listed.get(x, x) for x in n],
+             "countries": [origin.get(x, []) for x in n]}
             for (a, b), n in zip(rows, artists)]
     with open(os.path.join(ROOT, "site", "data", "albums.json"), "w", encoding="utf-8", newline="\n") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
@@ -199,6 +278,7 @@ if __name__ == "__main__":
     artists = artists_for(rows)
     write_artists_sql(rows, artists)
     write_sort_sql(artists)
+    write_countries_sql(artists)
     write_covers(rows)
     write_json(rows, artists)
     print("%d albums -> sql/002-seed-albums.sql, site/data/albums.json" % len(rows))

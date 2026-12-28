@@ -235,6 +235,13 @@
       box-shadow: 0 1px 3px rgba(60, 40, 20, 0.35);   /* like sheets lying on the paper */
     }
 
+    /* v0.9.23: the newest ones get a green frame, the first also the word "latest" */
+    .drawings li.new { position: relative; outline: 3px solid #5fb36a; }
+    .drawings li.new:first-child::after {
+      content: "latest"; position: absolute; left: -3px; bottom: calc(100% + 3px); padding: 0 0.6rem;
+      background: #5fb36a; color: #07140a; font: 500 0.95rem "EB Garamond", Garamond, serif; letter-spacing: 0.07em;
+      pointer-events: none;
+    }
     .drawings a { display: block; height: 100%; }   /* v0.9: each drawing opens the drawings page */
     .drawings li { transition: transform 0.2s ease; }
     .drawings li:hover { transform: translateY(-3px) rotate(-0.8deg); }
@@ -350,12 +357,13 @@
 <body>
   <div class="wall"></div><div class="veil"></div>
   <nav class="topbar">
-    <div class="version">v0.9.22<span>25 Dec 2026</span></div>
+    <div class="version">v0.9.24<span>28 Dec 2026</span></div>
     <div class="menu here">
       <a href="index.html" aria-haspopup="true">music</a>
       <div class="sub">
         <a href="index.html" aria-current="page">covers</a>
         <a href="albums.html">list of albums</a>
+        <a href="map.html">map</a>
       </div>
     </div>
     <a href="drawings.html">drawings</a>
@@ -1190,7 +1198,7 @@
     ["lp-stackridge-extravaganza.jpg", "Stackridge – Extravaganza"],
     ["lp-queen-a-kind-of-magic.jpg", "Queen – A Kind of Magic"],
     ["lp-bad-company-bad-company.jpg", "Bad Company – Bad Company"],
-    ["mc-infel-music-for-the-best-men.jpg", "Infel – Music for the Best Men"],
+    ["mc-infel-music-for-the-best-men.jpg", "Infel Gamothrate – Music for the Best Men"],
     ["cd-john-mclaughlin-electric-guitarist.jpg", "Johnny McLaughlin – Electric Guitarist"],
     ["cd-shakti-a-handful-of-beauty.jpg", "Shakti with John McLaughlin – A Handful of Beauty"],
     ["cd-john-mclaughlin-electric-dreams.jpg", "John McLaughlin with the One Truth Band – Electric Dreams"],
@@ -1428,14 +1436,16 @@
   <ul class="drawings picking"></ul>
   <script src="data/drawings.js"></script>
   <script>
-  /* A different handful of drawings on every visit, picked from data/drawings.js. */
+  /* The 3 newest drawings first, marked "latest", then a different handful on every visit,
+     all from data/drawings.js (newest at the top there). */
   (function () {
-    var HOW_MANY = 9;
+    var HOW_MANY = 9, LATEST = 3;
     var row = document.querySelector(".drawings");
-    var deck = DRAWINGS.slice();
+    var deck = DRAWINGS.slice(LATEST);
     for (var i = deck.length - 1; i > 0; i--) {   // shuffle
       var j = Math.floor(Math.random() * (i + 1)), t = deck[i]; deck[i] = deck[j]; deck[j] = t;
     }
+    deck = DRAWINGS.slice(0, LATEST).concat(deck);
     var widths = 0, waiting = Math.min(HOW_MANY, deck.length);
     function ready() {
       if (--waiting) return;
@@ -1443,7 +1453,7 @@
       row.style.setProperty("--sum", Math.max(widths, 8.5));
       row.classList.remove("picking");
     }
-    deck.slice(0, HOW_MANY).forEach(function (d) {
+    deck.slice(0, HOW_MANY).forEach(function (d, i) {
       var li = document.createElement("li"), a = document.createElement("a"), img = new Image();
       a.href = "drawings.html#" + d[0];
       a.title = "See it on the drawings page";
@@ -1451,6 +1461,7 @@
       img.onload = function () { widths += img.naturalWidth / img.naturalHeight; ready(); };
       img.onerror = function () { li.remove(); ready(); };
       img.src = "images/drawings/thumbs/" + d[0];
+      if (i < LATEST) li.className = "new";
       a.appendChild(img); li.appendChild(a); row.appendChild(li);
     });
   })();

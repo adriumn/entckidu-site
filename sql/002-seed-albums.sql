@@ -330,7 +330,7 @@ SELECT v.Artist, v.Album FROM (VALUES
     (N'Ian Anderson', N'Walk into Light'),
     (N'Implant pentru Refuz', N'Acustic (Live@Unirii15)'),
     (N'Implant pentru Refuz', N'Cartography'),
-    (N'Infel', N'Music for the Best Men'),
+    (N'Infel Gamothrate', N'Music for the Best Men'),
     (N'Ioan Gyuri Pascu', N'12 ani, 12 balade'),
     (N'Ioan Gyuri Pascu', N'Gânduri nevinovate'),
     (N'Ioan Gyuri Pascu', N'Jocul de-a joaca'),

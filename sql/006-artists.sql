@@ -347,7 +347,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Ian Anderson', N'Walk into Light', N'Ian Anderson', 1),
     (N'Implant pentru Refuz', N'Acustic (Live@Unirii15)', N'Implant pentru Refuz', 1),
     (N'Implant pentru Refuz', N'Cartography', N'Implant pentru Refuz', 1),
-    (N'Infel', N'Music for the Best Men', N'Infel', 1),
+    (N'Infel Gamothrate', N'Music for the Best Men', N'Infel Gamothrate', 1),
     (N'Ioan Gyuri Pascu', N'12 ani, 12 balade', N'Ioan Gyuri Pascu', 1),
     (N'Ioan Gyuri Pascu', N'Gânduri nevinovate', N'Ioan Gyuri Pascu', 1),
     (N'Ioan Gyuri Pascu', N'Jocul de-a joaca', N'Ioan Gyuri Pascu', 1),

@@ -75,15 +75,28 @@
       /* v0.9.1: no paper sheet here any more - the drawings lie straight on the dark wall */
       columns: 3 260px; column-gap: clamp(0.8rem, 2vw, 1.6rem);
     }
-    .sheet button {
+    .sheet button, .latest button {
       display: block; width: 100%; margin: 0 0 clamp(0.8rem, 2vw, 1.6rem);
       break-inside: avoid; border: 0; padding: 0; background: none; cursor: zoom-in;
       box-shadow: 0 0.5rem 1.6rem rgba(0,0,0,0.6);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
-    .sheet button:hover { transform: rotate(-0.6deg) scale(1.02); box-shadow: 0 0.8rem 2.4rem rgba(0,0,0,0.75); }
-    .sheet button:focus-visible { outline: 2px solid #efe7d4; outline-offset: 3px; }
-    .sheet img { display: block; width: 100%; height: auto; }
+    .sheet button:hover, .latest button:hover { transform: rotate(-0.6deg) scale(1.02); box-shadow: 0 0.8rem 2.4rem rgba(0,0,0,0.75); }
+    .sheet button:focus-visible, .latest button:focus-visible { outline: 2px solid #efe7d4; outline-offset: 3px; }
+    .sheet img, .latest img { display: block; width: 100%; height: auto; }
+
+    /* v0.9.23: the latest drawings in one row on top, newest first, all the same height */
+    h2 {
+      max-width: 1200px; margin: 0 auto 0.8rem; text-align: left;
+      font-family: "Cinzel", serif; font-size: 1rem; font-weight: 600; letter-spacing: 0.12em; color: #6fc47a;
+    }
+    .latest {
+      display: flex; flex-wrap: wrap; align-items: flex-start; gap: clamp(0.5rem, 1.2vw, 1rem);
+      max-width: 1200px; margin: 0 auto 2rem; padding-bottom: 2rem;
+      border-bottom: 2px solid #5fb36a;
+    }
+    /* --r = width / height (set by the script): width in proportion to it gives equal heights */
+    .latest button { flex: var(--r, 0.75) 1 0; min-width: 0; margin: 0; }
 
     /* enlarged drawing */
     .big {
@@ -125,6 +138,7 @@
     @media (max-width: 600px) {
       .version { display: none; }
       .sheet { columns: 2 120px; }
+      .latest button { flex-basis: 26%; }              /* two rows of three */
       .big .nav { font-size: 2.6rem; padding: 0.5rem; }
     }
   </style>
@@ -132,18 +146,21 @@
 </head>
 <body>
   <nav class="topbar">
-    <div class="version">v0.9.22<span>25 Dec 2026</span></div>
+    <div class="version">v0.9.24<span>28 Dec 2026</span></div>
     <div class="menu">
       <a href="index.html" aria-haspopup="true">music</a>
       <div class="sub">
         <a href="index.html">covers</a>
         <a href="albums.html">list of albums</a>
+        <a href="map.html">map</a>
       </div>
     </div>
     <a href="drawings.html" aria-current="page">drawings</a>
     <a href="#">laziness</a>
   </nav>
 
+  <h2>latest</h2>
+  <div class="latest"></div>
   <div class="sheet"></div>
 
   <div class="big" role="dialog" aria-modal="true" aria-label="Drawing" aria-hidden="true">
@@ -163,6 +180,8 @@
 
   (function () {
     var sheet = document.querySelector(".sheet");
+    var latest = document.querySelector(".latest");
+    var LATEST = 6;   // the list is newest first: these many go in the top row
     var big = document.querySelector(".big");
     var bigImg = big.querySelector("img");
     var cap = big.querySelector("p");
@@ -172,10 +191,11 @@
       var b = document.createElement("button");
       b.setAttribute("aria-label", "See big: " + d[1]);
       var img = document.createElement("img");
-      img.src = DIR + "thumbs/" + d[0]; img.alt = "Drawing: " + d[1]; img.loading = "lazy";
+      img.src = DIR + "thumbs/" + d[0]; img.alt = "Drawing: " + d[1]; img.loading = i < LATEST ? "eager" : "lazy";
+      if (i < LATEST) img.onload = function () { b.style.setProperty("--r", img.naturalWidth / img.naturalHeight); };
       b.appendChild(img);
       b.addEventListener("click", function () { opener = b; show(i); });
-      sheet.appendChild(b);
+      (i < LATEST ? latest : sheet).appendChild(b);
     });
 
     function show(i) {
