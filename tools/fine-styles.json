@@ -1,0 +1,1766 @@
+{
+ "parents": {
+  "Symphonic Prog": "Prog Rock",
+  "Canterbury Scene": "Prog Rock",
+  "Heavy Prog": "Prog Rock",
+  "Avant-Prog": "Prog Rock",
+  "Zeuhl": "Prog Rock",
+  "Folk Prog": "Prog Rock",
+  "New Wave Prog": "Prog Rock",
+  "Space Rock": "Psychedelic Rock",
+  "Ethno Rock": "Folk Rock",
+  "Celtic Rock": "Folk Rock",
+  "Urban Folk": "Folk Rock",
+  "Singer-Songwriter": null,
+  "Boogie Hard Rock": "Hard Rock",
+  "Classic Heavy Metal": "Heavy Metal",
+  "British Blues Rock": "Blues Rock",
+  "Art Pop": "Pop Rock",
+  "World Pop": "Pop Rock",
+  "Electric Jazz": "Fusion",
+  "World Fusion": "Fusion",
+  "Satirical Rock": null,
+  "Proto-Metal": "Heavy Metal",
+  "Funk Hard Rock": "Hard Rock",
+  "Melodic Hard Rock": "Hard Rock",
+  "Psychedelic Folk": "Folk Rock",
+  "Disco Pop": "Pop Rock",
+  "Brass Rock": "Jazz-Rock",
+  "Heavy Blues Rock": "Blues Rock",
+  "Tulsa Sound": "Blues Rock",
+  "Glam Metal": "Heavy Metal",
+  "Electric Blues": "Blues Rock",
+  "Electronic Rock": null,
+  "Berlin School": "Ambient",
+  "NWOBHM": "Heavy Metal",
+  "Progressive Metal": "Heavy Metal",
+  "Stoner Metal": "Heavy Metal"
+ },
+ "artists": {
+  "Camel": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {
+    "Breathless": [
+     "Symphonic Prog",
+     "Canterbury Scene"
+    ],
+    "Rain Dances": [
+     "Symphonic Prog",
+     "Canterbury Scene"
+    ],
+    "Stationary Traveller": [
+     "Art Pop"
+    ],
+    "The Single Factor": [
+     "Art Pop"
+    ]
+   }
+  },
+  "King Crimson": {
+   "styles": [
+    "Heavy Prog",
+    "Avant-Prog"
+   ],
+   "albums": {
+    "In the Court of the Crimson King": [
+     "Symphonic Prog"
+    ],
+    "In the Wake of Poseidon": [
+     "Symphonic Prog"
+    ],
+    "Lizard": [
+     "Symphonic Prog",
+     "Avant-Prog"
+    ],
+    "Beat": [
+     "New Wave Prog"
+    ]
+   }
+  },
+  "Gong": {
+   "styles": [
+    "Canterbury Scene",
+    "Space Rock"
+   ],
+   "albums": {
+    "Gazeuse!": [
+     "Canterbury Scene",
+     "Electric Jazz"
+    ],
+    "Shamal": [
+     "Canterbury Scene",
+     "Electric Jazz"
+    ],
+    "Shapeshifter": [
+     "Canterbury Scene",
+     "Electric Jazz"
+    ],
+    "Live Etc.": [
+     "Canterbury Scene",
+     "Space Rock",
+     "Electric Jazz"
+    ]
+   }
+  },
+  "Magma": {
+   "styles": [
+    "Zeuhl"
+   ],
+   "albums": {}
+  },
+  "Phoenix": {
+   "styles": [
+    "Ethno Rock"
+   ],
+   "albums": {
+    "Cei ce ne-au dat nume": [
+     "Ethno Rock",
+     "Folk Prog"
+    ],
+    "Mugur de fluier": [
+     "Ethno Rock",
+     "Folk Prog"
+    ]
+   }
+  },
+  "Jethro Tull": {
+   "styles": [
+    "Folk Prog"
+   ],
+   "albums": {
+    "This Was": [
+     "British Blues Rock"
+    ],
+    "Aqualung": [
+     "Folk Prog",
+     "Heavy Prog"
+    ],
+    "Thick as a Brick": [
+     "Folk Prog",
+     "Symphonic Prog"
+    ],
+    "A": [
+     "New Wave Prog"
+    ]
+   }
+  },
+  "Omega": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {
+    "Omega": [
+     "Space Rock",
+     "Heavy Prog"
+    ],
+    "Omega 5": [
+     "Heavy Prog"
+    ],
+    "The Hall of Floaters in the Sky": [
+     "Space Rock",
+     "Symphonic Prog"
+    ],
+    "Időrabló": [
+     "Space Rock",
+     "Symphonic Prog"
+    ],
+    "Csillagok útján": [
+     "Space Rock",
+     "Symphonic Prog"
+    ],
+    "Gammapolis": [
+     "Space Rock",
+     "Symphonic Prog"
+    ],
+    "Omega XI": [
+     "Art Pop"
+    ]
+   }
+  },
+  "Thin Lizzy": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {
+    "Thin Lizzy": [
+     "British Blues Rock",
+     "Celtic Rock"
+    ],
+    "Shades of a Blue Orphanage": [
+     "British Blues Rock",
+     "Celtic Rock"
+    ],
+    "Vagabonds of the Western World": [
+     "British Blues Rock",
+     "Celtic Rock"
+    ],
+    "Thunder and Lightning": [
+     "Classic Heavy Metal"
+    ]
+   }
+  },
+  "AC/DC": {
+   "styles": [
+    "Boogie Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Alexandru Andrieș": {
+   "styles": [
+    "Urban Folk"
+   ],
+   "albums": {}
+  },
+  "Caravan": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Cat Stevens": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Paul Simon": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {
+    "Graceland": [
+     "Singer-Songwriter",
+     "World Pop"
+    ],
+    "The Rhythm of the Saints": [
+     "Singer-Songwriter",
+     "World Pop"
+    ]
+   }
+  },
+  "Weather Report": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {
+    "Mysterious Traveller": [
+     "Electric Jazz",
+     "World Fusion"
+    ],
+    "Tale Spinnin'": [
+     "Electric Jazz",
+     "World Fusion"
+    ],
+    "Heavy Weather": [
+     "Electric Jazz",
+     "World Fusion"
+    ],
+    "Night Passage": [
+     "Electric Jazz"
+    ]
+   }
+  },
+  "Rush": {
+   "styles": [
+    "Heavy Prog"
+   ],
+   "albums": {
+    "Signals": [
+     "Heavy Prog",
+     "New Wave Prog"
+    ],
+    "Power Windows": [
+     "New Wave Prog"
+    ],
+    "Roll the Bones": [
+     "Heavy Prog",
+     "Art Pop"
+    ]
+   }
+  },
+  "Deep Purple": {
+   "styles": [],
+   "albums": {
+    "In Rock": [
+     "Proto-Metal"
+    ],
+    "Made in Japan": [
+     "Proto-Metal"
+    ],
+    "Burn": [
+     "Funk Hard Rock"
+    ],
+    "Made in Europe": [
+     "Funk Hard Rock"
+    ],
+    "The House of Blue Light": [
+     "Melodic Hard Rock"
+    ],
+    "Slaves and Masters": [
+     "Melodic Hard Rock"
+    ],
+    "The Battle Rages On...": [
+     "Melodic Hard Rock"
+    ],
+    "Purpendicular": [
+     "Melodic Hard Rock"
+    ]
+   }
+  },
+  "Ozzy Osbourne": {
+   "styles": [
+    "Classic Heavy Metal"
+   ],
+   "albums": {}
+  },
+  "Supertramp": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {
+    "Crime of the Century": [
+     "Art Pop",
+     "Symphonic Prog"
+    ],
+    "Even in the Quietest Moments...": [
+     "Art Pop",
+     "Symphonic Prog"
+    ]
+   }
+  },
+  "Frank Zappa": {
+   "styles": [
+    "Avant-Prog",
+    "Satirical Rock"
+   ],
+   "albums": {
+    "Waka/Jawaka": [
+     "Electric Jazz"
+    ],
+    "Apostrophe (')": [
+     "Satirical Rock",
+     "Electric Jazz"
+    ]
+   }
+  },
+  "Ioan Gyuri Pascu": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "10cc": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "ABBA": {
+   "styles": [
+    "Disco Pop"
+   ],
+   "albums": {}
+  },
+  "Accept": {
+   "styles": [
+    "Classic Heavy Metal"
+   ],
+   "albums": {}
+  },
+  "Aigues Vives": {
+   "styles": [
+    "Psychedelic Folk"
+   ],
+   "albums": {}
+  },
+  "Nicu Alifantis": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Daevid Allen": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {
+    "Now Is the Happiest Time of Your Life": [
+     "Canterbury Scene",
+     "Psychedelic Folk"
+    ]
+   }
+  },
+  "Marc Almond": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Altın Gün": {
+   "styles": [
+    "Ethno Rock"
+   ],
+   "albums": {}
+  },
+  "Amon Düül II": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Ian Anderson": {
+   "styles": [
+    "Folk Prog"
+   ],
+   "albums": {
+    "The Secret Language of Birds": [
+     "Singer-Songwriter"
+    ],
+    "Walk into Light": [
+     "Art Pop"
+    ],
+    "A Classic Case": [
+     "Symphonic Prog"
+    ]
+   }
+  },
+  "Area": {
+   "styles": [
+    "Avant-Prog"
+   ],
+   "albums": {}
+  },
+  "Arzachel": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Atoll": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Kevin Ayers": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Bachman-Turner Overdrive": {
+   "styles": [
+    "Boogie Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Bad Company": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Joan Baez": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Balkan Taksim": {
+   "styles": [
+    "Ethno Rock"
+   ],
+   "albums": {}
+  },
+  "Mircea Baniciu": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {
+    "Secunda 1": [
+     "New Wave"
+    ]
+   }
+  },
+  "Banzai": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Barclay James Harvest": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Pete Bardens": {
+   "styles": [
+    "Synth-pop"
+   ],
+   "albums": {}
+  },
+  "Jeff Beck": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {
+    "You Had It Coming": [
+     "Electronic Rock"
+    ]
+   }
+  },
+  "Bega Blues Band": {
+   "styles": [
+    "Electric Blues"
+   ],
+   "albums": {}
+  },
+  "Beggars Opera": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Adrian Belew": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Birth Control": {
+   "styles": [
+    "Heavy Prog"
+   ],
+   "albums": {}
+  },
+  "Björk": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {
+    "Homogenic": [
+     "IDM"
+    ]
+   }
+  },
+  "Black Sabbath": {
+   "styles": [
+    "Classic Heavy Metal"
+   ],
+   "albums": {}
+  },
+  "Tim Blake": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Blind Faith": {
+   "styles": [
+    "British Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Blood, Sweat & Tears": {
+   "styles": [
+    "Brass Rock"
+   ],
+   "albums": {}
+  },
+  "Boston": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {}
+  },
+  "David Bowie": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {
+    "David Bowie (Space Oddity)": [
+     "Singer-Songwriter"
+    ],
+    "Low": [
+     "Electronic Rock"
+    ],
+    "The Man Who Sold the World": [
+     "Proto-Metal"
+    ]
+   }
+  },
+  "Brand X": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Branduardi": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Angelo Branduardi": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Breakout": {
+   "styles": [
+    "Electric Blues"
+   ],
+   "albums": {}
+  },
+  "Jack Bruce & Robin Trower": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Jack Bruce": {
+   "styles": [
+    "British Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Bruford": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Kate Bush": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Liviu Butoi": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "David Byrne & Brian Eno": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "David Byrne": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Cactus": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Caedmon": {
+   "styles": [
+    "Psychedelic Folk"
+   ],
+   "albums": {}
+  },
+  "J.J. Cale": {
+   "styles": [
+    "Tulsa Sound"
+   ],
+   "albums": {}
+  },
+  "Canned Heat": {
+   "styles": [
+    "Electric Blues"
+   ],
+   "albums": {}
+  },
+  "Celelalte Cuvinte": {
+   "styles": [
+    "Heavy Prog"
+   ],
+   "albums": {}
+  },
+  "Tracy Chapman": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Cinderella": {
+   "styles": [
+    "Glam Metal"
+   ],
+   "albums": {}
+  },
+  "Stanley Clarke, Al Di Meola, Jean-Luc Ponty": {
+   "styles": [
+    "World Fusion"
+   ],
+   "albums": {}
+  },
+  "Stanley Clarke": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Leonard Cohen": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Collegium Musicum": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Colosseum": {
+   "styles": [
+    "Brass Rock"
+   ],
+   "albums": {}
+  },
+  "Colosseum II": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Lindsay Cooper": {
+   "styles": [
+    "Avant-Prog"
+   ],
+   "albums": {}
+  },
+  "Chick Corea": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {
+    "My Spanish Heart": [
+     "World Fusion"
+    ],
+    "Return to Forever": [
+     "Electric Jazz",
+     "World Fusion"
+    ]
+   }
+  },
+  "Coryell/Mouzon": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "COS": {
+   "styles": [
+    "Canterbury Scene",
+    "Avant-Prog"
+   ],
+   "albums": {}
+  },
+  "Coverdale · Page": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Kevin Coyne": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Cream": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Holger Czukay": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {
+    "Plight & Premonition": []
+   }
+  },
+  "Holger Czukay, Jah Wobble, Jaki Liebezeit": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Darryl Way's Wolf": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Al Di Meola": {
+   "styles": [
+    "World Fusion"
+   ],
+   "albums": {}
+  },
+  "Dies Irae": {
+   "styles": [
+    "Heavy Prog"
+   ],
+   "albums": {}
+  },
+  "Dream Theater": {
+   "styles": [
+    "Progressive Metal"
+   ],
+   "albums": {}
+  },
+  "Dust": {
+   "styles": [
+    "Proto-Metal"
+   ],
+   "albums": {}
+  },
+  "Bob Dylan": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "East": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Egg": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Electric Light Orchestra": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Eloy": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Emerson, Lake & Palmer": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Energit": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Brian Eno": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Eroc": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Europe": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Eurythmics": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Marianne Faithfull": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Fermáta": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Finch": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Fleetwood Mac": {
+   "styles": [
+    "British Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Focus": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Foreigner": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Fripp & Eno": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Robert Fripp": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Edgar Froese": {
+   "styles": [
+    "Berlin School"
+   ],
+   "albums": {}
+  },
+  "Fruupp": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Genesis": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Peter Green": {
+   "styles": [
+    "British Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Grobschnitt": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Groundhogs": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Gunesh": {
+   "styles": [
+    "World Fusion"
+   ],
+   "albums": {}
+  },
+  "Guru Guru": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Manuel Göttsching": {
+   "styles": [
+    "Berlin School"
+   ],
+   "albums": {}
+  },
+  "Steve Hackett": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Roy Harper": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Hatfield and the North": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Hawkwind": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Henry Cow": {
+   "styles": [
+    "Avant-Prog"
+   ],
+   "albums": {}
+  },
+  "High Tide": {
+   "styles": [
+    "Proto-Metal"
+   ],
+   "albums": {}
+  },
+  "Steve Hillage": {
+   "styles": [
+    "Space Rock",
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Hopper/Dean/Tippett/Gallivan": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Hölderlin": {
+   "styles": [
+    "Psychedelic Folk"
+   ],
+   "albums": {}
+  },
+  "Iron Butterfly": {
+   "styles": [
+    "Proto-Metal"
+   ],
+   "albums": {}
+  },
+  "Iron Maiden": {
+   "styles": [
+    "NWOBHM"
+   ],
+   "albums": {}
+  },
+  "Elton John": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Jon and Vangelis": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Judas Priest": {
+   "styles": [
+    "Classic Heavy Metal"
+   ],
+   "albums": {}
+  },
+  "Kaipa": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Katapult": {
+   "styles": [
+    "Boogie Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Kebnekajse": {
+   "styles": [
+    "Ethno Rock"
+   ],
+   "albums": {}
+  },
+  "Khan": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Carole King": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Mark Knopfler": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Koinonia": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Kraan": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Le Orme": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Led Zeppelin": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "John Lennon": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Gordon Lightfoot": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Logos": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Mahagon": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Mahavishnu Orchestra": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Harvey Mandel": {
+   "styles": [
+    "Electric Blues"
+   ],
+   "albums": {}
+  },
+  "Manowar": {
+   "styles": [
+    "Classic Heavy Metal"
+   ],
+   "albums": {}
+  },
+  "Frank Marino & Mahogany Rush": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Matching Mole": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Paul McCartney": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "John McLaughlin": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Johnny McLaughlin": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Melanie": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Methadone Skies": {
+   "styles": [
+    "Stoner Metal"
+   ],
+   "albums": {}
+  },
+  "Joni Mitchell": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Moebius & Plank": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Molly Hatchet": {
+   "styles": [
+    "Boogie Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Patrick Moraz": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Mother Gong": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Motorpsycho": {
+   "styles": [
+    "Heavy Prog"
+   ],
+   "albums": {}
+  },
+  "Mountain": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Moving Gelatine Plates": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Mythos": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "National Health": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Nektar": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Novalis": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Nucleus": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "October": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Opus Avantra": {
+   "styles": [
+    "Avant-Prog"
+   ],
+   "albums": {}
+  },
+  "Oregon": {
+   "styles": [
+    "World Fusion"
+   ],
+   "albums": {}
+  },
+  "Ossian": {
+   "styles": [
+    "Classic Heavy Metal"
+   ],
+   "albums": {}
+  },
+  "Ozric Tentacles": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Passport": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Jaco Pastorius": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Pierre Moerlen's Gong": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Pink Floyd": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Jürgen Pluta": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Pekka Pohjola": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Pokolgép": {
+   "styles": [
+    "Classic Heavy Metal"
+   ],
+   "albums": {}
+  },
+  "Progresiv TM": {
+   "styles": [
+    "Heavy Prog"
+   ],
+   "albums": {}
+  },
+  "Queen": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Rainbow": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Lou Reed": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Renaissance": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Return to Forever": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Riverside": {
+   "styles": [
+    "Progressive Metal"
+   ],
+   "albums": {}
+  },
+  "Rossington Collins Band": {
+   "styles": [
+    "Boogie Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Michael Rother": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Roxy Music": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Saga": {
+   "styles": [
+    "New Wave Prog"
+   ],
+   "albums": {}
+  },
+  "Samla Mammas Manna": {
+   "styles": [
+    "Avant-Prog"
+   ],
+   "albums": {}
+  },
+  "Saxon": {
+   "styles": [
+    "NWOBHM"
+   ],
+   "albums": {}
+  },
+  "SBB": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Scorpions": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Sfinx": {
+   "styles": [
+    "Ethno Rock"
+   ],
+   "albums": {}
+  },
+  "Shadowfax": {
+   "styles": [
+    "World Fusion"
+   ],
+   "albums": {}
+  },
+  "Simon & Garfunkel": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Smak": {
+   "styles": [
+    "Ethno Rock"
+   ],
+   "albums": {}
+  },
+  "Patti Smith": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Soft Heap": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Soft Machine": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Solaris": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Spirogyra": {
+   "styles": [
+    "Psychedelic Folk"
+   ],
+   "albums": {}
+  },
+  "Spooky Tooth": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Stackridge": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Steely Dan": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Valeriu Sterian și Compania de Sunet": {
+   "styles": [
+    "Urban Folk"
+   ],
+   "albums": {}
+  },
+  "Valeriu Sterian": {
+   "styles": [
+    "Urban Folk"
+   ],
+   "albums": {}
+  },
+  "Stephen Stills": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Strawbs": {
+   "styles": [
+    "Folk Prog"
+   ],
+   "albums": {}
+  },
+  "Styx": {
+   "styles": [
+    "Melodic Hard Rock"
+   ],
+   "albums": {}
+  },
+  "Andy Summers & Robert Fripp": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Supersister": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "David Sylvian & Holger Czukay": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "David Sylvian": {
+   "styles": [
+    "Electronic Rock"
+   ],
+   "albums": {}
+  },
+  "Syrius": {
+   "styles": [
+    "Brass Rock"
+   ],
+   "albums": {}
+  },
+  "Talking Heads": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "Tangerine Dream": {
+   "styles": [
+    "Berlin School"
+   ],
+   "albums": {}
+  },
+  "The Alan Parsons Project": {
+   "styles": [
+    "Art Pop"
+   ],
+   "albums": {}
+  },
+  "The Cosmic Jokers": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "The Enid": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "The Flock": {
+   "styles": [
+    "Brass Rock"
+   ],
+   "albums": {}
+  },
+  "The Incredible String Band": {
+   "styles": [
+    "Psychedelic Folk"
+   ],
+   "albums": {}
+  },
+  "The Moody Blues": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "The Zawinul Syndicate": {
+   "styles": [
+    "World Fusion"
+   ],
+   "albums": {}
+  },
+  "Robin Trower": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "TSA": {
+   "styles": [
+    "Classic Heavy Metal"
+   ],
+   "albums": {}
+  },
+  "Twisted Sister": {
+   "styles": [
+    "Glam Metal"
+   ],
+   "albums": {}
+  },
+  "UFO": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  },
+  "Univers Zero": {
+   "styles": [
+    "Avant-Prog"
+   ],
+   "albums": {}
+  },
+  "Uriah Heep": {
+   "styles": [
+    "Heavy Prog"
+   ],
+   "albums": {}
+  },
+  "Mircea Vintilă": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Walk Away": {
+   "styles": [
+    "Electric Jazz"
+   ],
+   "albums": {}
+  },
+  "Wallenstein": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Wapassou": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Roger Waters": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Whitesnake": {
+   "styles": [
+    "Heavy Blues Rock"
+   ],
+   "albums": {}
+  },
+  "Robert Wyatt": {
+   "styles": [
+    "Canterbury Scene"
+   ],
+   "albums": {}
+  },
+  "Yes": {
+   "styles": [
+    "Symphonic Prog"
+   ],
+   "albums": {}
+  },
+  "Neil Young": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Yusuf": {
+   "styles": [
+    "Singer-Songwriter"
+   ],
+   "albums": {}
+  },
+  "Joe Zawinul": {
+   "styles": [
+    "World Fusion"
+   ],
+   "albums": {}
+  },
+  "Zodiac": {
+   "styles": [
+    "Space Rock"
+   ],
+   "albums": {}
+  }
+ }
+}

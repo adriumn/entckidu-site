@@ -1,4 +1,4 @@
--- 008: countries of origin of artists (28 countries, 404 links).
+-- 008: countries of origin of artists (28 countries, 402 links).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again: the links are rebuilt.
 -- Run the whole file at once.
 
@@ -286,9 +286,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Melanie', 'US', 1),
     (N'Mere', 'RO', 1),
     (N'Methadone Skies', 'RO', 1),
-    (N'Metropol', 'RO', 1),
     (N'Metropol Group', 'RO', 1),
-    (N'Metropol Grup', 'RO', 1),
     (N'Michael Rother', 'DE', 1),
     (N'Mick Ronson', 'GB', 1),
     (N'Mike Oldfield', 'GB', 1),

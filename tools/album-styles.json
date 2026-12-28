@@ -1,0 +1,9360 @@
+{
+ "10cc|Sheet Music": {
+  "discogsMaster": 30571,
+  "discogsTitle": "Sheet Music",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock"
+  ]
+ },
+ "ABBA|The Album": {
+  "discogsMaster": 25721,
+  "discogsTitle": "The Album",
+  "genres": [
+   "Electronic",
+   "Rock",
+   "Pop",
+   "Stage & Screen"
+  ],
+  "styles": [
+   "Disco",
+   "Europop",
+   "Pop Rock",
+   "Vocal",
+   "Soundtrack",
+   "Soft Rock",
+   "Ballad",
+   "Schlager"
+  ]
+ },
+ "ABBA|Voulez-Vous": {
+  "discogsMaster": 25796,
+  "discogsTitle": "Voulez-Vous",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Disco",
+   "Europop"
+  ]
+ },
+ "AC/DC|'74 Jailbreak": {
+  "discogsMaster": 8460,
+  "discogsTitle": "'74 Jailbreak",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "AC/DC|Back in Black": {
+  "discogsMaster": 8471,
+  "discogsTitle": "Back In Black",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "AC/DC|Ballbreaker": {
+  "discogsMaster": 8479,
+  "discogsTitle": "Ballbreaker",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "AC/DC|Blow Up Your Video": {
+  "discogsMaster": 8545,
+  "discogsTitle": "Blow Up Your Video",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "AC/DC|Dirty Deeds Done Dirt Cheap": {
+  "discogsMaster": 8412,
+  "discogsTitle": "Dirty Deeds Done Dirt Cheap",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock",
+   "Rock & Roll"
+  ]
+ },
+ "AC/DC|Fly on the Wall": {
+  "discogsMaster": 8499,
+  "discogsTitle": "Fly On The Wall",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "AC/DC|High Voltage": {
+  "discogsMaster": 8437,
+  "discogsTitle": "High Voltage",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "AC/DC|Highway to Hell": {
+  "discogsMaster": 8522,
+  "discogsTitle": "Highway To Hell",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "AC/DC|Powerage": {
+  "discogsMaster": 8531,
+  "discogsTitle": "Powerage",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "AC/DC|Stiff Upper Lip": {
+  "discogsMaster": 8694,
+  "discogsTitle": "Stiff Upper Lip",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "AC/DC|Who Made Who": {
+  "discogsMaster": 8618,
+  "discogsTitle": "Who Made Who",
+  "genres": [
+   "Rock",
+   "Stage & Screen"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Soundtrack"
+  ]
+ },
+ "Accept|Metal Heart": {
+  "discogsMaster": 29521,
+  "discogsTitle": "Metal Heart",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Accept|Russian Roulette": {
+  "discogsMaster": 29541,
+  "discogsTitle": "Russian Roulette",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Adrian Belew|Lone Rhino": {
+  "discogsMaster": 793,
+  "discogsTitle": "Lone Rhino",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Avantgarde"
+  ]
+ },
+ "Agitation Free|2nd": {
+  "discogsMaster": 25678,
+  "discogsTitle": "2nd",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Agitation Free|Malesch": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Ahora Mazda|Ahora Mazda": {
+  "discogsMaster": 291897,
+  "discogsTitle": "Ahora Mazda",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Experimental",
+   "Prog Rock"
+  ]
+ },
+ "Aigues Vives|Water of Seasons": {
+  "discogsMaster": 505028,
+  "discogsTitle": "Water Of Seasons",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Air|Talkie Walkie": {
+  "discogsMaster": 59087,
+  "discogsTitle": "Talkie Walkie",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Downtempo",
+   "Synth-pop"
+  ]
+ },
+ "Al Di Meola, John McLaughlin, Paco de Lucía|Friday Night in San Francisco": {
+  "discogsMaster": 68141,
+  "discogsTitle": "Friday Night In San Francisco",
+  "genres": [
+   "Jazz",
+   "Latin"
+  ],
+  "styles": [
+   "Flamenco",
+   "Latin Jazz"
+  ]
+ },
+ "Al Di Meola|Elegant Gypsy": {
+  "discogsMaster": 68150,
+  "discogsTitle": "Elegant Gypsy",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Al Di Meola|Land of the Midnight Sun": {
+  "discogsMaster": 68154,
+  "discogsTitle": "Land Of The Midnight Sun",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Alameda|Alameda": {
+  "discogsMaster": 532575,
+  "discogsTitle": "Alameda",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Alexandru Andrieș|Azi": {
+  "discogsMaster": 188062,
+  "discogsTitle": "Azi",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Acoustic",
+   "Jazz-Rock",
+   "Folk Rock",
+   "Classic Rock"
+  ]
+ },
+ "Alexandru Andrieș|Cât de departe?": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Alexandru Andrieș|Despre distanțe": {
+  "discogsMaster": 474355,
+  "discogsTitle": "Despre Distanțe",
+  "genres": [
+   "Jazz",
+   "Pop"
+  ],
+  "styles": [
+   "Vocal",
+   "Easy Listening",
+   "Soft Rock",
+   "Ballad"
+  ]
+ },
+ "Alexandru Andrieș|Iese la pensie": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Alexandru Andrieș|Interioare": {
+  "discogsMaster": 319449,
+  "discogsTitle": "Interioare",
+  "genres": [
+   "Rock",
+   "Latin",
+   "Blues",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Folk Rock",
+   "Blues Rock",
+   "Ballad",
+   "Bossanova"
+  ]
+ },
+ "Alexandru Andrieș|Interzis": {
+  "discogsMaster": 439694,
+  "discogsTitle": "Interzis",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Acoustic",
+   "Classic Rock"
+  ]
+ },
+ "Alexandru Andrieș|Muzică de divorț": {
+  "discogsMaster": 386834,
+  "discogsTitle": "Muzică De Divorț",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Blues",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Jazz-Rock",
+   "Folk"
+  ]
+ },
+ "Alexandru Andrieș|Pofta vine mâncând": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Alexandru Andrieș|Rock'n'roll": {
+  "discogsMaster": 489905,
+  "discogsTitle": "Rock'n'roll",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Acoustic",
+   "Folk Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Alexandru Andrieș|Vechile mele": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Alquin|3 Originals": {
+  "discogsMaster": 1526168,
+  "discogsTitle": "3 Originals",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Alquin|Marks": {
+  "discogsMaster": 235928,
+  "discogsTitle": "Marks",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Altın Gün|On": {
+  "discogsMaster": 1339002,
+  "discogsTitle": "On",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk",
+   "Funk",
+   "Psychedelic Rock"
+  ]
+ },
+ "Always August|Always August": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Amalia Gaiță|Melting Sun": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Amon Düül II|Phallus Dei": {
+  "discogsMaster": 1871,
+  "discogsTitle": "Phallus Dei",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Amon Düül II|Yeti": {
+  "discogsMaster": 1903,
+  "discogsTitle": "Yeti",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Andy Summers & Robert Fripp|Bewitched": {
+  "discogsMaster": 966,
+  "discogsTitle": "Bewitched",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Free Improvisation"
+  ]
+ },
+ "Angelo Branduardi|Fables and Fantasies": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Angelo Branduardi|Highdown Fair": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Arc|...At This": {
+  "discogsMaster": 379620,
+  "discogsTitle": "... At This",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Area|Maledetti": {
+  "discogsMaster": 2569,
+  "discogsTitle": "Maledetti (Maudits)",
+  "genres": [
+   "Electronic",
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Free Jazz",
+   "Avantgarde",
+   "Free Improvisation",
+   "Prog Rock"
+  ]
+ },
+ "Argent|Nexus": {
+  "discogsMaster": 60951,
+  "discogsTitle": "Nexus",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Arzachel|Arzachel": {
+  "discogsMaster": 30474,
+  "discogsTitle": "Arzachel",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Atlantis|Live": {
+  "discogsMaster": 47254,
+  "discogsTitle": "Live",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Funk / Soul",
+   "Pop"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Atoll|Musiciens-Magiciens": {
+  "discogsMaster": 235351,
+  "discogsTitle": "Musiciens - Magiciens",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Audience|Audience / Friend's Friend's Friend": {
+  "discogsMaster": 283918,
+  "discogsTitle": "Friend's Friend's Friend",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock"
+  ]
+ },
+ "Audience|Friend's Friend's Friend": {
+  "discogsMaster": 283918,
+  "discogsTitle": "Friend's Friend's Friend",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock"
+  ]
+ },
+ "Babe Ruth|First Base / Amar Caballero": {
+  "discogsMaster": 955962,
+  "discogsTitle": "First Base / Amar Caballero",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Blues Rock",
+   "Vocal"
+  ]
+ },
+ "Bachelor of Hearts|On the Boulevard": {
+  "discogsMaster": 606558,
+  "discogsTitle": "On The Boulevard",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Bachman-Turner Overdrive|Not Fragile": {
+  "discogsMaster": 77584,
+  "discogsTitle": "Not Fragile",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "Bad Company|Bad Company": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Balkan Taksim|Disko Telegraf": {
+  "discogsMaster": 2177710,
+  "discogsTitle": "Disko Telegraf",
+  "genres": [
+   "Electronic",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Experimental",
+   "Folk",
+   "Downtempo"
+  ]
+ },
+ "Banzai|Hora Nata": {
+  "discogsMaster": 399119,
+  "discogsTitle": "Hora Nata",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Barclay James Harvest|Time Honoured Ghosts": {
+  "discogsMaster": 60860,
+  "discogsTitle": "Time Honoured Ghosts",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Soft Rock",
+   "Prog Rock",
+   "Folk Rock"
+  ]
+ },
+ "Bee Gees|Living Eyes": {
+  "discogsMaster": 24013,
+  "discogsTitle": "Living Eyes",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Bega Blues Band|Brassica Soup EP": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Bega Blues Band|Concert aniversar 40 de ani": {
+  "discogsMaster": 3661449,
+  "discogsTitle": "Concert Aniversar - 40 De Ani",
+  "genres": [
+   "Jazz",
+   "Latin",
+   "Blues",
+   "Classical"
+  ],
+  "styles": [
+   "Modern Electric Blues",
+   "Smooth Jazz",
+   "Big Band",
+   "Bossanova",
+   "Opera"
+  ]
+ },
+ "Bega Blues Band|Miracles": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Beggars Opera|Waters of Change": {
+  "discogsMaster": 107733,
+  "discogsTitle": "Waters Of Change",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Birth Control|Gold Rock": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Birth Control|Hoodoo Man": {
+  "discogsMaster": 60715,
+  "discogsTitle": "Hoodoo Man",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Jazz-Rock",
+   "Krautrock",
+   "Hard Rock"
+  ]
+ },
+ "Birth Control|Operation": {
+  "discogsMaster": 93085,
+  "discogsTitle": "Operation",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Björk|Debut": {
+  "discogsMaster": 34486,
+  "discogsTitle": "Debut",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "House",
+   "Synth-pop",
+   "Experimental",
+   "Deep House"
+  ]
+ },
+ "Björk|Homogenic": {
+  "discogsMaster": 2815,
+  "discogsTitle": "Homogenic",
+  "genres": [
+   "Electronic",
+   "Pop"
+  ],
+  "styles": [
+   "Leftfield",
+   "IDM",
+   "Downtempo",
+   "Experimental",
+   "Ambient"
+  ]
+ },
+ "Black Sabbath|13": {
+  "discogsMaster": 563732,
+  "discogsTitle": "13",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Black Sabbath|Heaven and Hell": {
+  "discogsMaster": 5720,
+  "discogsTitle": "Heaven And Hell",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Black Sabbath|Sabbath Bloody Sabbath": {
+  "discogsMaster": 1109,
+  "discogsTitle": "Sabbath Bloody Sabbath",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Blind Faith|Blind Faith": {
+  "discogsMaster": 69841,
+  "discogsTitle": "Blind Faith",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Blood, Sweat & Tears|Child Is Father to the Man": {
+  "discogsMaster": 35383,
+  "discogsTitle": "Child Is Father To The Man",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Psychedelic Rock",
+   "Jazz-Rock",
+   "Pop Rock"
+  ]
+ },
+ "Blood, Sweat & Tears|New Blood": {
+  "discogsMaster": 37389,
+  "discogsTitle": "New Blood",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Bob Dylan|Desire": {
+  "discogsMaster": 3911,
+  "discogsTitle": "Desire",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Bob Dylan|Modern Times": {
+  "discogsMaster": 27834,
+  "discogsTitle": "Modern Times",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Folk Rock"
+  ]
+ },
+ "Bob Dylan|Street-Legal": {
+  "discogsMaster": 4481,
+  "discogsTitle": "Street-Legal",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Boston|Third Stage": {
+  "discogsMaster": 59381,
+  "discogsTitle": "Third Stage",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Pop Rock"
+  ]
+ },
+ "Brand X|Masques": {
+  "discogsMaster": 34860,
+  "discogsTitle": "Masques",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Brand X|Moroccan Roll": {
+  "discogsMaster": 34861,
+  "discogsTitle": "Moroccan Roll",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Brand X|Product": {
+  "discogsMaster": 34862,
+  "discogsTitle": "Product",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock"
+  ]
+ },
+ "Branduardi|Cercando l'oro": {
+  "discogsMaster": 725124,
+  "discogsTitle": "Cercando L'oro",
+  "genres": [
+   "Pop"
+  ],
+  "styles": [
+   "Chanson"
+  ]
+ },
+ "Brave New World|Impressions on Reading Aldous Huxley": {
+  "discogsMaster": 362370,
+  "discogsTitle": "Impressions On Reading Aldous Huxley",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Experimental",
+   "Prog Rock"
+  ]
+ },
+ "Breakout|ZOL": {
+  "discogsMaster": 390635,
+  "discogsTitle": "ZOL (Zidentyfikowany Obiekt Latający)",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "Bruford|Feels Good to Me": {
+  "discogsMaster": 199409,
+  "discogsTitle": "Feels Good To Me",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Jazz-Rock",
+   "Prog Rock",
+   "Fusion"
+  ]
+ },
+ "Bruford|Gradually Going Tornado": {
+  "discogsMaster": 116764,
+  "discogsTitle": "Gradually Going Tornado",
+  "genres": [
+   "Electronic",
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Art Rock",
+   "Prog Rock"
+  ]
+ },
+ "Bruford|One of a Kind": {
+  "discogsMaster": 185920,
+  "discogsTitle": "One Of A Kind",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock",
+   "Art Rock"
+  ]
+ },
+ "Byrds|Byrds": {
+  "discogsMaster": 465330,
+  "discogsTitle": "The Byrds",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Psychedelic Rock",
+   "Pop Rock",
+   "Classic Rock"
+  ]
+ },
+ "CMU|Open Spaces": {
+  "discogsMaster": 186622,
+  "discogsTitle": "Open Spaces",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "CMU|Space Cabaret": {
+  "discogsMaster": 187131,
+  "discogsTitle": "Space Cabaret",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Prog Rock"
+  ]
+ },
+ "COS|Postaeolian Train Robbery": {
+  "discogsMaster": 206507,
+  "discogsTitle": "Postaeolian Train Robbery",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Avantgarde",
+   "Experimental",
+   "Prog Rock",
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Cactus|Cactus": {
+  "discogsMaster": 182125,
+  "discogsTitle": "Cactus",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock"
+  ]
+ },
+ "Caedmon|Caedmon": {
+  "discogsMaster": 369323,
+  "discogsTitle": "Caedmon",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Folk"
+  ]
+ },
+ "Camel|A Nod and a Wink": {
+  "discogsMaster": 33627,
+  "discogsTitle": "A Nod And A Wink",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Camel|Breathless": {
+  "discogsMaster": 33629,
+  "discogsTitle": "Breathless",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Camel|Camel": {
+  "discogsMaster": 33556,
+  "discogsTitle": "Camel",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Camel|I Can See Your House from Here": {
+  "discogsMaster": 33644,
+  "discogsTitle": "I Can See Your House From Here",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Camel|Mirage": {
+  "discogsMaster": 33559,
+  "discogsTitle": "Mirage",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Camel|Moonmadness": {
+  "discogsMaster": 33568,
+  "discogsTitle": "Moonmadness",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Camel|Music Inspired by The Snow Goose": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Camel|Rain Dances": {
+  "discogsMaster": 33573,
+  "discogsTitle": "Rain Dances",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Art Rock"
+  ]
+ },
+ "Camel|Stationary Traveller": {
+  "discogsMaster": 33666,
+  "discogsTitle": "Stationary Traveller",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Prog Rock"
+  ]
+ },
+ "Camel|The Single Factor": {
+  "discogsMaster": 33671,
+  "discogsTitle": "The Single Factor",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Canned Heat|Future Blues": {
+  "discogsMaster": 77610,
+  "discogsTitle": "Future Blues",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Can|Can": {
+  "discogsMaster": 16897,
+  "discogsTitle": "Can",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Experimental"
+  ]
+ },
+ "Can|Tago Mago": {
+  "discogsMaster": 11512,
+  "discogsTitle": "Tago Mago",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Avantgarde"
+  ]
+ },
+ "Captain Beefheart & His Magic Band|Mirror Man": {
+  "discogsMaster": 14840,
+  "discogsTitle": "Mirror Man",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Avantgarde"
+  ]
+ },
+ "Captain Beefheart & The Magic Band|Ice Cream for Crow": {
+  "discogsMaster": 14796,
+  "discogsTitle": "Ice Cream For Crow",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Avantgarde"
+  ]
+ },
+ "Captain Beefheart & The Magic Band|Lick My Decals Off, Baby": {
+  "discogsMaster": 14803,
+  "discogsTitle": "Lick My Decals Off, Baby",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Avantgarde",
+   "Experimental"
+  ]
+ },
+ "Captain Beefheart and His Magic Band|Safe as Milk": {
+  "discogsMaster": 77399,
+  "discogsTitle": "Safe As Milk",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Rhythm & Blues",
+   "Garage Rock",
+   "Psychedelic Rock",
+   "Blues Rock"
+  ]
+ },
+ "Captain Beefheart and the Magic Band|Shiny Beast (Bat Chain Puller)": {
+  "discogsMaster": 14848,
+  "discogsTitle": "Shiny Beast (Bat Chain Puller)",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Avantgarde"
+  ]
+ },
+ "Captain Beefheart|Bluejeans & Moonbeams": {
+  "discogsMaster": 14768,
+  "discogsTitle": "Bluejeans & Moonbeams",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "Caravan|Better by Far": {
+  "discogsMaster": 33504,
+  "discogsTitle": "Better By Far",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Prog Rock"
+  ]
+ },
+ "Caravan|Blind Dog at St. Dunstan's": {
+  "discogsMaster": 33493,
+  "discogsTitle": "Blind Dog At St. Dunstans",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Prog Rock"
+  ]
+ },
+ "Caravan|Caravan": {
+  "discogsMaster": 101618,
+  "discogsTitle": "Caravan",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Caravan|Cunning Stunts": {
+  "discogsMaster": 150596,
+  "discogsTitle": "Cunning Stunts",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Prog Rock"
+  ]
+ },
+ "Caravan|For Girls Who Grow Plump in the Night": {
+  "discogsMaster": 11750,
+  "discogsTitle": "For Girls Who Grow Plump In The Night",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Caravan|If I Could Do It All Over Again, I'd Do It All Over You": {
+  "discogsMaster": 11709,
+  "discogsTitle": "If I Could Do It All Over Again, I'd Do It All Over You",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Caravan|In the Land of Grey and Pink": {
+  "discogsMaster": 653077,
+  "discogsTitle": "In The Land Of Grey And Pink",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Caravan|Live at Paris Theatre, 21 March 1975": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Caravan|The Album": {
+  "discogsMaster": 192052,
+  "discogsTitle": "The Album",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Prog Rock"
+  ]
+ },
+ "Caravan|Waterloo Lily": {
+  "discogsMaster": 33519,
+  "discogsTitle": "Waterloo Lily",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Carole King|Tapestry": {
+  "discogsMaster": 104166,
+  "discogsTitle": "Tapestry",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Vocal"
+  ]
+ },
+ "Cat Stevens|Back to Earth": {
+  "discogsMaster": 197322,
+  "discogsTitle": "Back To Earth",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Soft Rock",
+   "Pop Rock"
+  ]
+ },
+ "Cat Stevens|Buddha and the Chocolate Box": {
+  "discogsMaster": 37347,
+  "discogsTitle": "Buddha And The Chocolate Box",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Cat Stevens|Catch Bull at Four": {
+  "discogsMaster": 37180,
+  "discogsTitle": "Catch Bull At Four",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Acoustic",
+   "Pop Rock",
+   "Folk Rock",
+   "Soft Rock"
+  ]
+ },
+ "Cat Stevens|Foreigner": {
+  "discogsMaster": 37211,
+  "discogsTitle": "Foreigner",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Art Rock",
+   "Pop Rock"
+  ]
+ },
+ "Cat Stevens|Izitso": {
+  "discogsMaster": 37362,
+  "discogsTitle": "Izitso",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Folk Rock",
+   "Soft Rock",
+   "Electro"
+  ]
+ },
+ "Cat Stevens|Mona Bone Jakon": {
+  "discogsMaster": 37089,
+  "discogsTitle": "Mona Bone Jakon",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Cat Stevens|Numbers": {
+  "discogsMaster": 37425,
+  "discogsTitle": "Numbers",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Cat Stevens|Tea for the Tillerman": {
+  "discogsMaster": 37103,
+  "discogsTitle": "Tea For The Tillerman",
+  "genres": [
+   "Pop",
+   "Stage & Screen"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Cat Stevens|Teaser and the Firecat": {
+  "discogsMaster": 37157,
+  "discogsTitle": "Teaser And The Firecat",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Cat Stevens|The World of Cat Stevens": {
+  "discogsMaster": 68241,
+  "discogsTitle": "The World Of Cat Stevens",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Catapilla|Changes": {
+  "discogsMaster": 74686,
+  "discogsTitle": "Changes",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Celelalte Cuvinte|.STEM": {
+  "discogsMaster": 4122526,
+  "discogsTitle": ".Stem",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock",
+   "Progressive Metal"
+  ]
+ },
+ "Celelalte Cuvinte|Armaghedon": {
+  "discogsMaster": 426700,
+  "discogsTitle": "Armaghedon",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Heavy Metal",
+   "Thrash"
+  ]
+ },
+ "Celelalte Cuvinte|Celelalte Cuvinte": {
+  "discogsMaster": 188066,
+  "discogsTitle": "Celelalte Cuvinte",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Celelalte Cuvinte|II": {
+  "discogsMaster": 188067,
+  "discogsTitle": "II.",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Celelalte Cuvinte|Se lasă rău": {
+  "discogsMaster": 3765297,
+  "discogsTitle": "Se Lasă Rău",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Heavy Metal",
+   "Thrash"
+  ]
+ },
+ "Chick Corea|My Spanish Heart": {
+  "discogsMaster": 119937,
+  "discogsTitle": "My Spanish Heart",
+  "genres": [
+   "Jazz",
+   "Latin"
+  ],
+  "styles": [
+   "Rumba",
+   "Latin Jazz"
+  ]
+ },
+ "Chick Corea|Return to Forever": {
+  "discogsMaster": 123528,
+  "discogsTitle": "Return To Forever",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion",
+   "Latin Jazz"
+  ]
+ },
+ "Chick Corea|The Leprechaun": {
+  "discogsMaster": 119938,
+  "discogsTitle": "The Leprechaun",
+  "genres": [
+   "Jazz",
+   "Latin"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Chirco|Visitation": {
+  "discogsMaster": 353694,
+  "discogsTitle": "Visitation",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Chris Braun Band|Both Sides": {
+  "discogsMaster": 555057,
+  "discogsTitle": "Both Sides",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Cinderella|Long Cold Winter": {
+  "discogsMaster": 81347,
+  "discogsTitle": "Long Cold Winter",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal",
+   "Glam",
+   "Hard Rock"
+  ]
+ },
+ "Collegium Musicum|Konvergencie": {
+  "discogsMaster": 708656,
+  "discogsTitle": "Konvergencie",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Colosseum II|Electric Savage": {
+  "discogsMaster": 28221,
+  "discogsTitle": "Electric Savage",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Colosseum|Daughter of Time": {
+  "discogsMaster": 37469,
+  "discogsTitle": "Daughter Of Time",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Psychedelic Rock",
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Colosseum|Valentyne Suite": {
+  "discogsMaster": 37488,
+  "discogsTitle": "Valentyne Suite",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Coryell/Mouzon|Back Together Again": {
+  "discogsMaster": 39875,
+  "discogsTitle": "Back Together Again",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Coverdale · Page|Coverdale · Page": {
+  "discogsMaster": 133870,
+  "discogsTitle": "Coverdale • Page",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock"
+  ]
+ },
+ "Cravinkel|Cravinkel": {
+  "discogsMaster": 530278,
+  "discogsTitle": "Cravinkel",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Krautrock"
+  ]
+ },
+ "Cream|Disraeli Gears": {
+  "discogsMaster": 35685,
+  "discogsTitle": "Disraeli Gears",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Blues Rock"
+  ]
+ },
+ "Cream|Goodbye": {
+  "discogsMaster": 35695,
+  "discogsTitle": "Goodbye",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Cream|Wheels of Fire": {
+  "discogsMaster": 35706,
+  "discogsTitle": "Wheels Of Fire",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Psychedelic Rock",
+   "Classic Rock"
+  ]
+ },
+ "Czerwone Gitary|Na fujarce": {
+  "discogsMaster": 490128,
+  "discogsTitle": "Na Fujarce",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Czesław Niemen|Enigmatic": {
+  "discogsMaster": 165140,
+  "discogsTitle": "Enigmatic",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Fusion",
+   "Prog Rock"
+  ]
+ },
+ "Czesław Niemen|Idée Fixe": {
+  "discogsMaster": 507308,
+  "discogsTitle": "Idée Fixe",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Experimental",
+   "Fusion"
+  ]
+ },
+ "Călin Pop & Marius Pop|In-Fusion": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Călin Pop|Dor de primăvară": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Călin Pop|Fără filtru": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Călin Pop|Sundeva": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Daevid Allen|Banana Moon": {
+  "discogsMaster": 30823,
+  "discogsTitle": "Banana Moon",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Daevid Allen|Bananamoon": {
+  "discogsMaster": 30823,
+  "discogsTitle": "Banana Moon",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Daevid Allen|Now Is the Happiest Time of Your Life": {
+  "discogsMaster": 30861,
+  "discogsTitle": "Now Is The Happiest Time Of Your Life",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Darryl Way's Wolf|Canis Lupus": {
+  "discogsMaster": 129940,
+  "discogsTitle": "Canis Lupus",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Darryl Way's Wolf|Night Music": {
+  "discogsMaster": 384545,
+  "discogsTitle": "Night Music",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "David Bowie|David Bowie (Space Oddity)": {
+  "discogsMaster": 1069435,
+  "discogsTitle": "David Bowie",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Novelty",
+   "Music Hall",
+   "Folk",
+   "Pop Rock"
+  ]
+ },
+ "David Bowie|Low": {
+  "discogsMaster": 22382,
+  "discogsTitle": "Low",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Ambient",
+   "Experimental"
+  ]
+ },
+ "David Bowie|Scary Monsters": {
+  "discogsMaster": 30425,
+  "discogsTitle": "Scary Monsters",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Art Rock",
+   "Pop Rock"
+  ]
+ },
+ "David Bowie|The Man Who Sold the World": {
+  "discogsMaster": 1929,
+  "discogsTitle": "The Man Who Sold The World",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Psychedelic Rock",
+   "Glam"
+  ]
+ },
+ "David Byrne & Brian Eno|Everything That Happens Will Happen Today": {
+  "discogsMaster": 32505,
+  "discogsTitle": "Everything That Happens Will Happen Today",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock"
+  ]
+ },
+ "David Sylvian & Holger Czukay|Plight & Premonition": {
+  "discogsMaster": 23220,
+  "discogsTitle": "Plight & Premonition",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Ambient",
+   "Abstract",
+   "Experimental"
+  ]
+ },
+ "Dead Can Dance|Dionysus": {
+  "discogsMaster": 1446356,
+  "discogsTitle": "Dionysus",
+  "genres": [
+   "Electronic",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Modern Classical",
+   "Tribal",
+   "Darkwave"
+  ]
+ },
+ "Decameron|Mammoth Special": {
+  "discogsMaster": 397851,
+  "discogsTitle": "Mammoth Special",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Deep Purple|Burn": {
+  "discogsMaster": 2534,
+  "discogsTitle": "Burn",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal",
+   "Blues Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Deep Purple|In Rock": {
+  "discogsMaster": 1439,
+  "discogsTitle": "Deep Purple In Rock",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Rock & Roll"
+  ]
+ },
+ "Deep Purple|Made in Europe": {
+  "discogsMaster": 2966,
+  "discogsTitle": "Made In Europe",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Deep Purple|Made in Japan": {
+  "discogsMaster": 896838,
+  "discogsTitle": "Made In Japan",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Classic Rock",
+   "Pop Rock"
+  ]
+ },
+ "Deep Purple|Purpendicular": {
+  "discogsMaster": 10438,
+  "discogsTitle": "Purpendicular",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Deep Purple|Slaves and Masters": {
+  "discogsMaster": 7041,
+  "discogsTitle": "Slaves And Masters",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Deep Purple|The Battle Rages On...": {
+  "discogsMaster": 10463,
+  "discogsTitle": "The Battle Rages On...",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Deep Purple|The House of Blue Light": {
+  "discogsMaster": 6116,
+  "discogsTitle": "The House Of Blue Light",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Classic Rock"
+  ]
+ },
+ "Dies Irae|First": {
+  "discogsMaster": 30283,
+  "discogsTitle": "First",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Psychedelic Rock",
+   "Blues Rock",
+   "Krautrock"
+  ]
+ },
+ "Dire Straits|Alchemy": {
+  "discogsMaster": 23669,
+  "discogsTitle": "Alchemy - Dire Straits Live",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock"
+  ]
+ },
+ "Dire Straits|Dire Straits": {
+  "discogsMaster": 23759,
+  "discogsTitle": "Dire Straits",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Classic Rock"
+  ]
+ },
+ "Dire Straits|Love over Gold": {
+  "discogsMaster": 23798,
+  "discogsTitle": "Love Over Gold",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock"
+  ]
+ },
+ "Dire Straits|On Every Street": {
+  "discogsMaster": 23875,
+  "discogsTitle": "On Every Street",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Classic Rock"
+  ]
+ },
+ "Doctors of Madness|Late Night Movies, All Night Brainstorms": {
+  "discogsMaster": 187935,
+  "discogsTitle": "Late Night Movies, All Night Brainstorms",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Power Pop",
+   "Punk"
+  ]
+ },
+ "Dream Theater|A View from the Top of the World": {
+  "discogsMaster": 2347063,
+  "discogsTitle": "A View From The Top Of The World",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Progressive Metal"
+  ]
+ },
+ "Dream Theater|Metropolis Pt. 2: Scenes from a Memory": {
+  "discogsMaster": 52092,
+  "discogsTitle": "Metropolis Pt. 2: Scenes From A Memory",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Progressive Metal"
+  ]
+ },
+ "Dust|Dust": {
+  "discogsMaster": 94779,
+  "discogsTitle": "Dust",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Dust|Hard Attack": {
+  "discogsMaster": 94781,
+  "discogsTitle": "Hard Attack",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "East of Eden|Jig-a-Jig": {
+  "discogsMaster": 221755,
+  "discogsTitle": "Jig-A-Jig",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock"
+  ]
+ },
+ "East of Eden|Snafu": {
+  "discogsMaster": 184004,
+  "discogsTitle": "Snafu",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "East|Hűség": {
+  "discogsMaster": 155645,
+  "discogsTitle": "Hűség",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "East|Játékok": {
+  "discogsMaster": 155644,
+  "discogsTitle": "Játékok",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "East|Rések a falon": {
+  "discogsMaster": 155646,
+  "discogsTitle": "Rések A Falon",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Prog Rock"
+  ]
+ },
+ "Edda Művek|Edda Művek 1.": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Edda Művek|Edda Művek 2.": {
+  "discogsMaster": 359329,
+  "discogsTitle": "Edda Művek 2.",
+  "genres": [
+   "Rock",
+   "Stage & Screen"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Edda Művek|Gyere őrült!": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Edda Művek|Koncert 1985": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Edda Művek|Változó idők": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Edgar Froese|Aqua": {
+  "discogsMaster": 21689,
+  "discogsTitle": "Aqua",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Berlin-School",
+   "Ambient"
+  ]
+ },
+ "Egg|The Civil Surface": {
+  "discogsMaster": 2996,
+  "discogsTitle": "The Civil Surface",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Egg|The Polite Force": {
+  "discogsMaster": 3002,
+  "discogsTitle": "The Polite Force",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Electric Light Orchestra|Eldorado": {
+  "discogsMaster": 21685,
+  "discogsTitle": "Eldorado - A Symphony By The Electric Light Orchestra",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Symphonic Rock"
+  ]
+ },
+ "Eloy|Dawn": {
+  "discogsMaster": 42574,
+  "discogsTitle": "Dawn",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Eloy|Ocean": {
+  "discogsMaster": 42576,
+  "discogsTitle": "Ocean",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Krautrock"
+  ]
+ },
+ "Eloy|Silent Cries and Mighty Echoes": {
+  "discogsMaster": 42580,
+  "discogsTitle": "Silent Cries And Mighty Echoes",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Prog Rock"
+  ]
+ },
+ "Eloy|Time to Turn": {
+  "discogsMaster": 42583,
+  "discogsTitle": "Time To Turn",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Space Rock"
+  ]
+ },
+ "Elton John|Captain Fantastic and the Brown Dirt Cowboy": {
+  "discogsMaster": 30569,
+  "discogsTitle": "Captain Fantastic And The Brown Dirt Cowboy",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Elton John|Songs from the West Coast": {
+  "discogsMaster": 126938,
+  "discogsTitle": "Songs From The West Coast",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Symphonic Rock",
+   "Soft Rock"
+  ]
+ },
+ "Emerson, Lake & Palmer|Brain Salad Surgery": {
+  "discogsMaster": 11997,
+  "discogsTitle": "Brain Salad Surgery",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Avantgarde",
+   "Prog Rock"
+  ]
+ },
+ "Emerson, Lake & Palmer|Tarkus": {
+  "discogsMaster": 11871,
+  "discogsTitle": "Tarkus",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Energit|Energit": {
+  "discogsMaster": 362070,
+  "discogsTitle": "Energit",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Funk",
+   "Jazz-Rock"
+  ]
+ },
+ "Epitaph|Handicap": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Epitaph|Stop, Look and Listen": {
+  "discogsMaster": 389802,
+  "discogsTitle": "Stop Look And Listen",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Hard Rock",
+   "Prog Rock",
+   "Blues Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Eric Clapton|Journeyman": {
+  "discogsMaster": 79040,
+  "discogsTitle": "Journeyman",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Classic Rock"
+  ]
+ },
+ "Erlend Krauser|Last Discoveries": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Eroc|Eroc": {
+  "discogsMaster": 30534,
+  "discogsTitle": "Eroc",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Experimental",
+   "Prog Rock",
+   "Ambient"
+  ]
+ },
+ "Eroc|Eroc 3": {
+  "discogsMaster": 193026,
+  "discogsTitle": "Eroc 3",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Experimental",
+   "Psychedelic Rock"
+  ]
+ },
+ "Europe|The Final Countdown": {
+  "discogsMaster": 61559,
+  "discogsTitle": "The Final Countdown",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Arena Rock"
+  ]
+ },
+ "Eurythmics|In the Garden": {
+  "discogsMaster": 51965,
+  "discogsTitle": "In The Garden",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "New Wave"
+  ]
+ },
+ "Eurythmics|Revenge": {
+  "discogsMaster": 72611,
+  "discogsTitle": "Revenge",
+  "genres": [
+   "Electronic",
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Synth-pop"
+  ]
+ },
+ "Experimental Q2|Reflux": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "FFN|Un joc": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "FFN|Zece pași": {
+  "discogsMaster": 348349,
+  "discogsTitle": "Zece Pași",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "FFN|Zi cu zi": {
+  "discogsMaster": 1264074,
+  "discogsTitle": "Zi Cu Zi",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Psychedelic Rock",
+   "Classic Rock"
+  ]
+ },
+ "Fairport Convention|What We Did on Our Holidays": {
+  "discogsMaster": 41476,
+  "discogsTitle": "What We Did On Our Holidays",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Family|Anyway...": {
+  "discogsMaster": 102016,
+  "discogsTitle": "Anyway",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Family|Music in a Doll's House": {
+  "discogsMaster": 60032,
+  "discogsTitle": "Music In A Doll's House",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Faust|Faust": {
+  "discogsMaster": 28039,
+  "discogsTitle": "Faust",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Art Rock",
+   "Avantgarde",
+   "Experimental"
+  ]
+ },
+ "Faust|Faust So Far": {
+  "discogsMaster": 28068,
+  "discogsTitle": "So Far",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Psychedelic Rock",
+   "Experimental"
+  ]
+ },
+ "Faust|So Far": {
+  "discogsMaster": 28068,
+  "discogsTitle": "So Far",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Psychedelic Rock",
+   "Experimental"
+  ]
+ },
+ "Faust|Tapes": {
+  "discogsMaster": 28083,
+  "discogsTitle": "The Faust Tapes",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Experimental"
+  ]
+ },
+ "Fermáta|Generation": {
+  "discogsMaster": 741919,
+  "discogsTitle": "Generation",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock"
+  ]
+ },
+ "Fermáta|Huascaran": {
+  "discogsMaster": 144218,
+  "discogsTitle": "Huascaran",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Fermáta|Pieseň z hôľ": {
+  "discogsMaster": 638417,
+  "discogsTitle": "Fermáta / Pieseň Z Hôľ",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock"
+  ]
+ },
+ "Finch|Glory of the Inner Force / Galleons of Passion": {
+  "discogsMaster": 117960,
+  "discogsTitle": "Glory Of The Inner Force / Galleons Of Passion",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Fish|Sunsets on Empire": {
+  "discogsMaster": 13061,
+  "discogsTitle": "Sunsets On Empire",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Fish|Vigil in a Wilderness of Mirrors": {
+  "discogsMaster": 17884,
+  "discogsTitle": "Vigil In A Wilderness Of Mirrors",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Symphonic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Flairck|Circus": {
+  "discogsMaster": 236264,
+  "discogsTitle": "Circus",
+  "genres": [
+   "Rock",
+   "Classical",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Neo-Classical",
+   "Folk"
+  ]
+ },
+ "Flairck|The Lady's Back": {
+  "discogsMaster": 835519,
+  "discogsTitle": "The Lady's Back",
+  "genres": [
+   "Rock",
+   "Classical",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk",
+   "Neofolk",
+   "Neo-Classical"
+  ]
+ },
+ "Fleetwood Mac|Then Play On": {
+  "discogsMaster": 38756,
+  "discogsTitle": "Then Play On",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Fläsket Brinner|Fläsket": {
+  "discogsMaster": 435165,
+  "discogsTitle": "Fläsket",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Folk",
+   "Prog Rock"
+  ]
+ },
+ "Focus|At the Rainbow": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Focus|Focus 3": {
+  "discogsMaster": 54710,
+  "discogsTitle": "Focus 3",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Focus|Hamburger Concerto": {
+  "discogsMaster": 54731,
+  "discogsTitle": "Hamburger Concerto",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Focus|Moving Waves": {
+  "discogsMaster": 304496,
+  "discogsTitle": "Moving Waves",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Symphonic Rock"
+  ]
+ },
+ "Foreigner|Foreigner": {
+  "discogsMaster": 82366,
+  "discogsTitle": "Foreigner",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock"
+  ]
+ },
+ "Frank Marino & Mahogany Rush|World Anthem": {
+  "discogsMaster": 129349,
+  "discogsTitle": "World Anthem",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock",
+   "Prog Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Frank Zappa|Apostrophe (')": {
+  "discogsMaster": 35793,
+  "discogsTitle": "Apostrophe (')",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Jazz-Rock",
+   "Fusion",
+   "Avantgarde"
+  ]
+ },
+ "Frank Zappa|One Size Fits All": {
+  "discogsMaster": 35863,
+  "discogsTitle": "One Size Fits All",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Avantgarde",
+   "Prog Rock"
+  ]
+ },
+ "Frank Zappa|Sheik Yerbouti": {
+  "discogsMaster": 36034,
+  "discogsTitle": "Sheik Yerbouti",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Funk / Soul",
+   "Pop"
+  ],
+  "styles": [
+   "Parody",
+   "Prog Rock",
+   "Blues Rock",
+   "Doo Wop",
+   "Avantgarde"
+  ]
+ },
+ "Frank Zappa|Ship Arriving Too Late to Save a Drowning Witch": {
+  "discogsMaster": 36094,
+  "discogsTitle": "Ship Arriving Too Late To Save A Drowning Witch",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Novelty",
+   "Avantgarde",
+   "Parody",
+   "Fusion",
+   "Art Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Frank Zappa|Tinseltown Rebellion": {
+  "discogsMaster": 36058,
+  "discogsTitle": "Tinsel Town Rebellion",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "Prog Rock"
+  ]
+ },
+ "Frank Zappa|Waka/Jawaka": {
+  "discogsMaster": 35744,
+  "discogsTitle": "Waka / Jawaka - Hot Rats",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock"
+  ]
+ },
+ "Frank Zappa|Zoot Allures": {
+  "discogsMaster": 35883,
+  "discogsTitle": "Zoot Allures",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Avantgarde",
+   "Prog Rock"
+  ]
+ },
+ "Fred Frith|Speechless": {
+  "discogsMaster": 54837,
+  "discogsTitle": "Speechless",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Experimental",
+   "Avantgarde",
+   "Free Improvisation"
+  ]
+ },
+ "Freddie Mercury|Mr. Bad Guy": {
+  "discogsMaster": 37935,
+  "discogsTitle": "Mr. Bad Guy",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Fripp & Eno|Evening Star": {
+  "discogsMaster": 9799,
+  "discogsTitle": "Evening Star",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Experimental",
+   "Ambient"
+  ]
+ },
+ "Fruupp|Future Legends": {
+  "discogsMaster": 241937,
+  "discogsTitle": "Future Legends",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Gang of Four|Solid Gold": {
+  "discogsMaster": 6325,
+  "discogsTitle": "Solid Gold",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "New Wave",
+   "Post-Punk"
+  ]
+ },
+ "Genesis|A Trick of the Tail": {
+  "discogsMaster": 28748,
+  "discogsTitle": "A Trick Of The Tail",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Genesis|Foxtrot": {
+  "discogsMaster": 28853,
+  "discogsTitle": "Foxtrot",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Art Rock"
+  ]
+ },
+ "Genesis|The Lamb Lies Down on Broadway": {
+  "discogsMaster": 29256,
+  "discogsTitle": "The Lamb Lies Down On Broadway",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Art Rock"
+  ]
+ },
+ "Gentle Giant|Acquiring the Taste": {
+  "discogsMaster": 15438,
+  "discogsTitle": "Acquiring The Taste",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Gentle Giant|Free Hand": {
+  "discogsMaster": 15454,
+  "discogsTitle": "Free Hand",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Gentle Giant|Gentle Giant": {
+  "discogsMaster": 1236687,
+  "discogsTitle": "Gentle Giant",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Pop Rock",
+   "Classic Rock",
+   "Art Rock"
+  ]
+ },
+ "Gentle Giant|Octopus": {
+  "discogsMaster": 15513,
+  "discogsTitle": "Octopus",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Gnidrolog|...In Spite of Harry's Toe-Nail": {
+  "discogsMaster": 194147,
+  "discogsTitle": "...In Spite Of Harry's Toe-Nail",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Gnidrolog|Lady Lake": {
+  "discogsMaster": 25435,
+  "discogsTitle": "Lady Lake",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "GoGo Penguin|Fanfares": {
+  "discogsMaster": 961693,
+  "discogsTitle": "Fanfares",
+  "genres": [
+   "Jazz",
+   "Classical"
+  ],
+  "styles": [
+   "Contemporary Jazz",
+   "Ambient",
+   "Experimental"
+  ]
+ },
+ "Golden Earring|Together": {
+  "discogsMaster": 62370,
+  "discogsTitle": "Together",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gong|2032": {
+  "discogsMaster": 183833,
+  "discogsTitle": "2032",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock"
+  ]
+ },
+ "Gong|Angel's Egg": {
+  "discogsMaster": 27664,
+  "discogsTitle": "Angel's Egg (Radio Gnome Invisible Part 2)",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gong|Camembert Électrique": {
+  "discogsMaster": 27622,
+  "discogsTitle": "Camembert Electrique",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gong|Flying Teapot": {
+  "discogsMaster": 27681,
+  "discogsTitle": "Flying Teapot (Radio Gnome Invisible Part 1)",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gong|Gazeuse!": {
+  "discogsMaster": 27710,
+  "discogsTitle": "Gazeuse!",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gong|Gong est mort, vive Gong": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Gong|I See You": {
+  "discogsMaster": 761580,
+  "discogsTitle": "I See You",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Space Rock"
+  ]
+ },
+ "Gong|Live Etc.": {
+  "discogsMaster": 27770,
+  "discogsTitle": "Live Etc.",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gong|Live au Bataclan 1973": {
+  "discogsMaster": 27872,
+  "discogsTitle": "Live Au Bataclan 1973",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gong|Magick Brother": {
+  "discogsMaster": 27604,
+  "discogsTitle": "Magick Brother",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Gong|Rejoice! I'm Dead!": {
+  "discogsMaster": 1060773,
+  "discogsTitle": "Rejoice! I'm Dead!",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gong|Shamal": {
+  "discogsMaster": 25501,
+  "discogsTitle": "Shamal",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Gong|Shapeshifter": {
+  "discogsMaster": 27917,
+  "discogsTitle": "Shapeshifter",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Psychedelic Rock",
+   "Fusion",
+   "Prog Rock"
+  ]
+ },
+ "Gong|You": {
+  "discogsMaster": 27696,
+  "discogsTitle": "You",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gong|Zero to Infinity": {
+  "discogsMaster": 340870,
+  "discogsTitle": "Zero To Infinity",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Gordon Lightfoot|Dream Street Rose": {
+  "discogsMaster": 137973,
+  "discogsTitle": "Dream Street Rose",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Grateful Dead|Blues for Allah": {
+  "discogsMaster": 18456,
+  "discogsTitle": "Blues For Allah",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Folk Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Gravy Train|Gravy Train": {
+  "discogsMaster": 230012,
+  "discogsTitle": "Gravy Train",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Grobschnitt|Ballermann": {
+  "discogsMaster": 28839,
+  "discogsTitle": "Ballermann",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Grobschnitt|Jumbo": {
+  "discogsMaster": 28845,
+  "discogsTitle": "Jumbo",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Groundhogs|Split / Who Will Save the World?": {
+  "discogsMaster": 101396,
+  "discogsTitle": "Split",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic",
+   "Blues Rock"
+  ]
+ },
+ "Gunesh|Gunesh": {
+  "discogsMaster": 1197145,
+  "discogsTitle": "Гунеш = Gunesh ",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Fusion",
+   "Prog Rock",
+   "Folk"
+  ]
+ },
+ "Guru Guru|Hinten": {
+  "discogsMaster": 3412,
+  "discogsTitle": "Hinten",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Space Rock"
+  ]
+ },
+ "Guru Guru|Tango Fango": {
+  "discogsMaster": 3460,
+  "discogsTitle": "Tango Fango",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Guru Guru|This Is Guru Guru": {
+  "discogsMaster": 1220621,
+  "discogsTitle": "This Is Guru Guru",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Guru Guru|UFO": {
+  "discogsMaster": 3403,
+  "discogsTitle": "UFO",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Space Rock",
+   "Experimental"
+  ]
+ },
+ "Harvey Mandel|The Snake": {
+  "discogsMaster": 300548,
+  "discogsTitle": "The Snake",
+  "genres": [
+   "Rock",
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Funk",
+   "Jazz-Rock"
+  ]
+ },
+ "Hatfield and the North|Hatfield and the North": {
+  "discogsMaster": 4248,
+  "discogsTitle": "Hatfield And The North",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Hatfield and the North|The Rotters' Club": {
+  "discogsMaster": 4239,
+  "discogsTitle": "The Rotters' Club",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Hawkwind|Masters of the Universe": {
+  "discogsMaster": 28026,
+  "discogsTitle": "Masters Of The Universe",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Psychedelic Rock",
+   "Acid Rock",
+   "Classic Rock"
+  ]
+ },
+ "Hen Ogledd|Free Humans": {
+  "discogsMaster": 1811358,
+  "discogsTitle": "Free Humans",
+  "genres": [
+   "Electronic",
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Indie Pop",
+   "Experimental"
+  ]
+ },
+ "Henry Cow|In Praise of Learning": {
+  "discogsMaster": 66004,
+  "discogsTitle": "In Praise Of Learning",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Avantgarde",
+   "Art Rock"
+  ]
+ },
+ "Henry Cow|Legend": {
+  "discogsMaster": 65994,
+  "discogsTitle": "The Henry Cow Legend",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock"
+  ]
+ },
+ "High Tide|Sea Shanties": {
+  "discogsMaster": 75334,
+  "discogsTitle": "Sea Shanties",
+  "genres": [
+   "Rock",
+   "Classical"
+  ],
+  "styles": [
+   "Art Rock",
+   "Hard Rock",
+   "Psychedelic Rock",
+   "Prog Rock",
+   "Baroque",
+   "Heavy Metal"
+  ]
+ },
+ "Hobo Blues Band|Középeurópai Hobo Blues": {
+  "discogsMaster": 379906,
+  "discogsTitle": "Középeurópai Hobo Blues",
+  "genres": [
+   "Blues"
+  ],
+  "styles": [
+   "Rhythm & Blues"
+  ]
+ },
+ "Hobo Blues Band|Még élünk": {
+  "discogsMaster": 379907,
+  "discogsTitle": "Még Élünk",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "Hobo Blues Band|Vadászat": {
+  "discogsMaster": 297653,
+  "discogsTitle": "Vadászat",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Art Rock",
+   "Rhythm & Blues",
+   "Prog Rock"
+  ]
+ },
+ "Holger Czukay, Jah Wobble, Jaki Liebezeit|Full Circle": {
+  "discogsMaster": 14116,
+  "discogsTitle": "Full Circle",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Electro",
+   "Experimental",
+   "Dub"
+  ]
+ },
+ "Holger Czukay|Rome Remains Rome / Der Osten ist Rot": {
+  "discogsMaster": 23155,
+  "discogsTitle": "Rome Remains Rome / Der Osten Ist Rot",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Electro",
+   "Experimental",
+   "Krautrock",
+   "Art Rock"
+  ]
+ },
+ "Holograf|Holograf 2": {
+  "discogsMaster": 381608,
+  "discogsTitle": "2",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Hopper/Dean/Tippett/Gallivan|Cruel but Fair": {
+  "discogsMaster": 290657,
+  "discogsTitle": "Cruel But Fair",
+  "genres": [
+   "Electronic",
+   "Jazz"
+  ],
+  "styles": [
+   "Experimental",
+   "Fusion",
+   "Free Improvisation"
+  ]
+ },
+ "Hölderlin|Hölderlins Traum": {
+  "discogsMaster": 9534,
+  "discogsTitle": "Hölderlins Traum",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Art Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Ian Anderson|Homo Erraticus": {
+  "discogsMaster": 678539,
+  "discogsTitle": "Homo Erraticus",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Folk Rock"
+  ]
+ },
+ "Ian Anderson|Plays the Orchestral Jethro Tull": {
+  "discogsMaster": 292679,
+  "discogsTitle": "Plays The Orchestral Jethro Tull",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Symphonic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Ian Anderson|Rupi's Dance": {
+  "discogsMaster": 344904,
+  "discogsTitle": "Rupi's Dance",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Ian Anderson|The Secret Language of Birds": {
+  "discogsMaster": 250013,
+  "discogsTitle": "The Secret Language Of Birds",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Acoustic"
+  ]
+ },
+ "Ian Anderson|Walk into Light": {
+  "discogsMaster": 114478,
+  "discogsTitle": "Walk Into Light",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Synth-pop"
+  ]
+ },
+ "Implant pentru Refuz|Acustic (Live@Unirii15)": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Implant pentru Refuz|Cartography": {
+  "discogsMaster": 823094,
+  "discogsTitle": "Cartography",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hardcore",
+   "Nu Metal"
+  ]
+ },
+ "Infel Gamothrate|Music for the Best Men": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Ioan Gyuri Pascu|12 ani, 12 balade": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Ioan Gyuri Pascu|Gânduri nevinovate": {
+  "discogsMaster": 433128,
+  "discogsTitle": "Gânduri Nevinovate",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Ioan Gyuri Pascu|Jocul de-a joaca": {
+  "discogsMaster": 829866,
+  "discogsTitle": "Jocul De-a Joaca",
+  "genres": [
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Ioan Gyuri Pascu|La jumătatea vieții": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Ioan Gyuri Pascu|Mașina cu jazzolină": {
+  "discogsMaster": 473504,
+  "discogsTitle": "Mașina Cu Jazzolină",
+  "genres": [
+   "Rock",
+   "Reggae"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Reggae-Pop"
+  ]
+ },
+ "Ioan Gyuri Pascu|Prinde o stea": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Ioan Gyuri Pascu|Stângul de a visa": {
+  "discogsMaster": 738139,
+  "discogsTitle": "Stângul De A Visa",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Soft Rock",
+   "Blues Rock",
+   "Pop Rock"
+  ]
+ },
+ "Iris|Iris IV": {
+  "discogsMaster": 402816,
+  "discogsTitle": "IV",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Iris|Lumea toată e un circ": {
+  "discogsMaster": 1459304,
+  "discogsTitle": "Lumea Toată E Un Circ",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Iris|Nu te opri!": {
+  "discogsMaster": 402817,
+  "discogsTitle": "Nu Te Opri",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Iron Butterfly|Heavy": {
+  "discogsMaster": 49075,
+  "discogsTitle": "Heavy",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock"
+  ]
+ },
+ "Iron Butterfly|In-A-Gadda-Da-Vida": {
+  "discogsMaster": 49058,
+  "discogsTitle": "In-A-Gadda-Da-Vida",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Experimental",
+   "Classic Rock"
+  ]
+ },
+ "Iron Butterfly|Live": {
+  "discogsMaster": 49065,
+  "discogsTitle": "Live",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Hard Rock"
+  ]
+ },
+ "Iron Maiden|Iron Maiden": {
+  "discogsMaster": 14394,
+  "discogsTitle": "Iron Maiden",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Iron Maiden|Killers": {
+  "discogsMaster": 4068163,
+  "discogsTitle": "Killers",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal",
+   "Hard Rock"
+  ]
+ },
+ "Iron Maiden|Piece of Mind": {
+  "discogsMaster": 18823,
+  "discogsTitle": "Piece Of Mind",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Iron Maiden|Powerslave": {
+  "discogsMaster": 18917,
+  "discogsTitle": "Powerslave",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Iron Maiden|Seventh Son of a Seventh Son": {
+  "discogsMaster": 19182,
+  "discogsTitle": "Seventh Son Of A Seventh Son",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Iron Maiden|Somewhere in Time": {
+  "discogsMaster": 19132,
+  "discogsTitle": "Somewhere In Time",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Isaac Hayes|Black Moses": {
+  "discogsMaster": 122054,
+  "discogsTitle": "Black Moses",
+  "genres": [
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Soul"
+  ]
+ },
+ "Isaac Hayes|Hot Buttered Soul": {
+  "discogsMaster": 52968,
+  "discogsTitle": "Hot Buttered Soul",
+  "genres": [
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Soul",
+   "Funk"
+  ]
+ },
+ "J.J. Cale|#8": {
+  "discogsMaster": 36261,
+  "discogsTitle": "#8",
+  "genres": [
+   "Rock",
+   "Blues",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "J.J. Cale|5": {
+  "discogsMaster": 36244,
+  "discogsTitle": "5",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Blues Rock"
+  ]
+ },
+ "J.J. Cale|Naturally": {
+  "discogsMaster": 36220,
+  "discogsTitle": "Naturally",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": []
+ },
+ "J.J. Cale|Roll On": {
+  "discogsMaster": 1164280,
+  "discogsTitle": "Roll On",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Country Rock",
+   "Pop Rock"
+  ]
+ },
+ "J.J. Cale|Shades": {
+  "discogsMaster": 36248,
+  "discogsTitle": "Shades",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Folk Rock"
+  ]
+ },
+ "J.J. Cale|To Tulsa and Back": {
+  "discogsMaster": 300311,
+  "discogsTitle": "To Tulsa And Back",
+  "genres": [
+   "Rock",
+   "Latin",
+   "Blues",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Country Blues",
+   "Blues Rock",
+   "Acoustic",
+   "Bluegrass",
+   "Classic Rock",
+   "Bossanova"
+  ]
+ },
+ "Jack Bruce & Robin Trower|Seven Moons": {
+  "discogsMaster": 427500,
+  "discogsTitle": "Seven Moons",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "Jaco Pastorius|Jaco Pastorius": {
+  "discogsMaster": 49071,
+  "discogsTitle": "Jaco Pastorius",
+  "genres": [
+   "Jazz",
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Funk"
+  ]
+ },
+ "Jane|Between Heaven and Hell": {
+  "discogsMaster": 141485,
+  "discogsTitle": "Between Heaven And Hell",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Jane|Here We Are": {
+  "discogsMaster": 28930,
+  "discogsTitle": "Here We Are",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Jane|Lady": {
+  "discogsMaster": 206553,
+  "discogsTitle": "Lady",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Janis Joplin|Pearl": {
+  "discogsMaster": 72235,
+  "discogsTitle": "Pearl",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Soul"
+  ]
+ },
+ "Jeff Beck with the Jan Hammer Group|Live": {
+  "discogsMaster": 93812,
+  "discogsTitle": "Live",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Jeff Beck|Wired": {
+  "discogsMaster": 93806,
+  "discogsTitle": "Wired",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Funk",
+   "Fusion"
+  ]
+ },
+ "Jeff Beck|You Had It Coming": {
+  "discogsMaster": 158918,
+  "discogsTitle": "You Had It Coming",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "Post Rock",
+   "Avantgarde"
+  ]
+ },
+ "Jenghiz Khan|Well Cut": {
+  "discogsMaster": 396868,
+  "discogsTitle": "Well Cut",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Jerry Harrison|Casual Gods": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Jethro Tull|20 Years of Jethro Tull": {
+  "discogsMaster": 964809,
+  "discogsTitle": "20 Years Of Jethro Tull",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Jethro Tull|A": {
+  "discogsMaster": 38345,
+  "discogsTitle": "A",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|A Little Light Music": {
+  "discogsMaster": 122103,
+  "discogsTitle": "A Little Light Music",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Blues Rock",
+   "Acoustic"
+  ]
+ },
+ "Jethro Tull|Aqualung": {
+  "discogsMaster": 38184,
+  "discogsTitle": "Aqualung",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|Benefit": {
+  "discogsMaster": 38193,
+  "discogsTitle": "Benefit",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Folk Rock"
+  ]
+ },
+ "Jethro Tull|Catfish Rising": {
+  "discogsMaster": 167377,
+  "discogsTitle": "Catfish Rising",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Jethro Tull|Crest of a Knave": {
+  "discogsMaster": 38214,
+  "discogsTitle": "Crest Of A Knave",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|Curious Ruminant": {
+  "discogsMaster": 3772913,
+  "discogsTitle": "Curious Ruminant",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock",
+   "Folk Rock"
+  ]
+ },
+ "Jethro Tull|J-Tull Dot Com": {
+  "discogsMaster": 285405,
+  "discogsTitle": "J-Tull Dot Com",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|Living in the Past": {
+  "discogsMaster": 38226,
+  "discogsTitle": "Living In The Past",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|Minstrel in the Gallery": {
+  "discogsMaster": 38244,
+  "discogsTitle": "Minstrel In The Gallery",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|Original Masters": {
+  "discogsMaster": 38251,
+  "discogsTitle": "Original Masters",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Folk Rock",
+   "Blues Rock",
+   "Classic Rock"
+  ]
+ },
+ "Jethro Tull|Rock Island": {
+  "discogsMaster": 38276,
+  "discogsTitle": "Rock Island",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Jethro Tull|Roots to Branches": {
+  "discogsMaster": 209115,
+  "discogsTitle": "Roots To Branches",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Jethro Tull|RökFlöte": {
+  "discogsMaster": 3065996,
+  "discogsTitle": "RökFlöte",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Folk",
+   "Folk Rock"
+  ]
+ },
+ "Jethro Tull|Stormwatch": {
+  "discogsMaster": 38293,
+  "discogsTitle": "Stormwatch",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|The Broadsword and the Beast": {
+  "discogsMaster": 38299,
+  "discogsTitle": "The Broadsword And The Beast",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|The Zealot Gene": {
+  "discogsMaster": 2482801,
+  "discogsTitle": "The Zealot Gene",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|Thick as a Brick": {
+  "discogsMaster": 38308,
+  "discogsTitle": "Thick As A Brick",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Jethro Tull|This Was": {
+  "discogsMaster": 38317,
+  "discogsTitle": "This Was",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "Jethro Tull|Too Old to Rock 'n' Roll: Too Young to Die!": {
+  "discogsMaster": 38321,
+  "discogsTitle": "Too Old To Rock 'N' Roll: Too Young To Die!",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Blues Rock",
+   "Folk Rock"
+  ]
+ },
+ "Jethro Tull|War Child": {
+  "discogsMaster": 38334,
+  "discogsTitle": "War Child",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Joan Baez|From Every Stage": {
+  "discogsMaster": 210766,
+  "discogsTitle": "From Every Stage",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Joan Baez|In Concert": {
+  "discogsMaster": 129746,
+  "discogsTitle": "In Concert",
+  "genres": [
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk"
+  ]
+ },
+ "Joan Baez|The Joan Baez Ballad Book": {
+  "discogsMaster": 210767,
+  "discogsTitle": "The Joan Baez Ballad Book",
+  "genres": [
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk"
+  ]
+ },
+ "Joe Walsh|But Seriously, Folks...": {
+  "discogsMaster": 117293,
+  "discogsTitle": "\"But Seriously, Folks...\"",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock",
+   "Pop Rock",
+   "Soft Rock",
+   "Classic Rock"
+  ]
+ },
+ "Joe Walsh|There Goes the Neighborhood": {
+  "discogsMaster": 142649,
+  "discogsTitle": "There Goes The Neighborhood",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Folk Rock"
+  ]
+ },
+ "Joe Zawinul|Faces & Places": {
+  "discogsMaster": 52906,
+  "discogsTitle": "Faces & Places",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion",
+   "Afrobeat"
+  ]
+ },
+ "John Handy|Where Go the Boats": {
+  "discogsMaster": 285622,
+  "discogsTitle": "Where Go The Boats",
+  "genres": [
+   "Jazz",
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Jazz-Funk"
+  ]
+ },
+ "John Lennon & Yoko Ono|Double Fantasy": {
+  "discogsMaster": 73013,
+  "discogsTitle": "Double Fantasy",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "John Lennon|Imagine": {
+  "discogsMaster": 72898,
+  "discogsTitle": "Imagine",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Vocal",
+   "Ballad",
+   "Soft Rock"
+  ]
+ },
+ "John Lennon|Mind Games": {
+  "discogsMaster": 72939,
+  "discogsTitle": "Mind Games",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "John Lennon|Plastic Ono Band": {
+  "discogsMaster": 653804,
+  "discogsTitle": "John Lennon/Plastic Ono Band",
+  "genres": [
+   "Rock",
+   "Non-Music"
+  ],
+  "styles": [
+   "Avantgarde",
+   "Dialogue",
+   "Rock & Roll"
+  ]
+ },
+ "John Lennon|Rock 'n' Roll": {
+  "discogsMaster": 72981,
+  "discogsTitle": "Rock 'N' Roll",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Rock & Roll"
+  ]
+ },
+ "John Lennon|Walls and Bridges": {
+  "discogsMaster": 72957,
+  "discogsTitle": "Walls And Bridges",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "John McLaughlin with the One Truth Band|Electric Dreams": {
+  "discogsMaster": 43635,
+  "discogsTitle": "Electric Dreams",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Fusion"
+  ]
+ },
+ "John McLaughlin|Thieves and Poets": {
+  "discogsMaster": 460666,
+  "discogsTitle": "Thieves And Poets",
+  "genres": [
+   "Jazz",
+   "Classical"
+  ],
+  "styles": [
+   "Post Bop",
+   "Fusion",
+   "Classical"
+  ]
+ },
+ "Johnny McLaughlin|Electric Guitarist": {
+  "discogsMaster": 75611,
+  "discogsTitle": "Electric Guitarist",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Jon and Vangelis|The Friends of Mr Cairo": {
+  "discogsMaster": 19731,
+  "discogsTitle": "The Friends Of Mr Cairo",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Downtempo",
+   "Synth-pop",
+   "Ambient"
+  ]
+ },
+ "Joni Mitchell|Don Juan's Reckless Daughter": {
+  "discogsMaster": 47780,
+  "discogsTitle": "Don Juan's Reckless Daughter",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Soft Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Judas Priest|British Steel": {
+  "discogsMaster": 236802,
+  "discogsTitle": "British Steel",
+  "genres": [
+   "Rock",
+   "Non-Music"
+  ],
+  "styles": [
+   "Interview",
+   "Heavy Metal"
+  ]
+ },
+ "Judas Priest|Sad Wings of Destiny": {
+  "discogsMaster": 26335,
+  "discogsTitle": "Sad Wings Of Destiny",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal",
+   "Hard Rock"
+  ]
+ },
+ "Jukka Gustavson's Alone Together Orchestra|…Jaloa ylpeyttä yletän…ylevää nöyryyttä nousen": {
+  "discogsMaster": 458663,
+  "discogsTitle": "...Jaloa Ylpeyttä Yletän....Ylevää Nöyryyttä Nousen",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Jumbo|Jumbo": {
+  "discogsMaster": 428710,
+  "discogsTitle": "Jumbo",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Blues Rock"
+  ]
+ },
+ "Jürgen Pluta|Blanche": {
+  "discogsMaster": 1542378,
+  "discogsTitle": "Blanche",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Synth-pop"
+  ]
+ },
+ "KISS|Music from The Elder": {
+  "discogsMaster": 41975,
+  "discogsTitle": "(Music From) The Elder",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Hard Rock",
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "KISS|Unmasked": {
+  "discogsMaster": 292683,
+  "discogsTitle": "Unmasked",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Pop Rock"
+  ]
+ },
+ "Kaipa|Inget nytt under solen": {
+  "discogsMaster": 403787,
+  "discogsTitle": "Inget Nytt Under Solen",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Kansas|Kansas": {
+  "discogsMaster": 403500,
+  "discogsTitle": "Kansas",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Classic Rock",
+   "Hard Rock"
+  ]
+ },
+ "Kansas|Leftoverture": {
+  "discogsMaster": 56508,
+  "discogsTitle": "Leftoverture",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Kansas|Point of Know Return": {
+  "discogsMaster": 56559,
+  "discogsTitle": "Point Of Know Return",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Katapult|Katapult": {
+  "discogsMaster": 212920,
+  "discogsTitle": "Katapult",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock"
+  ]
+ },
+ "Kate Bush|Lionheart": {
+  "discogsMaster": 28522,
+  "discogsTitle": "Lionheart",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Art Rock",
+   "Pop Rock",
+   "Ballad"
+  ]
+ },
+ "Kebnekajse|Resa mot okänt mål": {
+  "discogsMaster": 254641,
+  "discogsTitle": "Resa Mot Okänt Mål",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock"
+  ]
+ },
+ "Kenny Rogers|I Prefer the Moonlight": {
+  "discogsMaster": 312360,
+  "discogsTitle": "I Prefer The Moonlight",
+  "genres": [
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Country"
+  ]
+ },
+ "Kenny Rogers|We've Got Tonight": {
+  "discogsMaster": 10849,
+  "discogsTitle": "We've Got Tonight",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Country Rock",
+   "Pop Rock",
+   "Ballad"
+  ]
+ },
+ "Kevin Ayers|Bananamour": {
+  "discogsMaster": 23365,
+  "discogsTitle": "Bananamour",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock"
+  ]
+ },
+ "Kevin Ayers|Joy of a Toy": {
+  "discogsMaster": 23357,
+  "discogsTitle": "Joy Of A Toy",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Kevin Ayers|Sweet Deceiver": {
+  "discogsMaster": 23406,
+  "discogsTitle": "Sweet Deceiver",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Pop Rock"
+  ]
+ },
+ "Kevin Ayers|The Confessions of Dr. Dream and Other Stories": {
+  "discogsMaster": 23377,
+  "discogsTitle": "The Confessions Of Dr. Dream And Other Stories",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Avantgarde"
+  ]
+ },
+ "Kevin Ayers|Yes We Have No Mañanas": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Kevin Coyne|Politicz": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Khan|Space Shanty": {
+  "discogsMaster": 4407,
+  "discogsTitle": "Space Shanty",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "King Crimson|Beat": {
+  "discogsMaster": 410,
+  "discogsTitle": "Beat",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "King Crimson|In the Court of the Crimson King": {
+  "discogsMaster": 406634,
+  "discogsTitle": "In The Court Of The Crimson King (An Observation By King Crimson)",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "King Crimson|In the Wake of Poseidon": {
+  "discogsMaster": 406645,
+  "discogsTitle": "In The Wake Of Poseidon",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "King Crimson|Larks' Tongues in Aspic": {
+  "discogsMaster": 444,
+  "discogsTitle": "Larks' Tongues In Aspic",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Experimental"
+  ]
+ },
+ "King Crimson|Lizard": {
+  "discogsMaster": 498,
+  "discogsTitle": "Lizard",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "King Crimson|Red": {
+  "discogsMaster": 463,
+  "discogsTitle": "Red",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "King Crimson|Starless and Bible Black": {
+  "discogsMaster": 520,
+  "discogsTitle": "Starless And Bible Black",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "King Crimson|USA": {
+  "discogsMaster": 683,
+  "discogsTitle": "USA",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Kingston Wall|II": {
+  "discogsMaster": 303174,
+  "discogsTitle": "II",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock"
+  ]
+ },
+ "Koinonia|More Than a Feelin'": {
+  "discogsMaster": 154520,
+  "discogsTitle": "More Than A Feelin'",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Kraan|Andy Nogger": {
+  "discogsMaster": 9162,
+  "discogsTitle": "Andy Nogger",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Jazz-Rock"
+  ]
+ },
+ "Kraan|Live": {
+  "discogsMaster": 9155,
+  "discogsTitle": "Live",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock",
+   "Krautrock"
+  ]
+ },
+ "Kult|Kult": {
+  "discogsMaster": 29184,
+  "discogsTitle": "Kult",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "New Wave"
+  ]
+ },
+ "Le Orme|Felona e Sorona": {
+  "discogsMaster": 15370,
+  "discogsTitle": "Felona E Sorona",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Led Zeppelin|Houses of the Holy": {
+  "discogsMaster": 4326,
+  "discogsTitle": "Houses Of The Holy",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "Led Zeppelin|III": {
+  "discogsMaster": 4199,
+  "discogsTitle": "Led Zeppelin III",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Hard Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Led Zeppelin|Led Zeppelin": {
+  "discogsMaster": 1759820,
+  "discogsTitle": "Led Zeppelin",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock",
+   "Classic Rock"
+  ]
+ },
+ "Led Zeppelin|Physical Graffiti": {
+  "discogsMaster": 4392,
+  "discogsTitle": "Physical Graffiti",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "Leonard Cohen|Live Songs": {
+  "discogsMaster": 4289,
+  "discogsTitle": "Live Songs",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Leonard Cohen|Songs of Love and Hate": {
+  "discogsMaster": 3933,
+  "discogsTitle": "Songs Of Love And Hate",
+  "genres": [
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Folk",
+   "Ballad"
+  ]
+ },
+ "Lindsay Cooper|Music for Other Occasions": {
+  "discogsMaster": 79516,
+  "discogsTitle": "Music For Other Occasions",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Stage & Screen"
+  ],
+  "styles": [
+   "Avantgarde",
+   "Art Rock",
+   "Soundtrack"
+  ]
+ },
+ "Little Feat|Dixie Chicken": {
+  "discogsMaster": 119957,
+  "discogsTitle": "Dixie Chicken",
+  "genres": [
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Southern Rock",
+   "Bayou Funk",
+   "Louisiana Blues"
+  ]
+ },
+ "Little Feat|The Last Record Album": {
+  "discogsMaster": 119960,
+  "discogsTitle": "The Last Record Album",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Punk",
+   "Blues Rock",
+   "Rock & Roll",
+   "Southern Rock",
+   "Boogie"
+  ]
+ },
+ "Little Feat|Time Loves a Hero": {
+  "discogsMaster": 119961,
+  "discogsTitle": "Time Loves A Hero",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Southern Rock",
+   "Folk Rock",
+   "Jazz-Funk",
+   "Fusion"
+  ]
+ },
+ "Liviu Butoi|Păsări": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Locomotiv GT|Mindenki": {
+  "discogsMaster": 506891,
+  "discogsTitle": "Mindenki",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Logos|L'enigma della vita": {
+  "discogsMaster": 887131,
+  "discogsTitle": "L'Enigma Della Vita",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Lou Reed|Berlin": {
+  "discogsMaster": 44291,
+  "discogsTitle": "Berlin",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock"
+  ]
+ },
+ "Lou Reed|Growing Up in Public": {
+  "discogsMaster": 44304,
+  "discogsTitle": "Growing Up In Public",
+  "genres": [
+   "Rock"
+  ],
+  "styles": []
+ },
+ "Lou Reed|Rock and Roll Heart": {
+  "discogsMaster": 44373,
+  "discogsTitle": "Rock And Roll Heart",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Rock & Roll",
+   "Jazz-Rock"
+  ]
+ },
+ "Lou Reed|Rock n Roll Animal": {
+  "discogsMaster": 44368,
+  "discogsTitle": "Rock N Roll Animal",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Glam"
+  ]
+ },
+ "Lou Reed|Street Hassle": {
+  "discogsMaster": 44392,
+  "discogsTitle": "Street Hassle",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Rock & Roll",
+   "Art Rock"
+  ]
+ },
+ "Lou Reed|The Bells": {
+  "discogsMaster": 44395,
+  "discogsTitle": "The Bells",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Jazz-Rock",
+   "Rock & Roll"
+  ]
+ },
+ "Machiavel|Jester": {
+  "discogsMaster": 119293,
+  "discogsTitle": "Jester",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Magma|2: 1001° Centigrades": {
+  "discogsMaster": 7507,
+  "discogsTitle": "2",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Magma|Köhntarkösz": {
+  "discogsMaster": 7571,
+  "discogsTitle": "Köhntarkösz",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Fusion",
+   "Prog Rock"
+  ]
+ },
+ "Magma|Magma": {
+  "discogsMaster": 7484,
+  "discogsTitle": "Magma",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Avantgarde",
+   "Prog Rock"
+  ]
+ },
+ "Magma|Mekanïk Kommandöh": {
+  "discogsMaster": 338376,
+  "discogsTitle": "Mekanïk Kommandöh",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Avantgarde",
+   "Prog Rock"
+  ]
+ },
+ "Magma|Mëkanïk Dëstruktïẁ Kömmandöh": {
+  "discogsMaster": 7557,
+  "discogsTitle": "Mekanïk Destruktïẁ Kommandöh",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Avantgarde",
+   "Prog Rock"
+  ]
+ },
+ "Magma|Üdü Wüdü": {
+  "discogsMaster": 7634,
+  "discogsTitle": "Üdü Ẁüdü",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Magna Carta|Seasons": {
+  "discogsMaster": 90126,
+  "discogsTitle": "Seasons",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Folk"
+  ]
+ },
+ "Mahagon|Mahagon": {
+  "discogsMaster": 249574,
+  "discogsTitle": "Mahagon",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Jazz-Funk",
+   "Fusion"
+  ]
+ },
+ "Mahagon|Slunečnice pro Vincenta van Gogha": {
+  "discogsMaster": 1165249,
+  "discogsTitle": "Slunečnice Pro Vincenta Van Gogha",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Jazz-Funk",
+   "Pop Rock",
+   "Prog Rock",
+   "Disco"
+  ]
+ },
+ "Mahavishnu Orchestra|Birds of Fire": {
+  "discogsMaster": 72290,
+  "discogsTitle": "Birds Of Fire",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Mahavishnu Orchestra|The Inner Mounting Flame": {
+  "discogsMaster": 72307,
+  "discogsTitle": "The Inner Mounting Flame",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Mahavishnu Orchestra|Visions of the Emerald Beyond": {
+  "discogsMaster": 72297,
+  "discogsTitle": "Visions Of The Emerald Beyond",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Manowar|Kings of Metal": {
+  "discogsMaster": 2235,
+  "discogsTitle": "Kings Of Metal",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Manuel Göttsching|E2-E4": {
+  "discogsMaster": 2786,
+  "discogsTitle": "E2-E4",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Minimal",
+   "Ambient"
+  ]
+ },
+ "Marc Almond|Mother Fist": {
+  "discogsMaster": 24268,
+  "discogsTitle": "Mother Fist",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Chanson",
+   "Vocal",
+   "Ballad"
+  ]
+ },
+ "Marianne Faithfull|Broken English": {
+  "discogsMaster": 57119,
+  "discogsTitle": "Broken English",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "New Wave"
+  ]
+ },
+ "Marillion|Fugazi": {
+  "discogsMaster": 16088,
+  "discogsTitle": "Fugazi",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Marillion|Misplaced Childhood": {
+  "discogsMaster": 16191,
+  "discogsTitle": "Misplaced Childhood",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Prog Rock"
+  ]
+ },
+ "Marillion|Script for a Jester's Tear": {
+  "discogsMaster": 16101,
+  "discogsTitle": "Script For A Jester's Tear",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock"
+  ]
+ },
+ "Marillion|The Thieving Magpie": {
+  "discogsMaster": 16111,
+  "discogsTitle": "The Thieving Magpie (La Gazza Ladra)",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock"
+  ]
+ },
+ "Marina Voica & Mircea Baniciu|Tu vei rămâne tu / Săptămâna": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Marián Varga & Collegium Musicum|Marián Varga & Collegium Musicum": {
+  "discogsMaster": 279481,
+  "discogsTitle": "Marián Varga & Collegium Musicum",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Mark Knopfler|Sailing to Philadelphia": {
+  "discogsMaster": 46518,
+  "discogsTitle": "Sailing To Philadelphia",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Country Rock",
+   "Classic Rock"
+  ]
+ },
+ "Mark-Almond|Mark-Almond II": {
+  "discogsMaster": 102032,
+  "discogsTitle": "Mark-Almond II",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Acoustic"
+  ]
+ },
+ "Masters of Reality|Masters of Reality": {
+  "discogsMaster": 59544,
+  "discogsTitle": "Masters Of Reality",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Stoner Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Matching Mole|Little Red Record": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Melanie|Stoneground Words": {
+  "discogsMaster": 243774,
+  "discogsTitle": "Stoneground Words",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Acoustic",
+   "Folk"
+  ]
+ },
+ "Mere|Corpuri cerești": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Methadone Skies|Eclectic Electric": {
+  "discogsMaster": 824400,
+  "discogsTitle": "Eclectic Electric",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Stoner Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Methadone Skies|Retrofuture Caveman": {
+  "discogsMaster": 2123287,
+  "discogsTitle": "Retrofuture Caveman",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Stoner Rock",
+   "Post Rock",
+   "Doom Metal"
+  ]
+ },
+ "Methadone Skies|Retrofuture Caverns": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Metropol Group|Metropol Group": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Metropol Group|Vouă": {
+  "discogsMaster": 376059,
+  "discogsTitle": "Vouă",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Metropol Grup|Din nou împreună": {
+  "discogsMaster": 478827,
+  "discogsTitle": "Din Nou Împreună",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock"
+  ]
+ },
+ "Metropol|Metropol 3": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Michael Rother|Flammende Herzen": {
+  "discogsMaster": 52328,
+  "discogsTitle": "Flammende Herzen",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Ambient"
+  ]
+ },
+ "Mick Ronson|Slaughter on 10th Avenue": {
+  "discogsMaster": 94119,
+  "discogsTitle": "Slaughter On 10th Avenue",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Glam",
+   "Rock & Roll"
+  ]
+ },
+ "Mike Oldfield|Amarok": {
+  "discogsMaster": 44352,
+  "discogsTitle": "Amarok",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Art Rock",
+   "Experimental"
+  ]
+ },
+ "Miles Davis|Seven Steps to Heaven": {
+  "discogsMaster": 65108,
+  "discogsTitle": "Seven Steps To Heaven",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Hard Bop",
+   "Modal"
+  ]
+ },
+ "Mircea Baniciu|Secunda 1": {
+  "discogsMaster": 348476,
+  "discogsTitle": "Secunda 1",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "New Wave",
+   "Pop Rock"
+  ]
+ },
+ "Mircea Vintilă|Crezul meu": {
+  "discogsMaster": 491896,
+  "discogsTitle": "Crezul Meu",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Acoustic"
+  ]
+ },
+ "Mircea Vintilă|Mircea Vintilă": {
+  "discogsMaster": 3926244,
+  "discogsTitle": "Mircea Vintilă",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock",
+   "New Wave"
+  ]
+ },
+ "Mircea Vintilă|Peripeții noi": {
+  "discogsMaster": 1267320,
+  "discogsTitle": "Peripeții Noi",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Moebius & Plank|Rastakraut Pasta": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Molly Hatchet|Molly Hatchet": {
+  "discogsMaster": 137283,
+  "discogsTitle": "Molly Hatchet",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Southern Rock"
+  ]
+ },
+ "Mondial|Romanță fără ecou": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Morrissey|You Are the Quarry": {
+  "discogsMaster": 4586,
+  "discogsTitle": "You Are The Quarry",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "Indie Rock"
+  ]
+ },
+ "Mother Gong|Robot Woman": {
+  "discogsMaster": 863779,
+  "discogsTitle": "Robot Woman",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Psychedelic Rock",
+   "New Wave"
+  ]
+ },
+ "Motorpsycho|Behind the Sun": {
+  "discogsMaster": 661974,
+  "discogsTitle": "Behind The Sun",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Hard Rock",
+   "Alternative Rock"
+  ]
+ },
+ "Motörhead|Overnight Sensation": {
+  "discogsMaster": 43419,
+  "discogsTitle": "Overnight Sensation",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal",
+   "Hard Rock"
+  ]
+ },
+ "Mountain|Twin Peaks": {
+  "discogsMaster": 49351,
+  "discogsTitle": "Twin Peaks",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Moving Gelatine Plates|The World of Genius Hans": {
+  "discogsMaster": 308549,
+  "discogsTitle": "The World Of Genius Hans",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Mythos|Concrete City": {
+  "discogsMaster": 24273,
+  "discogsTitle": "Concrete City",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "National Health|National Health": {
+  "discogsMaster": 9087,
+  "discogsTitle": "National Health",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "National Health|Of Queues and Cures": {
+  "discogsMaster": 9089,
+  "discogsTitle": "Of Queues And Cures",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "National Health|Playtime": {
+  "discogsMaster": 978715,
+  "discogsTitle": "Playtime",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Neil Young|Comes a Time": {
+  "discogsMaster": 282134,
+  "discogsTitle": "Comes A Time",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Classic Rock"
+  ]
+ },
+ "Neil Young|Old Ways": {
+  "discogsMaster": 38654,
+  "discogsTitle": "Old Ways",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Country Rock"
+  ]
+ },
+ "Nektar|...Sounds Like This": {
+  "discogsMaster": 25991,
+  "discogsTitle": "...Sounds Like This",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Nektar|A Tab in the Ocean": {
+  "discogsMaster": 25870,
+  "discogsTitle": "A Tab In The Ocean",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Nektar|Down to Earth": {
+  "discogsMaster": 25995,
+  "discogsTitle": "Down To Earth",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Symphonic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Nektar|Journey to the Centre of the Eye": {
+  "discogsMaster": 26002,
+  "discogsTitle": "Journey To The Centre Of The Eye",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Nektar|Live in New York": {
+  "discogsMaster": 26006,
+  "discogsTitle": "Live In New York",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Hard Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Nektar|Remember the Future": {
+  "discogsMaster": 1126221,
+  "discogsTitle": "Remember The Future",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Neu!|Neu!": {
+  "discogsMaster": 1720408,
+  "discogsTitle": "NEU!",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Psychedelic Rock",
+   "Experimental"
+  ]
+ },
+ "Nicu Alifantis|Cântece de șemineu": {
+  "discogsMaster": 407861,
+  "discogsTitle": "Cântece De Șemineu",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Nicu Alifantis|După melci": {
+  "discogsMaster": 414033,
+  "discogsTitle": "După Melci",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock"
+  ]
+ },
+ "Nicu Alifantis|Voiaj": {
+  "discogsMaster": 431947,
+  "discogsTitle": "Voiaj",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Niemen i Akwarele|Sukces": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Niemen|Niemen": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Novalis|Banished Bridge": {
+  "discogsMaster": 41123,
+  "discogsTitle": "Banished Bridge",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Novalis|Brandung": {
+  "discogsMaster": 381680,
+  "discogsTitle": "Brandung",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Krautrock"
+  ]
+ },
+ "Novalis|Flossenengel": {
+  "discogsMaster": 41121,
+  "discogsTitle": "Flossenengel",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Novalis|Novalis": {
+  "discogsMaster": 224140,
+  "discogsTitle": "Novalis",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Novalis|Sommerabend": {
+  "discogsMaster": 41126,
+  "discogsTitle": "Sommerabend",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock",
+   "Folk Rock"
+  ]
+ },
+ "Nucleus|Elastic Rock": {
+  "discogsMaster": 23574,
+  "discogsTitle": "Elastic Rock",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Fusion",
+   "Prog Rock"
+  ]
+ },
+ "Nuevo Tango Quintet|AniverTango": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Nuevo Tango Quintet|AniverTango (Astor Piazzolla)": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "October|After the Fall": {
+  "discogsMaster": 577423,
+  "discogsTitle": "After The Fall",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Olympic|Holidays on Earth": {
+  "discogsMaster": 1246939,
+  "discogsTitle": "Holidays On Earth",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Arena Rock"
+  ]
+ },
+ "Olympic|Overhead": {
+  "discogsMaster": 496586,
+  "discogsTitle": "Overhead",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Soft Rock",
+   "Prog Rock"
+  ]
+ },
+ "Olympic|Prázdniny na Zemi": {
+  "discogsMaster": 306142,
+  "discogsTitle": "Prázdniny Na Zemi…?",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Art Rock"
+  ]
+ },
+ "Olympic|V Lucerně": {
+  "discogsMaster": 479300,
+  "discogsTitle": "V Lucerně",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Pop Rock"
+  ]
+ },
+ "Olympic|Ó, jé": {
+  "discogsMaster": 736155,
+  "discogsTitle": "O, Jé",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Omega|1968–1973": {
+  "discogsMaster": 1279518,
+  "discogsTitle": "1968 - 1973",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Pop Rock",
+   "Psychedelic Rock",
+   "Folk Rock",
+   "Acoustic"
+  ]
+ },
+ "Omega|A föld árnyékos oldalán": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Omega|Az arc": {
+  "discogsMaster": 385428,
+  "discogsTitle": "Az Arc",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Rock & Roll",
+   "Art Rock",
+   "Prog Rock"
+  ]
+ },
+ "Omega|Babylon": {
+  "discogsMaster": 516932,
+  "discogsTitle": "Babylon",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Omega|Csillagok útján": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Omega|Gammapolis": {
+  "discogsMaster": 182563,
+  "discogsTitle": "Gammapolis",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Omega|Időrabló": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Omega|Nem tudom a neved": {
+  "discogsMaster": 1690245,
+  "discogsTitle": "Omega 5 / Nem Tudom A Neved (Ω 5/6)",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Soft Rock",
+   "Hard Rock"
+  ]
+ },
+ "Omega|Omega": {
+  "discogsMaster": 1074823,
+  "discogsTitle": "Omega",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Omega|Omega 5": {
+  "discogsMaster": 311528,
+  "discogsTitle": "Omega 5",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Omega|Omega XI": {
+  "discogsMaster": 381207,
+  "discogsTitle": "XI.",
+  "genres": [
+   "Electronic",
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "New Wave",
+   "Art Rock",
+   "Pop Rock"
+  ]
+ },
+ "Omega|On Tour": {
+  "discogsMaster": 305994,
+  "discogsTitle": "On Tour",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Omega|The Hall of Floaters in the Sky": {
+  "discogsMaster": 182566,
+  "discogsTitle": "The Hall Of Floaters In The Sky",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Arena Rock"
+  ]
+ },
+ "Omega|Éjszakai országút": {
+  "discogsMaster": 307653,
+  "discogsTitle": "Éjszakai Országút",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Omega|Élő Omega Kisstadion '80": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Opus Avantra|Lord Cromwell Plays Suite for Seven Vices": {
+  "discogsMaster": 177328,
+  "discogsTitle": "Lord Cromwell Plays Suite For Seven Vices",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Avantgarde",
+   "Prog Rock"
+  ]
+ },
+ "Opus Avantra|Strata": {
+  "discogsMaster": 177330,
+  "discogsTitle": "Strata",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Avantgarde",
+   "Prog Rock"
+  ]
+ },
+ "Opus|Live Is Life": {
+  "discogsMaster": 133761,
+  "discogsTitle": "Live Is Life",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Arena Rock",
+   "Pop Rock"
+  ]
+ },
+ "Oregon|In Performance": {
+  "discogsMaster": 386135,
+  "discogsTitle": "In Performance",
+  "genres": [
+   "Jazz",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Modal",
+   "Free Improvisation",
+   "Free Jazz"
+  ]
+ },
+ "Ornithos|La Trasfigurazione": {
+  "discogsMaster": 1540873,
+  "discogsTitle": "La Trasfigurazione",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Fusion",
+   "Experimental",
+   "Prog Rock"
+  ]
+ },
+ "Os Mundi|43 Minuten": {
+  "discogsMaster": 264960,
+  "discogsTitle": "43 Minuten",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Osanna|Landscape of Life": {
+  "discogsMaster": 194157,
+  "discogsTitle": "Landscape Of Life",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Ossian|Acélszív": {
+  "discogsMaster": 432075,
+  "discogsTitle": "Acélszív",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Overkill|The Years of Decay": {
+  "discogsMaster": 106107,
+  "discogsTitle": "The Years Of Decay",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Thrash"
+  ]
+ },
+ "Ozric Tentacles|Jurassic Shift": {
+  "discogsMaster": 53504,
+  "discogsTitle": "Jurassic Shift",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Ambient"
+  ]
+ },
+ "Ozric Tentacles|Strangeitude": {
+  "discogsMaster": 53482,
+  "discogsTitle": "Strangeitude",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Psychedelic Rock",
+   "Ambient"
+  ]
+ },
+ "Ozzy Osbourne & Randy Rhoads|Tribute": {
+  "discogsMaster": 41144,
+  "discogsTitle": "Tribute",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal",
+   "Hard Rock"
+  ]
+ },
+ "Ozzy Osbourne|Bark at the Moon": {
+  "discogsMaster": 439381,
+  "discogsTitle": "Bark At The Moon",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal",
+   "Concert Film"
+  ]
+ },
+ "Ozzy Osbourne|Blizzard of Ozz": {
+  "discogsMaster": 41155,
+  "discogsTitle": "Blizzard Of Ozz",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Ozzy Osbourne|No More Tears": {
+  "discogsMaster": 41173,
+  "discogsTitle": "No More Tears",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Ozzy Osbourne|No Rest for the Wicked": {
+  "discogsMaster": 41177,
+  "discogsTitle": "No Rest For The Wicked",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Ozzy Osbourne|Ozzmosis": {
+  "discogsMaster": 41183,
+  "discogsTitle": "Ozzmosis",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Ozzy Osbourne|Speak of the Devil": {
+  "discogsMaster": 41178,
+  "discogsTitle": "Speak Of The Devil",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Ozzy Osbourne|The Ultimate Sin": {
+  "discogsMaster": 41191,
+  "discogsTitle": "The Ultimate Sin",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Partizan|Am cu ce": {
+  "discogsMaster": 424123,
+  "discogsTitle": "Am Cu Ce",
+  "genres": [
+   "Electronic",
+   "Pop"
+  ],
+  "styles": [
+   "Electro",
+   "Trip Hop",
+   "Synth-pop",
+   "Parody"
+  ]
+ },
+ "Passport|Garden of Eden": {
+  "discogsMaster": 60288,
+  "discogsTitle": "Garden Of Eden",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Funk"
+  ]
+ },
+ "Patrick Moraz & Syrinx|Coexistence": {
+  "discogsMaster": 203717,
+  "discogsTitle": "Coexistence",
+  "genres": [
+   "Electronic",
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Symphonic Rock",
+   "Synth-pop"
+  ]
+ },
+ "Patrick Moraz|i": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Patti Smith Group|Easter": {
+  "discogsMaster": 40121,
+  "discogsTitle": "Easter",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "New Wave",
+   "Punk"
+  ]
+ },
+ "Patti Smith|Gone Again": {
+  "discogsMaster": 1189350,
+  "discogsTitle": "Gone Again",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "Rock & Roll",
+   "Art Rock",
+   "Classic Rock"
+  ]
+ },
+ "Patti Smith|Horses": {
+  "discogsMaster": 40109,
+  "discogsTitle": "Horses",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Punk"
+  ]
+ },
+ "Paul & Linda McCartney|Ram": {
+  "discogsMaster": 92517,
+  "discogsTitle": "Ram",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Paul McCartney|McCartney": {
+  "discogsMaster": 39887,
+  "discogsTitle": "McCartney",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Paul Simon|Graceland": {
+  "discogsMaster": 55658,
+  "discogsTitle": "Graceland",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Funk / Soul",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock",
+   "African",
+   "Afrobeat",
+   "Zydeco",
+   "Funk",
+   "Rhythm & Blues"
+  ]
+ },
+ "Paul Simon|Hearts and Bones": {
+  "discogsMaster": 55670,
+  "discogsTitle": "Hearts And Bones",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Paul Simon|One-Trick Pony": {
+  "discogsMaster": 113671,
+  "discogsTitle": "One-Trick Pony",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Stage & Screen"
+  ],
+  "styles": [
+   "Soundtrack",
+   "Pop Rock"
+  ]
+ },
+ "Paul Simon|Paul Simon": {
+  "discogsMaster": 97959,
+  "discogsTitle": "Paul Simon",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Paul Simon|Songs from The Capeman": {
+  "discogsMaster": 287922,
+  "discogsTitle": "Songs From The Capeman",
+  "genres": [
+   "Rock",
+   "Latin",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Paul Simon|Still Crazy After All These Years": {
+  "discogsMaster": 43964,
+  "discogsTitle": "Still Crazy After All These Years",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Paul Simon|Stranger to Stranger": {
+  "discogsMaster": 1010126,
+  "discogsTitle": "Stranger To Stranger",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Paul Simon|The Rhythm of the Saints": {
+  "discogsMaster": 113674,
+  "discogsTitle": "The Rhythm Of The Saints",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Paul Simon|There Goes Rhymin' Simon": {
+  "discogsMaster": 55686,
+  "discogsTitle": "There Goes Rhymin' Simon",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Paul Simon|You're the One": {
+  "discogsMaster": 152358,
+  "discogsTitle": "You're The One",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Pavlov's Dog|Pampered Menial": {
+  "discogsMaster": 68873,
+  "discogsTitle": "Pampered Menial",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock"
+  ]
+ },
+ "Pavol Hammel & Marián Varga|Zelená pošta": {
+  "discogsMaster": 481986,
+  "discogsTitle": "Zelená Pošta",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Pekka Pohjola|Pihkasilmä Kaarnakorva / Harakka Bialoipokku": {
+  "discogsMaster": 2685437,
+  "discogsTitle": "Pihkasilmä Kaarnakorva / Harakka Bialoipokku",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Penguin Cafe Orchestra|Penguin Cafe Orchestra": {
+  "discogsMaster": 25060,
+  "discogsTitle": "Penguin Cafe Orchestra",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock"
+  ]
+ },
+ "Pete Bardens|Big Sky": {
+  "discogsMaster": 349100,
+  "discogsTitle": "Big Sky",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Synth-pop",
+   "Prog Rock"
+  ]
+ },
+ "Peter Green|In the Skies": {
+  "discogsMaster": 2825015,
+  "discogsTitle": "In The Skies",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Classic Rock"
+  ]
+ },
+ "Peter Green|Little Dreamer": {
+  "discogsMaster": 110615,
+  "discogsTitle": "Little Dreamer",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "Peter Green|Whatcha Gonna Do?": {
+  "discogsMaster": 246340,
+  "discogsTitle": "Whatcha Gonna Do?",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "Peter Green|White Sky": {
+  "discogsMaster": 196983,
+  "discogsTitle": "White Sky",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "Peter Hammill|Singularity": {
+  "discogsMaster": 101207,
+  "discogsTitle": "Singularity",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock"
+  ]
+ },
+ "Petra Janů & Pro-Rock|Motorest": {
+  "discogsMaster": 872270,
+  "discogsTitle": "Motorest",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Pop Rock",
+   "Rock & Roll"
+  ]
+ },
+ "Phil Manzanera|Diamond Head": {
+  "discogsMaster": 57140,
+  "discogsTitle": "Diamond Head",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Art Rock"
+  ]
+ },
+ "Phil Manzanera|Vozero": {
+  "discogsMaster": 511196,
+  "discogsTitle": "Vozero",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock"
+  ]
+ },
+ "Philip Lynott|Solo in Soho": {
+  "discogsMaster": 94602,
+  "discogsTitle": "Solo In Soho",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Philip Lynott|The Philip Lynott Album": {
+  "discogsMaster": 85283,
+  "discogsTitle": "The Philip Lynott Album",
+  "genres": [
+   "Electronic",
+   "Rock",
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Synth-pop",
+   "Funk"
+  ]
+ },
+ "Phoenix|Baba Novak": {
+  "discogsMaster": 347782,
+  "discogsTitle": "Baba Novak",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Garage Rock",
+   "Pop Rock"
+  ]
+ },
+ "Phoenix|Cei ce ne-au dat nume": {
+  "discogsMaster": 187899,
+  "discogsTitle": "Cei Ce Ne-au Dat Nume",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Psychedelic",
+   "Folk"
+  ]
+ },
+ "Phoenix|Ciocârlia / Perestroika": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Phoenix|Mamă, mamă": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Phoenix|Mugur de fluier": {
+  "discogsMaster": 187898,
+  "discogsTitle": "Mugur De Fluier",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Folk Rock",
+   "Folk"
+  ]
+ },
+ "Phoenix|Transsylvania": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Phoenix|Vino, Țepeș!": {
+  "discogsMaster": 1167468,
+  "discogsTitle": "Vino, Țepeș!",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Metal",
+   "Hard Rock",
+   "Folk Rock"
+  ]
+ },
+ "Pierre Moerlen's Gong|Downwind": {
+  "discogsMaster": 25481,
+  "discogsTitle": "Downwind",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Pierre Moerlen's Gong|Time Is the Key": {
+  "discogsMaster": 25493,
+  "discogsTitle": "Time Is The Key",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Prog Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Pink Floyd|Animals": {
+  "discogsMaster": 10370,
+  "discogsTitle": "Animals",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Pink Floyd|Atom Heart Mother": {
+  "discogsMaster": 12676,
+  "discogsTitle": "Atom Heart Mother",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock",
+   "Symphonic Rock",
+   "Experimental"
+  ]
+ },
+ "Pink Floyd|The Dark Side of the Moon": {
+  "discogsMaster": 10362,
+  "discogsTitle": "The Dark Side Of The Moon",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Pink Floyd|The Final Cut": {
+  "discogsMaster": 19698,
+  "discogsTitle": "The Final Cut",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Pink Floyd|Wish You Were Here": {
+  "discogsMaster": 11703,
+  "discogsTitle": "Wish You Were Here",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Piramis|Piramis 2": {
+  "discogsMaster": 287133,
+  "discogsTitle": "2",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Pokolgép|Pokoli színjáték": {
+  "discogsMaster": 430984,
+  "discogsTitle": "Pokoli Színjáték",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Pokolgép|Éjszakai bevetés": {
+  "discogsMaster": 261173,
+  "discogsTitle": "Éjszakai Bevetés",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Potemkine|Triton": {
+  "discogsMaster": 260884,
+  "discogsTitle": "Triton",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Procol Harum|A Salty Dog": {
+  "discogsMaster": 67317,
+  "discogsTitle": "A Salty Dog",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Procol Harum|A Whiter Shade of Pale": {
+  "discogsMaster": 67316,
+  "discogsTitle": "A Whiter Shade Of Pale",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Procol Harum|Live: In Concert with the Edmonton Symphony Orchestra": {
+  "discogsMaster": 67327,
+  "discogsTitle": "Live",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Progresiv TM|Dreptul de a visa": {
+  "discogsMaster": 299485,
+  "discogsTitle": "Dreptul De A Visa",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Progresiv TM|Puterea muzicii": {
+  "discogsMaster": 1395128,
+  "discogsTitle": "Puterea Muzicii",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Pró Musica|Pró Musica": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Queen|A Kind of Magic": {
+  "discogsMaster": 16143,
+  "discogsTitle": "A Kind Of Magic",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Arena Rock",
+   "Hard Rock",
+   "Pop Rock",
+   "Glam"
+  ]
+ },
+ "Queen|A Night at the Opera": {
+  "discogsMaster": 5863,
+  "discogsTitle": "A Night At The Opera",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Pop Rock",
+   "Art Rock",
+   "Glam",
+   "Prog Rock",
+   "Classic Rock"
+  ]
+ },
+ "Queen|Innuendo": {
+  "discogsMaster": 19705,
+  "discogsTitle": "Innuendo",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Hard Rock",
+   "Classic Rock"
+  ]
+ },
+ "Queen|Jazz": {
+  "discogsMaster": 7103,
+  "discogsTitle": "Jazz",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Pop Rock"
+  ]
+ },
+ "Queen|Live in Vienna, Austria, July 21, 1986": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Quest for Sanity|After Laughter": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Quicksand|Home Is Where I Belong": {
+  "discogsMaster": 31023,
+  "discogsTitle": "Home Is Where I Belong",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "R.E.M.|Up": {
+  "discogsMaster": 57892,
+  "discogsTitle": "Up",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "Downtempo"
+  ]
+ },
+ "Rainbow|Rising": {
+  "discogsMaster": 40614,
+  "discogsTitle": "Rainbow Rising",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Renaissance|In the Beginning": {
+  "discogsMaster": 327851,
+  "discogsTitle": "In The Beginning - Prologue / Ashes Are Burning",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock"
+  ]
+ },
+ "Renaissance|Scheherazade and Other Stories": {
+  "discogsMaster": 9518,
+  "discogsTitle": "Scheherazade And Other Stories",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Return to Forever|Romantic Warrior": {
+  "discogsMaster": 41943,
+  "discogsTitle": "Romantic Warrior",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Rezident EX|Alpha": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Rezident EX|Audio Doping": {
+  "discogsMaster": 1158345,
+  "discogsTitle": "Audio Doping",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Riblja Čorba|Mrtva priroda": {
+  "discogsMaster": 106941,
+  "discogsTitle": "Mrtva Priroda",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Riverside|Out of Myself": {
+  "discogsMaster": 112123,
+  "discogsTitle": "Out Of Myself",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Progressive Metal"
+  ]
+ },
+ "Robert Fripp|Let the Power Fall": {
+  "discogsMaster": 901,
+  "discogsTitle": "Let The Power Fall",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Abstract",
+   "Experimental",
+   "Ambient"
+  ]
+ },
+ "Robin Trower|Back It Up": {
+  "discogsMaster": 357738,
+  "discogsTitle": "Back It Up",
+  "genres": [
+   "Rock",
+   "Blues"
+  ],
+  "styles": [
+   "Blues Rock"
+  ]
+ },
+ "Robin Trower|Caravan to Midnight": {
+  "discogsMaster": 184579,
+  "discogsTitle": "Caravan To Midnight",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock"
+  ]
+ },
+ "Robin Trower|In City Dreams": {
+  "discogsMaster": 72361,
+  "discogsTitle": "In City Dreams",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock"
+  ]
+ },
+ "Robin Trower|Live!": {
+  "discogsMaster": 72359,
+  "discogsTitle": "Robin Trower Live!",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock"
+  ]
+ },
+ "Robin Trower|Long Misty Days": {
+  "discogsMaster": 72360,
+  "discogsTitle": "Long Misty Days",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock"
+  ]
+ },
+ "Roger Waters|Is This the Life We Really Want?": {
+  "discogsMaster": 1188413,
+  "discogsTitle": "Is This The Life We Really Want?",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Roger Waters|The Pros and Cons of Hitch Hiking": {
+  "discogsMaster": 50041,
+  "discogsTitle": "The Pros And Cons Of Hitch Hiking",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Classic Rock"
+  ]
+ },
+ "Rossington Collins Band|Anytime, Anyplace, Anywhere": {
+  "discogsMaster": 228305,
+  "discogsTitle": "Anytime, Anyplace, Anywhere",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Southern Rock",
+   "Classic Rock"
+  ]
+ },
+ "Roxy Music|Avalon": {
+  "discogsMaster": 58313,
+  "discogsTitle": "Avalon",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Art Rock"
+  ]
+ },
+ "Roy Harper & Jimmy Page|Whatever Happened to Jugula?": {
+  "discogsMaster": 53171,
+  "discogsTitle": "Whatever Happened To Jugula?",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Acoustic",
+   "Prog Rock"
+  ]
+ },
+ "Roy Harper|Valentine": {
+  "discogsMaster": 53163,
+  "discogsTitle": "Valentine",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Roșu și Negru|Roșu și Negru": {
+  "discogsMaster": 615281,
+  "discogsTitle": "Roșu Și Negru",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Soft Rock",
+   "Pop Rock",
+   "Ballad",
+   "Glam"
+  ]
+ },
+ "Rupert Hine|Immunity": {
+  "discogsMaster": 84488,
+  "discogsTitle": "Immunity",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "New Wave"
+  ]
+ },
+ "Rush|2112": {
+  "discogsMaster": 7315,
+  "discogsTitle": "2112",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Rush|Caress of Steel": {
+  "discogsMaster": 7427,
+  "discogsTitle": "Caress Of Steel",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Rush|Counterparts": {
+  "discogsMaster": 7450,
+  "discogsTitle": "Counterparts",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Rush|Hemispheres": {
+  "discogsMaster": 7502,
+  "discogsTitle": "Hemispheres",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Rush|Moving Pictures": {
+  "discogsMaster": 7532,
+  "discogsTitle": "Moving Pictures",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Rush|Power Windows": {
+  "discogsMaster": 7663,
+  "discogsTitle": "Power Windows",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Pop Rock",
+   "Arena Rock"
+  ]
+ },
+ "Rush|Roll the Bones": {
+  "discogsMaster": 7695,
+  "discogsTitle": "Roll The Bones",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Rush|Signals": {
+  "discogsMaster": 7771,
+  "discogsTitle": "Signals",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Rush|Test for Echo": {
+  "discogsMaster": 779610,
+  "discogsTitle": "Test For Echo",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "SBB|Memento z banalnym tryptykiem": {
+  "discogsMaster": 347619,
+  "discogsTitle": "Memento Z Banalnym Tryptykiem",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Jazz-Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "SBB|Nowy horyzont": {
+  "discogsMaster": 278886,
+  "discogsTitle": "Nowy Horyzont",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Jazz-Rock",
+   "Space Rock"
+  ]
+ },
+ "SBB|SBB": {
+  "discogsMaster": 347614,
+  "discogsTitle": "SBB",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Alternative Rock",
+   "Funk",
+   "Jazz-Rock"
+  ]
+ },
+ "SBB|Słowem biegnę do ciebie": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Saga|Worlds Apart": {
+  "discogsMaster": 58997,
+  "discogsTitle": "Worlds Apart",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Pop Rock"
+  ]
+ },
+ "Samla Mammas Manna|Måltid": {
+  "discogsMaster": 9117,
+  "discogsTitle": "Måltid",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Sarmalele Reci|Țara te vrea prost": {
+  "discogsMaster": 410725,
+  "discogsTitle": "Țara Te Vrea Prost",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "Art Rock",
+   "Punk",
+   "Pop Rock"
+  ]
+ },
+ "Saturnus|Saturnus": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Saxon|Crusader": {
+  "discogsMaster": 70710,
+  "discogsTitle": "Crusader",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Saxon|Denim and Leather": {
+  "discogsMaster": 70712,
+  "discogsTitle": "Denim And Leather",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal"
+  ]
+ },
+ "Schroeder|Live in Tokio": {
+  "discogsMaster": 472004,
+  "discogsTitle": "Live In Tokio",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Cabaret",
+   "Novelty",
+   "Political"
+  ]
+ },
+ "Scorpions|Savage Amusement": {
+  "discogsMaster": 29385,
+  "discogsTitle": "Savage Amusement",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Soft Rock",
+   "Pop Rock"
+  ]
+ },
+ "Semnal M|Cîntece transilvane": {
+  "discogsMaster": 373061,
+  "discogsTitle": "Cîntece Transilvane (Volumul 2)",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Blues Rock",
+   "Hard Rock",
+   "Folk",
+   "Ballad"
+  ]
+ },
+ "Semnal M|Povești la gura sobei": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Sfinx|Din nou acasă / Zmeul / Fetele albinele": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Sfinx|Lume albă": {
+  "discogsMaster": 573747,
+  "discogsTitle": "Lume Albă",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Folk Rock"
+  ]
+ },
+ "Sfinx|Zalmoxe": {
+  "discogsMaster": 313073,
+  "discogsTitle": "Zalmoxe",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Shadowfax|Shadowdance": {
+  "discogsMaster": 30200,
+  "discogsTitle": "Shadowdance",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Shadowfax|Watercourse Way": {
+  "discogsMaster": 30193,
+  "discogsTitle": "Watercourse Way",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Shakti with John McLaughlin|A Handful of Beauty": {
+  "discogsMaster": 60578,
+  "discogsTitle": "A Handful Of Beauty",
+  "genres": [
+   "Jazz",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Acoustic",
+   "Fusion"
+  ]
+ },
+ "Shakti with John McLaughlin|Natural Elements": {
+  "discogsMaster": 60580,
+  "discogsTitle": "Natural Elements",
+  "genres": [
+   "Jazz",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Shakti with John McLaughlin|Shakti": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Simon & Garfunkel|Bridge over Troubled Water": {
+  "discogsMaster": 27765,
+  "discogsTitle": "Bridge Over Troubled Water",
+  "genres": [
+   "Pop"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock",
+   "Soft Rock"
+  ]
+ },
+ "Simon & Garfunkel|The Concert in Central Park": {
+  "discogsMaster": 27817,
+  "discogsTitle": "The Concert In Central Park",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock",
+   "Soft Rock"
+  ]
+ },
+ "Slowdive|Souvlaki": {
+  "discogsMaster": 9478,
+  "discogsTitle": "Souvlaki",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Indie Rock",
+   "Shoegaze",
+   "Dream Pop"
+  ]
+ },
+ "Smak|Crna dama": {
+  "discogsMaster": 58797,
+  "discogsTitle": "Crna Dama",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Jazz-Rock",
+   "Prog Rock"
+  ]
+ },
+ "Smak|Smak": {
+  "discogsMaster": 432575,
+  "discogsTitle": "Smak",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Smak|Zašto ne volim sneg": {
+  "discogsMaster": 655066,
+  "discogsTitle": "Zašto Ne Volim Sneg",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Folk Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Soft Heap|Soft Heap": {
+  "discogsMaster": 463528,
+  "discogsTitle": "Soft Heap",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Fusion"
+  ]
+ },
+ "Soft Machine|5": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Soft Machine|Fourth": {
+  "discogsMaster": 16809,
+  "discogsTitle": "Fourth",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Fusion",
+   "Prog Rock",
+   "Avant-garde Jazz"
+  ]
+ },
+ "Soft Machine|Seven": {
+  "discogsMaster": 16839,
+  "discogsTitle": "Seven",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Fusion",
+   "Prog Rock"
+  ]
+ },
+ "Soft Machine|Softs": {
+  "discogsMaster": 16872,
+  "discogsTitle": "Softs",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Fusion",
+   "Prog Rock"
+  ]
+ },
+ "Soft Machine|Third": {
+  "discogsMaster": 16783,
+  "discogsTitle": "Third",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Solaris|Marsbéli krónikák": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Spirit|Clear": {
+  "discogsMaster": 101984,
+  "discogsTitle": "Clear",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock"
+  ]
+ },
+ "Spirit|Farther Along": {
+  "discogsMaster": 190782,
+  "discogsTitle": "Farther Along",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock"
+  ]
+ },
+ "Spirit|Twelve Dreams of Dr. Sardonicus": {
+  "discogsMaster": 101986,
+  "discogsTitle": "Twelve Dreams Of Dr. Sardonicus",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock"
+  ]
+ },
+ "Spirogyra|St. Radigunds": {
+  "discogsMaster": 114332,
+  "discogsTitle": "St. Radigunds",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Spooky Tooth|Spooky Two": {
+  "discogsMaster": 24420,
+  "discogsTitle": "Spooky Two",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Spooky Tooth|The Mirror": {
+  "discogsMaster": 24442,
+  "discogsTitle": "The Mirror",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Experimental"
+  ]
+ },
+ "Stackridge|Extravaganza": {
+  "discogsMaster": 152407,
+  "discogsTitle": "Extravaganza",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock"
+  ]
+ },
+ "Stanley Clarke, Al Di Meola, Jean-Luc Ponty|The Rite of Strings": {
+  "discogsMaster": 328181,
+  "discogsTitle": "The Rite Of Strings",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Acoustic",
+   "Contemporary Jazz",
+   "Fusion"
+  ]
+ },
+ "Stanley Clarke|Stanley Clarke": {
+  "discogsMaster": 61616,
+  "discogsTitle": "Stanley Clarke",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Jazz-Funk",
+   "Fusion"
+  ]
+ },
+ "Steely Dan|Aja": {
+  "discogsMaster": 564528,
+  "discogsTitle": "Aja",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Steely Dan|Countdown to Ecstasy / Pretzel Logic": {
+  "discogsMaster": 16898,
+  "discogsTitle": "Countdown To Ecstasy / Pretzel Logic",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Jazz-Rock",
+   "Classic Rock"
+  ]
+ },
+ "Steely Dan|Pretzel Logic": {
+  "discogsMaster": 16984,
+  "discogsTitle": "Pretzel Logic",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Jazz-Rock",
+   "Pop Rock",
+   "Classic Rock"
+  ]
+ },
+ "Steely Dan|The Royal Scam": {
+  "discogsMaster": 16969,
+  "discogsTitle": "The Royal Scam",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Stepan Project|Lumina": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Stephen Stills|Stills": {
+  "discogsMaster": 104124,
+  "discogsTitle": "Stills",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Steve Hackett|Voyage of the Acolyte": {
+  "discogsMaster": 36288,
+  "discogsTitle": "Voyage Of The Acolyte",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Prog Rock"
+  ]
+ },
+ "Steve Hillage|Fish Rising": {
+  "discogsMaster": 4341,
+  "discogsTitle": "Fish Rising",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Space Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Steve Hillage|Live Herald": {
+  "discogsMaster": 4397,
+  "discogsTitle": "Live Herald",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Steve Winwood|Arc of a Diver": {
+  "discogsMaster": 76668,
+  "discogsTitle": "Arc Of A Diver",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Soft Rock",
+   "Pop Rock"
+  ]
+ },
+ "Stevie Wonder|Songs in the Key of Life": {
+  "discogsMaster": 87440,
+  "discogsTitle": "Songs In The Key Of Life",
+  "genres": [
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Soul",
+   "Disco"
+  ]
+ },
+ "Strassenjungs|Dauerlutscher": {
+  "discogsMaster": 364171,
+  "discogsTitle": "Dauerlutscher",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Punk"
+  ]
+ },
+ "Strawbs|Deadlines": {
+  "discogsMaster": 108624,
+  "discogsTitle": "Deadlines",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Strawbs|From the Witchwood": {
+  "discogsMaster": 108626,
+  "discogsTitle": "From The Witchwood",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Prog Rock"
+  ]
+ },
+ "Strawbs|Hero and Heroine": {
+  "discogsMaster": 109108,
+  "discogsTitle": "Hero And Heroine",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Classic Rock",
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Styx|Pieces of Eight": {
+  "discogsMaster": 67524,
+  "discogsTitle": "Pieces Of Eight",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Supersister|Present from Nancy": {
+  "discogsMaster": 251724,
+  "discogsTitle": "Present From Nancy",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Supersister|To the Highest Bidder": {
+  "discogsMaster": 341627,
+  "discogsTitle": "To The Highest Bidder",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Supertramp|...Famous Last Words...": {
+  "discogsMaster": 25423,
+  "discogsTitle": "\"...Famous Last Words...\"",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "AOR"
+  ]
+ },
+ "Supertramp|Breakfast in America": {
+  "discogsMaster": 25362,
+  "discogsTitle": "Breakfast In America",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Pop Rock"
+  ]
+ },
+ "Supertramp|Crime of the Century": {
+  "discogsMaster": 25374,
+  "discogsTitle": "Crime Of The Century",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Supertramp|Crisis? What Crisis?": {
+  "discogsMaster": 25400,
+  "discogsTitle": "Crisis? What Crisis?",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Pop Rock"
+  ]
+ },
+ "Supertramp|Even in the Quietest Moments...": {
+  "discogsMaster": 25381,
+  "discogsTitle": "Even In The Quietest Moments...",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Pop Rock"
+  ]
+ },
+ "Supertramp|Indelibly Stamped": {
+  "discogsMaster": 25388,
+  "discogsTitle": "Indelibly Stamped",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Art Rock"
+  ]
+ },
+ "Supertramp|Paris": {
+  "discogsMaster": 25404,
+  "discogsTitle": "Paris",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Pop Rock",
+   "Prog Rock"
+  ]
+ },
+ "Supertramp|Supertramp": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Syrius|Az ördög álarcosbálja": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "TSA|TSA": {
+  "discogsMaster": 245191,
+  "discogsTitle": "TSA",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Heavy Metal"
+  ]
+ },
+ "Talking Heads|Fear of Music": {
+  "discogsMaster": 39260,
+  "discogsTitle": "Fear Of Music",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "New Wave",
+   "Art Rock",
+   "Post-Punk"
+  ]
+ },
+ "Talking Heads|Little Creatures": {
+  "discogsMaster": 39301,
+  "discogsTitle": "Little Creatures",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "Pop Rock",
+   "New Wave"
+  ]
+ },
+ "Talking Heads|Naked": {
+  "discogsMaster": 39321,
+  "discogsTitle": "Naked",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "New Wave"
+  ]
+ },
+ "Talking Heads|Remain in Light": {
+  "discogsMaster": 25688,
+  "discogsTitle": "Remain In Light",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "New Wave",
+   "Art Rock"
+  ]
+ },
+ "Talking Heads|Speak in Tongues": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Talking Heads|Stop Making Sense": {
+  "discogsMaster": 39350,
+  "discogsTitle": "Stop Making Sense",
+  "genres": [
+   "Rock",
+   "Funk / Soul",
+   "Stage & Screen"
+  ],
+  "styles": [
+   "Funk",
+   "New Wave",
+   "Soundtrack",
+   "Post-Punk",
+   "Art Rock"
+  ]
+ },
+ "Tangerine Dream|Stratosfear": {
+  "discogsMaster": 13421,
+  "discogsTitle": "Stratosfear",
+  "genres": [
+   "Electronic"
+  ],
+  "styles": [
+   "Krautrock",
+   "Ambient"
+  ]
+ },
+ "The Alan Parsons Project|I Robot": {
+  "discogsMaster": 4338,
+  "discogsTitle": "I Robot",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Symphonic Rock",
+   "Prog Rock",
+   "Pop Rock"
+  ]
+ },
+ "The Beatles|Abbey Road": {
+  "discogsMaster": 24047,
+  "discogsTitle": "Abbey Road",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "The Beatles|The Beatles (White Album)": {
+  "discogsMaster": 180645,
+  "discogsTitle": "The Beatles",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Rock & Roll",
+   "Pop Rock",
+   "Psychedelic Rock",
+   "Experimental"
+  ]
+ },
+ "The Beatles|Yellow Submarine": {
+  "discogsMaster": 54565,
+  "discogsTitle": "Yellow Submarine",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Stage & Screen"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Soundtrack",
+   "Psychedelic Rock",
+   "Score"
+  ]
+ },
+ "The Blackbirds|No Destination": {
+  "discogsMaster": 464884,
+  "discogsTitle": "No Destination",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Psychedelic Rock",
+   "Beat",
+   "Krautrock"
+  ]
+ },
+ "The Cosmic Jokers|The Cosmic Jokers": {
+  "discogsMaster": 1196,
+  "discogsTitle": "The Cosmic Jokers",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Psychedelic Rock"
+  ]
+ },
+ "The Doobie Brothers|What Were Once Vices Are Now Habits": {
+  "discogsMaster": 95284,
+  "discogsTitle": "What Were Once Vices Are Now Habits",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Soft Rock",
+   "Classic Rock"
+  ]
+ },
+ "The Enid|Aerie Faerie Nonsense": {
+  "discogsMaster": 3022,
+  "discogsTitle": "Aerie Faerie Nonsense",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "The Enid|In the Region of the Summer Stars": {
+  "discogsMaster": 3011,
+  "discogsTitle": "In The Region Of The Summer Stars",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "The Flock|Dinosaur Swamps": {
+  "discogsMaster": 37427,
+  "discogsTitle": "Dinosaur Swamps",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Funk / Soul"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Jazz-Rock",
+   "Jazz-Funk",
+   "Acid Rock"
+  ]
+ },
+ "The Go-Betweens|Liberty Belle and the Black Diamond Express": {
+  "discogsMaster": 4695,
+  "discogsTitle": "Liberty Belle And The Black Diamond Express",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Indie Rock"
+  ]
+ },
+ "The Incredible String Band|The 5000 Spirits or the Layers of the Onion": {
+  "discogsMaster": 65665,
+  "discogsTitle": "The 5000 Spirits Or The Layers Of The Onion",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Acoustic",
+   "Psychedelic Rock",
+   "Folk"
+  ]
+ },
+ "The London Symphony Orchestra & Ian Anderson|A Classic Case": {
+  "discogsMaster": 38350,
+  "discogsTitle": "A Classic Case (The Music Of Jethro Tull)",
+  "genres": [
+   "Rock",
+   "Classical"
+  ],
+  "styles": [
+   "Modern Classical",
+   "Prog Rock"
+  ]
+ },
+ "The Moody Blues|A Question of Balance": {
+  "discogsMaster": 41282,
+  "discogsTitle": "A Question Of Balance",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "The Moody Blues|Days of Future Passed": {
+  "discogsMaster": 41294,
+  "discogsTitle": "Days Of Future Passed",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Symphonic Rock",
+   "Baroque Pop"
+  ]
+ },
+ "The Moody Blues|Every Good Boy Deserves Favour": {
+  "discogsMaster": 41295,
+  "discogsTitle": "Every Good Boy Deserves Favour",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Soft Rock",
+   "Prog Rock"
+  ]
+ },
+ "The Moody Blues|On the Threshold of a Dream": {
+  "discogsMaster": 41313,
+  "discogsTitle": "On The Threshold Of A Dream",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "The Moody Blues|Seventh Sojourn": {
+  "discogsMaster": 41317,
+  "discogsTitle": "Seventh Sojourn",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Soft Rock"
+  ]
+ },
+ "The Moody Blues|To Our Children's Children's Children": {
+  "discogsMaster": 41331,
+  "discogsTitle": "To Our Childrens Childrens Children",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock"
+  ]
+ },
+ "The Silos|The Silos": {
+  "discogsMaster": 303865,
+  "discogsTitle": "The Silos",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Country Rock",
+   "Rock & Roll"
+  ]
+ },
+ "The Sisters of Mercy|Vision Thing": {
+  "discogsMaster": 61848,
+  "discogsTitle": "Vision Thing",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "Goth Rock"
+  ]
+ },
+ "The Who|Who Are You": {
+  "discogsMaster": 68464,
+  "discogsTitle": "Who Are You",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Hard Rock"
+  ]
+ },
+ "The Wilde Flowers|The Wilde Flowers": {
+  "discogsMaster": 327530,
+  "discogsTitle": "The Wilde Flowers",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Beat",
+   "Rhythm & Blues"
+  ]
+ },
+ "The Zawinul Syndicate / Jaco Pastorius|The Immigrants / A Good Stitch for Golden Roads": {
+  "discogsMaster": 48811,
+  "discogsTitle": "The Immigrants",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Contemporary Jazz",
+   "Fusion"
+  ]
+ },
+ "Thin Lizzy|Bad Reputation": {
+  "discogsMaster": 52835,
+  "discogsTitle": "Bad Reputation",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Thin Lizzy|Black Rose": {
+  "discogsMaster": 52851,
+  "discogsTitle": "Black Rose (A Rock Legend)",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Hard Rock"
+  ]
+ },
+ "Thin Lizzy|Chinatown": {
+  "discogsMaster": 186708,
+  "discogsTitle": "Chinatown",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "Thin Lizzy|Fighting": {
+  "discogsMaster": 52820,
+  "discogsTitle": "Fighting",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Thin Lizzy|Jailbreak": {
+  "discogsMaster": 560951,
+  "discogsTitle": "Jailbreak",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock"
+  ]
+ },
+ "Thin Lizzy|Johnny the Fox": {
+  "discogsMaster": 52829,
+  "discogsTitle": "Johnny The Fox",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Rock & Roll"
+  ]
+ },
+ "Thin Lizzy|Live and Dangerous at Hammersmith 16 Nov 1976": {
+  "discogsMaster": 3929190,
+  "discogsTitle": "Live And Dangerous At Hammersmith 16 Nov 1976",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Thin Lizzy|Millennium Edition": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Thin Lizzy|Nightlife": {
+  "discogsMaster": 52815,
+  "discogsTitle": "Night Life",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "Thin Lizzy|Renegade": {
+  "discogsMaster": 52861,
+  "discogsTitle": "Renegade",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Classic Rock"
+  ]
+ },
+ "Thin Lizzy|Shades of a Blue Orphanage": {
+  "discogsMaster": 259506,
+  "discogsTitle": "Shades Of A Blue Orphanage",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "Thin Lizzy|Thin Lizzy": {
+  "discogsMaster": 1240808,
+  "discogsTitle": "Thin Lizzy",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Blues Rock"
+  ]
+ },
+ "Thin Lizzy|Thunder and Lightning": {
+  "discogsMaster": 52874,
+  "discogsTitle": "Thunder And Lightning",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Thin Lizzy|Vagabonds of the Western World": {
+  "discogsMaster": 52810,
+  "discogsTitle": "Vagabonds Of The Western World",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock",
+   "Rock & Roll"
+  ]
+ },
+ "Third Ear Band|The Magus": {
+  "discogsMaster": 680557,
+  "discogsTitle": "The Magus",
+  "genres": [
+   "Rock",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Alternative Rock",
+   "Art Rock",
+   "Folk Rock",
+   "Prog Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Thirsty Moon|Thirsty Moon": {
+  "discogsMaster": 9067,
+  "discogsTitle": "Thirsty Moon",
+  "genres": [
+   "Electronic",
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock",
+   "Jazz-Rock"
+  ]
+ },
+ "Tim Blake|Crystal Machine": {
+  "discogsMaster": 27993,
+  "discogsTitle": "Crystal Machine",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Experimental",
+   "Ambient"
+  ]
+ },
+ "Titus Groan|Titus Groan": {
+  "discogsMaster": 269374,
+  "discogsTitle": "Titus Groan",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Tom Tom Club|Boom Boom Chi Boom Boom": {
+  "discogsMaster": 90470,
+  "discogsTitle": "Boom Boom Chi Boom Boom",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Tracy Chapman|Crossroads": {
+  "discogsMaster": 180468,
+  "discogsTitle": "Crossroads",
+  "genres": [
+   "Rock",
+   "Funk / Soul",
+   "Pop"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Soul"
+  ]
+ },
+ "Tracy Chapman|Telling Stories": {
+  "discogsMaster": 105818,
+  "discogsTitle": "Telling Stories",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
+ "Traffic|John Barleycorn Must Die": {
+  "discogsMaster": 69017,
+  "discogsTitle": "John Barleycorn Must Die",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Blues Rock",
+   "Prog Rock"
+  ]
+ },
+ "Traffic|The Low Spark of High Heeled Boys": {
+  "discogsMaster": 69040,
+  "discogsTitle": "The Low Spark Of High Heeled Boys",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Prog Rock"
+  ]
+ },
+ "Traveling Wilburys|Vol. 1": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Tublatanka|Tublatanka": {
+  "discogsMaster": 416946,
+  "discogsTitle": "Tublatanka",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Twink|Think Pink": {
+  "discogsMaster": 69013,
+  "discogsTitle": "Think Pink",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Experimental",
+   "Prog Rock",
+   "Psychedelic Rock"
+  ]
+ },
+ "Twisted Sister|Come Out and Play": {
+  "discogsMaster": 68227,
+  "discogsTitle": "Come Out And Play",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Heavy Metal",
+   "Glam"
+  ]
+ },
+ "Twisted Sister|Love Is for Suckers": {
+  "discogsMaster": 145275,
+  "discogsTitle": "Love Is For Suckers",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Pop Rock",
+   "Heavy Metal",
+   "Glam"
+  ]
+ },
+ "UFO|UFO 2: Flying": {
+  "discogsMaster": 408917,
+  "discogsTitle": "UFO 2 - Flying - One Hour Space Rock / UFO 1",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock",
+   "Space Rock"
+  ]
+ },
+ "Univers Zero|Ceux du dehors": {
+  "discogsMaster": 53613,
+  "discogsTitle": "Ceux Du Dehors",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Avantgarde",
+   "Prog Rock"
+  ]
+ },
+ "Univers Zero|Phosphorescent Dreams": {
+  "discogsMaster": 668399,
+  "discogsTitle": "Phosphorescent Dreams",
+  "genres": [
+   "Jazz",
+   "Rock",
+   "Classical"
+  ],
+  "styles": [
+   "Fusion",
+   "Prog Rock",
+   "Art Rock",
+   "Experimental"
+  ]
+ },
+ "Univers Zero|Uzed": {
+  "discogsMaster": 53622,
+  "discogsTitle": "Uzed",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Unknown|Experimental": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Uriah Heep|Live in Europe 1979": {
+  "discogsMaster": 336162,
+  "discogsTitle": "Live In Europe 1979",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock"
+  ]
+ },
+ "Uriah Heep|Salisbury": {
+  "discogsMaster": 31396,
+  "discogsTitle": "Salisbury",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Psychedelic Rock",
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Uriah Heep|The Best of Uriah Heep": {
+  "discogsMaster": 300726,
+  "discogsTitle": "The Best Of Uriah Heep",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Hard Rock",
+   "Prog Rock"
+  ]
+ },
+ "Valeriu Sterian și Compania de Sunet|Antirăzboinică": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Valeriu Sterian și Compania de Sunet|S-a votat Codul penal": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Valeriu Sterian și Compania de Sunet|Valeriu Sterian și Compania de Sunet": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Valeriu Sterian și Compania de Sunet|Vino, Doamne!": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Valeriu Sterian|Evenimentul zilei... și altele": {
+  "discogsMaster": 550654,
+  "discogsTitle": "Evenimentul Zilei... Și Altele",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Folk Rock"
+  ]
+ },
+ "Van der Graaf Generator|Godbluff": {
+  "discogsMaster": 33419,
+  "discogsTitle": "Godbluff",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Art Rock"
+  ]
+ },
+ "Van der Graaf Generator|H to He, Who Am the Only One": {
+  "discogsMaster": 33422,
+  "discogsTitle": "H To He Who Am The Only One",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Van der Graaf Generator|Pawn Hearts": {
+  "discogsMaster": 33426,
+  "discogsTitle": "Pawn Hearts",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Various Artists|Formații rock 4": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Various Artists|Never Never Land": {
+  "discogsMaster": null,
+  "genres": [],
+  "notFoundIn": "discogs_20261201_masters.xml.gz",
+  "styles": []
+ },
+ "Walk Away|Penelopa": {
+  "discogsMaster": 433354,
+  "discogsTitle": "Penelopa",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Wallenstein|Charline": {
+  "discogsMaster": 294100,
+  "discogsTitle": "Charline",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock"
+  ]
+ },
+ "Wallenstein|Stories, Songs & Symphonies": {
+  "discogsMaster": 3956,
+  "discogsTitle": "Stories, Songs & Symphonies",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Krautrock",
+   "Prog Rock"
+  ]
+ },
+ "Wapassou|Salammbô": {
+  "discogsMaster": 243115,
+  "discogsTitle": "Salammbô",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Weather Report|Heavy Weather": {
+  "discogsMaster": 21748,
+  "discogsTitle": "Heavy Weather",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Weather Report|I Sing the Body Electric": {
+  "discogsMaster": 21679,
+  "discogsTitle": "I Sing The Body Electric",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Weather Report|Mr. Gone": {
+  "discogsMaster": 21757,
+  "discogsTitle": "Mr. Gone",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Weather Report|Mysterious Traveller": {
+  "discogsMaster": 21696,
+  "discogsTitle": "Mysterious Traveller",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Weather Report|Night Passage": {
+  "discogsMaster": 21718,
+  "discogsTitle": "Night Passage",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Afro-Cuban Jazz",
+   "Fusion"
+  ]
+ },
+ "Weather Report|Sportin' Life": {
+  "discogsMaster": 48712,
+  "discogsTitle": "Sportin' Life",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Weather Report|Sweetnighter": {
+  "discogsMaster": 21688,
+  "discogsTitle": "Sweetnighter",
+  "genres": [
+   "Jazz"
+  ],
+  "styles": [
+   "Fusion",
+   "Contemporary Jazz"
+  ]
+ },
+ "Weather Report|Tale Spinnin'": {
+  "discogsMaster": 21708,
+  "discogsTitle": "Tale Spinnin'",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion"
+  ]
+ },
+ "Weather Report|Weather Report (1971)": {
+  "discogsMaster": 1306993,
+  "discogsTitle": "Weather Report",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Weather Report|Weather Report (1982)": {
+  "discogsMaster": 1306993,
+  "discogsTitle": "Weather Report",
+  "genres": [
+   "Jazz",
+   "Rock"
+  ],
+  "styles": [
+   "Fusion",
+   "Jazz-Rock"
+  ]
+ },
+ "Whitesnake|Ready an' Willing": {
+  "discogsMaster": 11245,
+  "discogsTitle": "Ready An' Willing",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Blues Rock",
+   "Hard Rock"
+  ]
+ },
+ "Wigwam|Being": {
+  "discogsMaster": 341559,
+  "discogsTitle": "Being",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Wigwam|Fairyport": {
+  "discogsMaster": 31145,
+  "discogsTitle": "Fairyport",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Wings|London Town": {
+  "discogsMaster": 48936,
+  "discogsTitle": "London Town",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Wings|Venus and Mars": {
+  "discogsMaster": 48955,
+  "discogsTitle": "Venus And Mars",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Wishbone Ash|Argus": {
+  "discogsMaster": 46956,
+  "discogsTitle": "Argus",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Ballad",
+   "Hard Rock",
+   "Folk Rock"
+  ]
+ },
+ "Wyatt, Atzmon, Stephen|...for the ghosts within": {
+  "discogsMaster": 284627,
+  "discogsTitle": "'..........For The Ghosts Within'",
+  "genres": [
+   "Jazz",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Smooth Jazz",
+   "Neofolk",
+   "Pop Rock"
+  ]
+ },
+ "Yes|Fragile": {
+  "discogsMaster": 34934,
+  "discogsTitle": "Fragile",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock",
+   "Symphonic Rock"
+  ]
+ },
+ "Yes|Going for the One": {
+  "discogsMaster": 35199,
+  "discogsTitle": "Going For The One",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Yes|Relayer": {
+  "discogsMaster": 35126,
+  "discogsTitle": "Relayer",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Prog Rock"
+  ]
+ },
+ "Yusuf|An Other Cup": {
+  "discogsMaster": 49464,
+  "discogsTitle": "An Other Cup",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Acoustic"
+  ]
+ },
+ "Yusuf|Roadsinger": {
+  "discogsMaster": 339639,
+  "discogsTitle": "Roadsinger",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Acoustic",
+   "Vocal"
+  ]
+ },
+ "Zodiac|Music in the Universe": {
+  "discogsMaster": 167966,
+  "discogsTitle": "Music In The Universe",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Space Rock",
+   "Prog Rock",
+   "Disco"
+  ]
+ }
+}

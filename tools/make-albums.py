@@ -12,13 +12,15 @@ Writes:
 tools/sort-names.json lists the names that are not filed as written.
 tools/artists.json says which cover texts stand for which artists; a text not
 listed there is one artist.
+sql/010-styles.sql fills genres and styles (run after 006). tools/album-styles.json holds what was
+found in the Discogs dump, tools/main-styles.json and tools/fine-styles.json the hand-made choices.
 tools/artist-countries.json gives each artist's countries of origin (where a band
 formed, where a person was born) as two-letter codes.
 
 Run after adding records:  python3 tools/make-albums.py
 Then run sql/update.sql (all four scripts in one) in the portal Query editor.
 """
-import json, os, re
+import glob, importlib.util, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -246,6 +248,204 @@ SELECT (SELECT COUNT(*) FROM dbo.ArtistCountries) AS Links,
         f.write("\n".join(lines) + "\n")
     print("%d countries, %d links -> sql/008-countries.sql" % (len(codes), len(links)))
 
+def look_up_styles(rows):
+    """Looks up in the Discogs dump (folder "discogs" next to the repo) the albums not looked up yet."""
+    dumps = sorted(glob.glob(os.path.join(os.path.dirname(ROOT), "discogs", "*masters.xml.gz")))
+    path = os.path.join(ROOT, "tools", "album-styles.json")
+    known = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            known = json.load(f)
+    dump = os.path.basename(dumps[-1]) if dumps else None
+    new = [a + "|" + b for a, b in rows
+           if not (known.get(a + "|" + b, {}).get("discogsMaster") or (dump and known.get(a + "|" + b, {}).get("notFoundIn") == dump))]
+    if not new:
+        return
+    if not dumps:
+        print("warning: no Discogs dump found, %d albums not looked up" % len(new))
+        return
+    print("looking up %d albums in %s ..." % (len(new), dump))
+    spec = importlib.util.spec_from_file_location("match_styles", os.path.join(ROOT, "tools", "match-styles.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    module.main(dumps[-1])
+
+def styles_for(rows, artists):
+    """Returns parents {style: parent}, artist links, album style links and album genre links.
+    Discogs styles come from album-styles.json, main styles from main-styles.json,
+    fine styles (and their parents) from fine-styles.json."""
+    def load(name):
+        with open(os.path.join(ROOT, "tools", name), encoding="utf-8") as f:
+            return json.load(f)
+    disc, mains, fine = load("album-styles.json"), load("main-styles.json"), load("fine-styles.json")
+    parents, spelling = dict(fine["parents"]), {}
+    def style(name):   # the database ignores capitals, so keep one spelling per name
+        return spelling.setdefault(name.lower(), name)
+    for child, parent in fine["parents"].items():
+        style(child)
+        if parent:
+            style(parent)
+    used = {n for names in artists for n in names}
+    artist_links = []
+    for name, v in mains.items():
+        if name in used:
+            by = v.get("source", "Claude")   # "Adi" where he chose the styles
+            artist_links.append((name, style(v["main"]), 1, 1, by))
+            artist_links += [(name, style(s), 0, i, by) for i, s in enumerate(v["also"], 2)]
+    album_links, genre_links = [], []
+    for (credit, title), names in zip(rows, artists):
+        found = disc.get(credit + "|" + title, {})
+        genre_links += [(credit, title, g, i) for i, g in enumerate(found.get("genres", []), 1)]
+        links = {}   # style -> (is main, source)
+        listed = next((n for n in names if n in mains), None)
+        if listed:
+            by = mains[listed].get("source", "Claude")
+            links[style(mains[listed]["albums"].get(title, mains[listed]["main"]))] = (1, by)
+            if by == "Adi":
+                for s in mains[listed]["also"]:
+                    links.setdefault(style(s), (0, by))
+        finer = next((n for n in names if n in fine["artists"]), None)
+        if finer:
+            for s in fine["artists"][finer]["albums"].get(title, fine["artists"][finer]["styles"]):
+                links.setdefault(style(s), (0, "Claude"))
+        for s in found.get("styles", []):
+            links.setdefault(style(s), (0, "Discogs"))
+        album_links += [(credit, title, s, is_main, i, source)
+                        for i, (s, (is_main, source)) in enumerate(links.items(), 1)]
+    for name in spelling.values():
+        parents.setdefault(name, None)
+    return parents, artist_links, album_links, genre_links
+
+def write_styles_sql(rows, artists):
+    q = lambda t: "NULL" if t is None else "N'" + t.replace("'", "''") + "'"
+    value = lambda v: str(v) if isinstance(v, int) else q(v)
+    parents, artist_links, album_links, genre_links = styles_for(rows, artists)
+
+    def insert(table, columns, data):
+        return ["INSERT INTO %s (%s) VALUES\n" % (table, columns)
+                + ",\n".join("    (%s)" % ", ".join(value(v) for v in r) for r in data[i:i + 500]) + ";"
+                for i in range(0, len(data), 500)]
+
+    lines = [
+        "-- 010: genres and styles of albums and artists (%d styles, %d album links)." % (len(parents), len(album_links)),
+        "-- Made by tools/make-albums.py. Run after 006. Safe to run again: the links are rebuilt.",
+        "-- Run the whole file at once.", "",
+        "SET XACT_ABORT ON;   -- any error undoes everything",
+        "BEGIN TRANSACTION;", "",
+        STYLE_TABLES,
+        "CREATE TABLE #Style (Name NVARCHAR(100), Parent NVARCHAR(100));",
+        "CREATE TABLE #ArtistStyle (Artist NVARCHAR(200), Style NVARCHAR(100), IsMain BIT, Position INT, Source NVARCHAR(20));",
+        "CREATE TABLE #AlbumStyle (Credit NVARCHAR(200), Title NVARCHAR(300), Style NVARCHAR(100), IsMain BIT, Position INT, Source NVARCHAR(20));",
+        "CREATE TABLE #AlbumGenre (Credit NVARCHAR(200), Title NVARCHAR(300), Genre NVARCHAR(100), Position INT);", ""]
+    lines += insert("#Style", "Name, Parent", sorted(parents.items()))
+    lines += insert("#ArtistStyle", "Artist, Style, IsMain, Position, Source", artist_links)
+    lines += insert("#AlbumStyle", "Credit, Title, Style, IsMain, Position, Source", album_links)
+    lines += insert("#AlbumGenre", "Credit, Title, Genre, Position", genre_links)
+    lines.append(STYLE_FILL)
+    with open(os.path.join(ROOT, "sql", "010-styles.sql"), "w", encoding="utf-8", newline="\n") as f:
+        f.write("\n".join(lines) + "\n")
+    main_albums = sum(1 for x in album_links if x[3])
+    print("%d styles, %d album style links, %d albums with a main style, %d genre links -> sql/010-styles.sql"
+          % (len(parents), len(album_links), main_albums, len(genre_links)))
+
+STYLE_TABLES = """IF OBJECT_ID(N'dbo.Styles', N'U') IS NULL
+    CREATE TABLE dbo.Styles (
+        Id        INT IDENTITY(1,1) NOT NULL CONSTRAINT PK_Styles PRIMARY KEY,
+        Name      NVARCHAR(100)     NOT NULL CONSTRAINT UQ_Styles_Name UNIQUE,
+        ParentId  INT               NULL CONSTRAINT FK_Styles_Parent REFERENCES dbo.Styles (Id)
+    );
+
+IF OBJECT_ID(N'dbo.Genres', N'U') IS NULL
+    CREATE TABLE dbo.Genres (
+        Id    INT IDENTITY(1,1) NOT NULL CONSTRAINT PK_Genres PRIMARY KEY,
+        Name  NVARCHAR(100)     NOT NULL CONSTRAINT UQ_Genres_Name UNIQUE
+    );
+
+IF OBJECT_ID(N'dbo.ArtistStyles', N'U') IS NULL
+    CREATE TABLE dbo.ArtistStyles (
+        ArtistId  INT          NOT NULL CONSTRAINT FK_ArtistStyles_Artists REFERENCES dbo.Artists (Id) ON DELETE CASCADE,
+        StyleId   INT          NOT NULL CONSTRAINT FK_ArtistStyles_Styles  REFERENCES dbo.Styles (Id),
+        IsMain    BIT          NOT NULL,
+        Position  INT          NOT NULL,
+        Source    NVARCHAR(20) NOT NULL,
+        CONSTRAINT PK_ArtistStyles PRIMARY KEY (ArtistId, StyleId)
+    );
+
+IF OBJECT_ID(N'dbo.AlbumStyles', N'U') IS NULL
+    CREATE TABLE dbo.AlbumStyles (
+        AlbumId   INT          NOT NULL CONSTRAINT FK_AlbumStyles_Albums REFERENCES dbo.Albums (Id) ON DELETE CASCADE,
+        StyleId   INT          NOT NULL CONSTRAINT FK_AlbumStyles_Styles REFERENCES dbo.Styles (Id),
+        IsMain    BIT          NOT NULL,
+        Position  INT          NOT NULL,
+        Source    NVARCHAR(20) NOT NULL,
+        CONSTRAINT PK_AlbumStyles PRIMARY KEY (AlbumId, StyleId)
+    );
+
+IF OBJECT_ID(N'dbo.AlbumGenres', N'U') IS NULL
+    CREATE TABLE dbo.AlbumGenres (
+        AlbumId   INT NOT NULL CONSTRAINT FK_AlbumGenres_Albums REFERENCES dbo.Albums (Id) ON DELETE CASCADE,
+        GenreId   INT NOT NULL CONSTRAINT FK_AlbumGenres_Genres REFERENCES dbo.Genres (Id),
+        Position  INT NOT NULL,
+        CONSTRAINT PK_AlbumGenres PRIMARY KEY (AlbumId, GenreId)
+    );
+"""
+
+STYLE_FILL = """
+INSERT INTO dbo.Styles (Name)
+SELECT s.Name FROM #Style s
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Styles x WHERE x.Name = s.Name);
+
+UPDATE x SET ParentId = p.Id
+FROM dbo.Styles x
+JOIN #Style s ON s.Name = x.Name
+LEFT JOIN dbo.Styles p ON p.Name = s.Parent;
+
+INSERT INTO dbo.Genres (Name)
+SELECT DISTINCT g.Genre FROM #AlbumGenre g
+WHERE NOT EXISTS (SELECT 1 FROM dbo.Genres x WHERE x.Name = g.Genre);
+
+DELETE FROM dbo.ArtistStyles;
+DELETE FROM dbo.AlbumStyles;
+DELETE FROM dbo.AlbumGenres;
+
+INSERT INTO dbo.ArtistStyles (ArtistId, StyleId, IsMain, Position, Source)
+SELECT a.Id, s.Id, l.IsMain, l.Position, l.Source
+FROM #ArtistStyle l
+JOIN dbo.Artists a ON a.Name = l.Artist
+JOIN dbo.Styles  s ON s.Name = l.Style;
+
+INSERT INTO dbo.AlbumStyles (AlbumId, StyleId, IsMain, Position, Source)
+SELECT al.Id, s.Id, l.IsMain, l.Position, l.Source
+FROM #AlbumStyle l
+JOIN dbo.Albums al ON al.Artist = l.Credit AND al.Album = l.Title
+JOIN dbo.Styles s  ON s.Name = l.Style;
+
+INSERT INTO dbo.AlbumGenres (AlbumId, GenreId, Position)
+SELECT al.Id, g.Id, l.Position
+FROM #AlbumGenre l
+JOIN dbo.Albums al ON al.Artist = l.Credit AND al.Album = l.Title
+JOIN dbo.Genres g  ON g.Name = l.Genre;
+
+DROP TABLE #Style;
+DROP TABLE #ArtistStyle;
+DROP TABLE #AlbumStyle;
+DROP TABLE #AlbumGenre;
+
+IF EXISTS (SELECT 1 FROM sys.database_principals WHERE name = N'entckidu-web')
+BEGIN
+    GRANT SELECT ON OBJECT::dbo.Styles TO [entckidu-web];
+    GRANT SELECT ON OBJECT::dbo.Genres TO [entckidu-web];
+    GRANT SELECT ON OBJECT::dbo.ArtistStyles TO [entckidu-web];
+    GRANT SELECT ON OBJECT::dbo.AlbumStyles TO [entckidu-web];
+    GRANT SELECT ON OBJECT::dbo.AlbumGenres TO [entckidu-web];
+END;
+
+COMMIT;
+
+SELECT (SELECT COUNT(*) FROM dbo.Styles)      AS Styles,
+       (SELECT COUNT(*) FROM dbo.AlbumStyles) AS AlbumStyleLinks,
+       (SELECT COUNT(*) FROM dbo.AlbumStyles WHERE IsMain = 1) AS AlbumsWithMainStyle;"""
+
 def write_covers(rows):
     """One photo per album (the first one listed), keyed by "cover text|album"."""
     s = open(os.path.join(ROOT, "site", "index.html"), encoding="utf-8").read()
@@ -280,8 +480,9 @@ def write_all_sql():
     parts = [("002-seed-albums.sql", "SELECT COUNT(*) AS AlbumsInTable"),
              ("006-artists.sql", "SELECT (SELECT COUNT(*) FROM dbo.Artists)"),
              ("007-sort-names.sql", "    SELECT COUNT(SortName)"),
-             ("008-countries.sql", "SELECT (SELECT COUNT(*) FROM dbo.ArtistCountries)")]
-    lines = ["-- Everything to update the database, in one script (002, 006, 007, 008).",
+             ("008-countries.sql", "SELECT (SELECT COUNT(*) FROM dbo.ArtistCountries)"),
+             ("010-styles.sql", "SELECT (SELECT COUNT(*) FROM dbo.Styles)")]
+    lines = ["-- Everything to update the database, in one script (002, 006, 007, 008, 010).",
              "-- Made by tools/make-albums.py. Safe to run again. Run the whole file at once.", "",
              "SET NOCOUNT ON;", "SET XACT_ABORT ON;   -- any error undoes everything", "BEGIN TRANSACTION;"]
     for name, result in parts:
@@ -296,7 +497,10 @@ def write_all_sql():
        (SELECT COUNT(*) FROM dbo.Artists)         AS Artists,
        (SELECT COUNT(*) FROM dbo.ArtistCountries) AS CountryLinks,
        (SELECT COUNT(*) FROM dbo.Artists a
-         WHERE NOT EXISTS (SELECT 1 FROM dbo.ArtistCountries x WHERE x.ArtistId = a.Id)) AS ArtistsWithoutCountry;"""]
+         WHERE NOT EXISTS (SELECT 1 FROM dbo.ArtistCountries x WHERE x.ArtistId = a.Id)) AS ArtistsWithoutCountry,
+       (SELECT COUNT(*) FROM dbo.Styles)          AS Styles,
+       (SELECT COUNT(*) FROM dbo.AlbumStyles)     AS AlbumStyleLinks,
+       (SELECT COUNT(*) FROM dbo.AlbumStyles WHERE IsMain = 1) AS AlbumsWithMainStyle;"""]
     with open(os.path.join(ROOT, "sql", "update.sql"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
     print("all in one -> sql/update.sql")
@@ -311,4 +515,6 @@ if __name__ == "__main__":
     write_covers(rows)
     write_json(rows, artists)
     print("%d albums -> sql/002-seed-albums.sql, site/data/albums.json" % len(rows))
+    look_up_styles(rows)
+    write_styles_sql(rows, artists)
     write_all_sql()
