@@ -1939,6 +1939,11 @@
   "The Beatles": {
    "styles": [],
    "albums": {
+    "Revolver": ["Pop Rock"],
+    "Sgt. Pepper's Lonely Hearts Club Band": ["Pop Rock"],
+    "Rubber Soul": ["Pop Rock"],
+    "1962-1966": ["Pop Rock"],
+    "1967-1970": ["Pop Rock"],
     "Abbey Road": [
      "Pop Rock"
     ],

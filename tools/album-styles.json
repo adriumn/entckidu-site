@@ -891,6 +891,16 @@
    "Folk Rock"
   ]
  },
+ "Bob Seger|Beautiful Loser": {
+  "discogsMaster": 66125,
+  "discogsTitle": "Beautiful Loser",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Rock & Roll"
+  ]
+ },
  "Boston|Third Stage": {
   "discogsMaster": 59381,
   "discogsTitle": "Third Stage",
@@ -3050,6 +3060,19 @@
    "Post-Punk"
   ]
  },
+ "Gary Brooker|Lead Me to the Water": {
+  "discogsMaster": 1066267,
+  "discogsTitle": "Lead Me To The Water",
+  "genres": [
+   "Rock",
+   "Reggae",
+   "Pop"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Reggae-Pop"
+  ]
+ },
  "Genesis|A Trick of the Tail": {
   "discogsMaster": 28748,
   "discogsTitle": "A Trick Of The Tail",
@@ -3355,6 +3378,16 @@
   "styles": [
    "Folk Rock"
   ]
+ },
+ "Graham Nash|Earth & Sky": {
+  "discogsMaster": 70757,
+  "discogsTitle": "Earth & Sky",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": []
  },
  "Grateful Dead|Blues for Allah": {
   "discogsMaster": 18456,
@@ -4210,6 +4243,19 @@
   "notFoundIn": "discogs_20261201_masters.xml.gz",
   "styles": []
  },
+ "Jesse Colin Young|Light Shine": {
+  "discogsMaster": 190787,
+  "discogsTitle": "Light Shine",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Folk Rock",
+   "Pop Rock"
+  ]
+ },
  "Jethro Tull|20 Years of Jethro Tull": {
   "discogsMaster": 964809,
   "discogsTitle": "20 Years Of Jethro Tull",
@@ -4802,6 +4848,18 @@
    "Hard Rock"
   ]
  },
+ "Kate Bush|Aerial": {
+  "discogsMaster": 28811,
+  "discogsTitle": "Aerial",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Art Rock",
+   "Pop Rock"
+  ]
+ },
  "Kate Bush|Lionheart": {
   "discogsMaster": 28522,
   "discogsTitle": "Lionheart",
@@ -4825,6 +4883,18 @@
   "styles": [
    "Folk Rock",
    "Prog Rock"
+  ]
+ },
+ "Kenny Rogers & The First Edition|The Ballad of Calico": {
+  "discogsMaster": 328777,
+  "discogsTitle": "The Ballad Of Calico",
+  "genres": [
+   "Rock",
+   "Pop",
+   "Folk, World, & Country"
+  ],
+  "styles": [
+   "Country"
   ]
  },
  "Kenny Rogers|I Prefer the Moonlight": {
@@ -5245,6 +5315,17 @@
    "Art Rock"
   ]
  },
+ "Lou Reed|Coney Island Baby": {
+  "discogsMaster": 44292,
+  "discogsTitle": "Coney Island Baby",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Classic Rock",
+   "Glam"
+  ]
+ },
  "Lou Reed|Growing Up in Public": {
   "discogsMaster": 44304,
   "discogsTitle": "Growing Up In Public",
@@ -5252,6 +5333,29 @@
    "Rock"
   ],
   "styles": []
+ },
+ "Lou Reed|Lou Reed Live": {
+  "discogsMaster": 44323,
+  "discogsTitle": "Lou Reed Live",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Glam",
+   "Classic Rock"
+  ]
+ },
+ "Lou Reed|New York": {
+  "discogsMaster": 44356,
+  "discogsTitle": "New York",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Art Rock",
+   "Rock & Roll",
+   "Pop Rock"
+  ]
  },
  "Lou Reed|Rock and Roll Heart": {
   "discogsMaster": 44373,
@@ -5298,6 +5402,17 @@
    "Art Rock",
    "Jazz-Rock",
    "Rock & Roll"
+  ]
+ },
+ "Lou Reed|Transformer": {
+  "discogsMaster": 314230,
+  "discogsTitle": "Transformer",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Rock & Roll",
+   "Glam"
   ]
  },
  "Machiavel|Jester": {
@@ -6746,6 +6861,18 @@
    "Pop"
   ],
   "styles": [
+   "Pop Rock"
+  ]
+ },
+ "Paul McCartney|Pipes of Peace": {
+  "discogsMaster": 92548,
+  "discogsTitle": "Pipes Of Peace",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Soft Rock",
    "Pop Rock"
   ]
  },
@@ -8718,6 +8845,30 @@
    "Soft Rock"
   ]
  },
+ "The Beatles|1962-1966": {
+  "discogsMaster": 23881,
+  "discogsTitle": "1962-1966",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Beat",
+   "Pop Rock",
+   "Rock & Roll"
+  ]
+ },
+ "The Beatles|1967-1970": {
+  "discogsMaster": 24155,
+  "discogsTitle": "1967-1970",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Psychedelic Rock"
+  ]
+ },
  "The Beatles|Abbey Road": {
   "discogsMaster": 24047,
   "discogsTitle": "Abbey Road",
@@ -8725,6 +8876,41 @@
    "Rock"
   ],
   "styles": [
+   "Pop Rock"
+  ]
+ },
+ "The Beatles|Revolver": {
+  "discogsMaster": 45284,
+  "discogsTitle": "Revolver",
+  "genres": [
+   "Rock"
+  ],
+  "styles": [
+   "Psychedelic Rock",
+   "Pop Rock"
+  ]
+ },
+ "The Beatles|Rubber Soul": {
+  "discogsMaster": 45526,
+  "discogsTitle": "Rubber Soul",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Beat"
+  ]
+ },
+ "The Beatles|Sgt. Pepper's Lonely Hearts Club Band": {
+  "discogsMaster": 23934,
+  "discogsTitle": "Sgt. Pepper's Lonely Hearts Club Band",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "styles": [
+   "Rock & Roll",
+   "Psychedelic Rock",
    "Pop Rock"
   ]
  },
@@ -9178,6 +9364,18 @@
    "Space Rock",
    "Experimental",
    "Ambient"
+  ]
+ },
+ "Tina Turner|Break Every Rule": {
+  "discogsMaster": 85278,
+  "discogsTitle": "Break Every Rule",
+  "genres": [
+   "Electronic",
+   "Rock"
+  ],
+  "styles": [
+   "Pop Rock",
+   "Disco"
   ]
  },
  "Titus Groan|Titus Groan": {

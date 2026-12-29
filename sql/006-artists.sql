@@ -1,4 +1,4 @@
--- 006: artists and which albums they are on (892 albums, 905 links).
+-- 006: artists and which albums they are on (909 albums, 922 links).
 -- Made by tools/make-albums.py. Run after 002. Safe to run again: the links are rebuilt.
 -- Run the whole file at once. dbo.Albums is not changed.
 
@@ -105,6 +105,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Bob Dylan', N'Desire', N'Bob Dylan', 1),
     (N'Bob Dylan', N'Modern Times', N'Bob Dylan', 1),
     (N'Bob Dylan', N'Street-Legal', N'Bob Dylan', 1),
+    (N'Bob Seger', N'Beautiful Loser', N'Bob Seger', 1),
     (N'Boston', N'Third Stage', N'Boston', 1),
     (N'Brand X', N'Masques', N'Brand X', 1),
     (N'Brand X', N'Moroccan Roll', N'Brand X', 1),
@@ -305,6 +306,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Fripp & Eno', N'Evening Star', N'Brian Eno', 3),
     (N'Fruupp', N'Future Legends', N'Fruupp', 1),
     (N'Gang of Four', N'Solid Gold', N'Gang of Four', 1),
+    (N'Gary Brooker', N'Lead Me to the Water', N'Gary Brooker', 1),
     (N'Genesis', N'A Trick of the Tail', N'Genesis', 1),
     (N'Genesis', N'Foxtrot', N'Genesis', 1),
     (N'Genesis', N'The Lamb Lies Down on Broadway', N'Genesis', 1),
@@ -332,6 +334,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Gong', N'You', N'Gong', 1),
     (N'Gong', N'Zero to Infinity', N'Gong', 1),
     (N'Gordon Lightfoot', N'Dream Street Rose', N'Gordon Lightfoot', 1),
+    (N'Graham Nash', N'Earth & Sky', N'Graham Nash', 1),
     (N'Grateful Dead', N'Blues for Allah', N'Grateful Dead', 1),
     (N'Gravy Train', N'Gravy Train', N'Gravy Train', 1),
     (N'Grobschnitt', N'Ballermann', N'Grobschnitt', 1),
@@ -411,6 +414,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Jeff Beck with the Jan Hammer Group', N'Live', N'Jeff Beck', 1),
     (N'Jenghiz Khan', N'Well Cut', N'Jenghiz Khan', 1),
     (N'Jerry Harrison', N'Casual Gods', N'Jerry Harrison', 1),
+    (N'Jesse Colin Young', N'Light Shine', N'Jesse Colin Young', 1),
     (N'Jethro Tull', N'20 Years of Jethro Tull', N'Jethro Tull', 1),
     (N'Jethro Tull', N'A', N'Jethro Tull', 1),
     (N'Jethro Tull', N'A Little Light Music', N'Jethro Tull', 1),
@@ -462,10 +466,12 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Kansas', N'Leftoverture', N'Kansas', 1),
     (N'Kansas', N'Point of Know Return', N'Kansas', 1),
     (N'Katapult', N'Katapult', N'Katapult', 1),
+    (N'Kate Bush', N'Aerial', N'Kate Bush', 1),
     (N'Kate Bush', N'Lionheart', N'Kate Bush', 1),
     (N'Kebnekajse', N'Resa mot okänt mål', N'Kebnekajse', 1),
     (N'Kenny Rogers', N'I Prefer the Moonlight', N'Kenny Rogers', 1),
     (N'Kenny Rogers', N'We''ve Got Tonight', N'Kenny Rogers', 1),
+    (N'Kenny Rogers & The First Edition', N'The Ballad of Calico', N'Kenny Rogers', 1),
     (N'Kevin Ayers', N'Bananamour', N'Kevin Ayers', 1),
     (N'Kevin Ayers', N'Joy of a Toy', N'Kevin Ayers', 1),
     (N'Kevin Ayers', N'Sweet Deceiver', N'Kevin Ayers', 1),
@@ -505,13 +511,19 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Locomotiv GT', N'Mindenki', N'Locomotiv GT', 1),
     (N'Logos', N'L''enigma della vita', N'Logos', 1),
     (N'Lou Reed', N'Berlin', N'Lou Reed', 1),
+    (N'Lou Reed', N'Coney Island Baby', N'Lou Reed', 1),
     (N'Lou Reed', N'Growing Up in Public', N'Lou Reed', 1),
+    (N'Lou Reed', N'Lou Reed Live', N'Lou Reed', 1),
+    (N'Lou Reed', N'New York', N'Lou Reed', 1),
     (N'Lou Reed', N'Rock and Roll Heart', N'Lou Reed', 1),
     (N'Lou Reed', N'Rock n Roll Animal', N'Lou Reed', 1),
     (N'Lou Reed', N'Street Hassle', N'Lou Reed', 1),
     (N'Lou Reed', N'The Bells', N'Lou Reed', 1),
+    (N'Lou Reed', N'Transformer', N'Lou Reed', 1),
     (N'Machiavel', N'Jester', N'Machiavel', 1),
-    (N'Magma', N'2: 1001° Centigrades', N'Magma', 1),
+    (N'Magma', N'2: 1001° Centigrades', N'Magma', 1);
+
+INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Magma', N'Köhntarkösz', N'Magma', 1),
     (N'Magma', N'Magma', N'Magma', 1),
     (N'Magma', N'Mekanïk Kommandöh', N'Magma', 1),
@@ -521,9 +533,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Mahagon', N'Mahagon', N'Mahagon', 1),
     (N'Mahagon', N'Slunečnice pro Vincenta van Gogha', N'Mahagon', 1),
     (N'Mahavishnu Orchestra', N'Birds of Fire', N'Mahavishnu Orchestra', 1),
-    (N'Mahavishnu Orchestra', N'The Inner Mounting Flame', N'Mahavishnu Orchestra', 1);
-
-INSERT INTO #Links (Credit, Title, Name, Position) VALUES
+    (N'Mahavishnu Orchestra', N'The Inner Mounting Flame', N'Mahavishnu Orchestra', 1),
     (N'Mahavishnu Orchestra', N'Visions of the Emerald Beyond', N'Mahavishnu Orchestra', 1),
     (N'Manowar', N'Kings of Metal', N'Manowar', 1),
     (N'Manuel Göttsching', N'E2-E4', N'Manuel Göttsching', 1),
@@ -648,6 +658,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Patti Smith Group', N'Easter', N'Patti Smith Group', 1),
     (N'Paul & Linda McCartney', N'Ram', N'Paul McCartney', 1),
     (N'Paul McCartney', N'McCartney', N'Paul McCartney', 1),
+    (N'Paul McCartney', N'Pipes of Peace', N'Paul McCartney', 1),
     (N'Paul Simon', N'Graceland', N'Paul Simon', 1),
     (N'Paul Simon', N'Hearts and Bones', N'Paul Simon', 1),
     (N'Paul Simon', N'One-Trick Pony', N'Paul Simon', 1),
@@ -826,7 +837,12 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'The Alan Parsons Project', N'Pyramid', N'The Alan Parsons Project', 1),
     (N'The Alan Parsons Project', N'Stereotomy', N'The Alan Parsons Project', 1),
     (N'The Alan Parsons Project', N'The Turn of a Friendly Card', N'The Alan Parsons Project', 1),
+    (N'The Beatles', N'1962-1966', N'The Beatles', 1),
+    (N'The Beatles', N'1967-1970', N'The Beatles', 1),
     (N'The Beatles', N'Abbey Road', N'The Beatles', 1),
+    (N'The Beatles', N'Revolver', N'The Beatles', 1),
+    (N'The Beatles', N'Rubber Soul', N'The Beatles', 1),
+    (N'The Beatles', N'Sgt. Pepper''s Lonely Hearts Club Band', N'The Beatles', 1),
     (N'The Beatles', N'The Beatles (White Album)', N'The Beatles', 1),
     (N'The Beatles', N'Yellow Submarine', N'The Beatles', 1),
     (N'The Blackbirds', N'No Destination', N'The Blackbirds', 1),
@@ -867,6 +883,7 @@ INSERT INTO #Links (Credit, Title, Name, Position) VALUES
     (N'Third Ear Band', N'The Magus', N'Third Ear Band', 1),
     (N'Thirsty Moon', N'Thirsty Moon', N'Thirsty Moon', 1),
     (N'Tim Blake', N'Crystal Machine', N'Tim Blake', 1),
+    (N'Tina Turner', N'Break Every Rule', N'Tina Turner', 1),
     (N'Titus Groan', N'Titus Groan', N'Titus Groan', 1),
     (N'Tom Tom Club', N'Boom Boom Chi Boom Boom', N'Tom Tom Club', 1),
     (N'Tracy Chapman', N'Crossroads', N'Tracy Chapman', 1),

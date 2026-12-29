@@ -407,5 +407,10 @@
   "Compact": {"main": "Hard Rock", "also": ["Pop Rock"], "albums": {}},
   "Johnny Răducanu": {"main": "Jazz", "also": [], "albums": {}},
   "Negură Bunget": {"main": "Black Metal", "also": ["Folk"], "albums": {}},
-  "Indexi": {"main": "Prog Rock", "also": ["Pop Rock"], "albums": {}}
+  "Indexi": {"main": "Prog Rock", "also": ["Pop Rock"], "albums": {}},
+  "Gary Brooker": {"main": "Soft Rock", "also": ["Pop Rock"], "albums": {}},
+  "Graham Nash": {"main": "Folk Rock", "also": ["Soft Rock", "Pop Rock"], "albums": {}},
+  "Jesse Colin Young": {"main": "Folk Rock", "also": ["Soft Rock"], "albums": {}},
+  "Bob Seger": {"main": "Hard Rock", "also": ["Rock & Roll"], "albums": {}},
+  "Tina Turner": {"main": "Pop Rock", "also": ["Soul"], "albums": {}}
 }

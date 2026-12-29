@@ -1,4 +1,4 @@
--- 008: countries of origin of artists (29 countries, 414 links).
+-- 008: countries of origin of artists (29 countries, 419 links).
 -- Made by tools/make-albums.py. Run after 006. Safe to run again: the links are rebuilt.
 -- Run the whole file at once.
 
@@ -100,6 +100,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Blind Faith', 'GB', 1),
     (N'Blood, Sweat & Tears', 'US', 1),
     (N'Bob Dylan', 'US', 1),
+    (N'Bob Seger', 'US', 1),
     (N'Boston', 'US', 1),
     (N'Brand X', 'GB', 1),
     (N'Branduardi', 'IT', 1),
@@ -190,6 +191,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Fripp & Eno', 'GB', 1),
     (N'Fruupp', 'GB', 1),
     (N'Gang of Four', 'GB', 1),
+    (N'Gary Brooker', 'GB', 1),
     (N'Genesis', 'GB', 1),
     (N'Gentle Giant', 'GB', 1),
     (N'Gnidrolog', 'GB', 1),
@@ -197,6 +199,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Golden Earring', 'NL', 1),
     (N'Gong', 'FR', 1),
     (N'Gordon Lightfoot', 'CA', 1),
+    (N'Graham Nash', 'GB', 1),
     (N'Grateful Dead', 'US', 1),
     (N'Gravy Train', 'GB', 1),
     (N'Grobschnitt', 'DE', 1),
@@ -236,6 +239,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Jeff Beck', 'GB', 1),
     (N'Jenghiz Khan', 'BE', 1),
     (N'Jerry Harrison', 'US', 1),
+    (N'Jesse Colin Young', 'US', 1),
     (N'Jethro Tull', 'GB', 1),
     (N'Joan Baez', 'US', 1),
     (N'Joe Walsh', 'US', 1),
@@ -442,6 +446,7 @@ INSERT INTO #Origin (Name, CountryCode, Position) VALUES
     (N'Third Ear Band', 'GB', 1),
     (N'Thirsty Moon', 'DE', 1),
     (N'Tim Blake', 'GB', 1),
+    (N'Tina Turner', 'US', 1),
     (N'Titus Groan', 'GB', 1),
     (N'Tom Tom Club', 'US', 1),
     (N'Tracy Chapman', 'US', 1),
